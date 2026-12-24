@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will there be visible scarring after double chin correction?', 'a' => 'Chin liposuction typically requires very small incisions (3-4mm) placed beneath the chin or in natural skin creases. These incisions heal remarkably well and are usually barely visible once fully healed. Our surgeons use minimally invasive techniques to ensure the best cosmetic outcomes.'],
     ['q' => 'Are the results of double chin correction permanent?', 'a' => 'Yes, the fat cells removed through liposuction are permanently eliminated. However, remaining fat cells can still expand with significant weight gain. Maintaining a stable weight helps preserve your results long-term. The skin also continues to tighten over time following the procedure.'],
 ];
-$cta_heading = 'Get a specialist opinion on double Chin Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on double chin correction surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -25,7 +25,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Cosmetic Facial Surgery in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Double Chin Correction Surgery in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Define your jawline and eliminate stubborn double chin with advanced contouring surgery. Dr. Suresh P.L. at CARE Hospitals, HITEC City offers precision chin liposuction and submental contouring for a sculpted, youthful neck profile.
+                        Define your jawline and eliminate stubborn double chin with advanced contouring surgery. Dr. Suresh P.L. in Gachibowli, Hyderabad offers precision chin liposuction and submental contouring for a sculpted, youthful neck profile.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -33,10 +33,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Double chin correction surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Double chin correction surgery consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

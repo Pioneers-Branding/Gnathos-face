@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'Can a swollen cheek be serious?', 'a' => 'Yes — cheek swelling from a dental infection can spread into facial spaces (buccal, submasseteric, submandibular), potentially compromising the airway. If the swelling is rapidly worsening, causing difficulty opening your mouth, swallowing, or breathing, seek emergency care immediately at CARE Hospitals.'],
     ['q' => 'How long does cheek swelling take to resolve?', 'a' => 'With appropriate treatment of the underlying cause, most cheek swelling resolves within 5–14 days. Antibiotics alone without source control may reduce swelling temporarily, but the swelling returns once antibiotics are stopped. Definitive treatment (root canal, extraction, or drainage) is required for complete resolution.'],
 ];
-$cta_heading = 'Get a specialist opinion on swollen Cheek.';
+$cta_heading = 'Get a specialist opinion on swollen cheek.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Facial Swelling Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Swollen Cheek: Diagnosis and Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">A swollen cheek can result from dental infections, salivary gland disorders, trauma, or skin infections. Our oral and maxillofacial surgeons at CARE Hospitals, HITEC City diagnose the cause and provide targeted treatment for lasting relief.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">A swollen cheek can result from dental infections, salivary gland disorders, trauma, or skin infections. Our oral and maxillofacial surgeons in Gachibowli, Hyderabad diagnose the cause and treat it accordingly.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Evaluation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

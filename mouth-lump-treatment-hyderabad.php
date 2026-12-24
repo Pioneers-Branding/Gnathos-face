@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'Is a mouth lump always cancer?', 'a' => 'No, most mouth lumps are benign (non-cancerous). However, any persistent lump should be evaluated by a specialist to rule out malignancy through examination and biopsy if needed.'],
     ['q' => 'How is a mouth lump treated?', 'a' => 'Treatment depends on the lump type. Many lumps require simple surgical removal, while others may need medication or monitoring. Biopsy helps determine the exact treatment approach.'],
 ];
-$cta_heading = 'Get a specialist opinion on mouth Lump Treatment.';
+$cta_heading = 'Get a specialist opinion on mouth lump treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -19,11 +19,11 @@ include $path_prefix . 'header.php';
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Mouth Lump Treatment in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">A mouth lump requires professional evaluation. Our specialists at CARE Hospitals, HITEC City provide accurate diagnosis and effective treatment for all types of mouth lumps.</p>
+<p class="text-lg text-on-surface-variant mb-8">A mouth lump requires professional evaluation. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective treatment for all types of mouth lumps.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Mouth lump treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Mouth lump treatment</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

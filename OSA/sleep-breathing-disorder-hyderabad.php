@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can children have sleep breathing disorders?', 'a' => 'Yes, children can have sleep breathing disorders, often due to enlarged tonsils or adenoids. This can affect their growth, behavior, and academic performance.'],
     ['q' => 'What happens if sleep breathing disorders go untreated?', 'a' => 'Untreated sleep breathing disorders can lead to cardiovascular problems, daytime fatigue, cognitive impairment, and increased accident risk.'],
 ];
-$cta_heading = 'Get a specialist opinion on sleep Breathing Disorder Treatment.';
+$cta_heading = 'Get a specialist opinion on sleep breathing disorder treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,12 +23,12 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Sleep Breathing Disorder Treatment in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Comprehensive care for sleep-related breathing disorders. Our specialists at CARE Hospitals, HITEC City provide accurate diagnosis and effective treatment options.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Comprehensive care for sleep-related breathing disorders. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective treatment options.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg"><div class="gna-plate w-full h-full" role="img" aria-label="Sleep breathing disorder treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Sleep breathing disorder treatment</p></div></div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
     <section class="py-section-gap bg-surface-container-low">

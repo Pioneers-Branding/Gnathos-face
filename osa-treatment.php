@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'What are the risks of OSA surgery?', 'a' => 'As with any surgery, there are inherent risks including bleeding, infection, and anesthesia complications. Specific to airway surgery, risks may include temporary throat numbness, changes in voice, difficulty swallowing, or incomplete resolution of symptoms. Our surgical team takes extensive precautions and discusses all risks thoroughly during consultation to ensure informed decision-making.'],
     ['q' => 'Can weight loss cure my sleep apnea?', 'a' => 'Weight loss can significantly improve or even resolve mild to moderate OSA, particularly when obesity is a primary contributing factor. However, anatomical factors like airway anatomy, tongue size, and jaw position may still contribute to obstruction even with weight loss. Our comprehensive approach addresses all contributing factors, with weight management as a key component of overall treatment.'],
 ];
-$cta_heading = 'Get a specialist opinion on obstructive Sleep Apnea Treatment.';
+$cta_heading = 'Get a specialist opinion on obstructive sleep apnea treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -28,7 +28,7 @@ include $path_prefix . 'header.php';
                     Advanced Obstructive Sleep Apnea Treatment in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Reclaim restful sleep and improve your quality of life with precision diagnostics and specialized surgical expertise. Our team at CARE Hospitals, HITEC City offers comprehensive OSA treatment tailored to your needs.
+                    Reclaim restful sleep and improve your quality of life with precision diagnostics and specialized surgical expertise. Our maxillofacial surgeons in Gachibowli offers comprehensive OSA treatment tailored to your needs.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -36,11 +36,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient resting peacefully after successful OSA treatment - Sleep apnea surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient resting peacefully after successful OSA treatment - Sleep apnea surgery</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

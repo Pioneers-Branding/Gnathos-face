@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long is recovery from sleep apnea surgery?', 'a' => 'Recovery varies by procedure. Soft tissue surgeries require 2-3 weeks, while bone-moving procedures like MMA need 6-8 weeks. Most patients return to work within 1-2 weeks.'],
     ['q' => 'What are the risks of sleep apnea surgery?', 'a' => 'Risks include bleeding, infection, anesthesia complications, temporary throat numbness, voice changes, or difficulty swallowing. We discuss all risks thoroughly during consultation.'],
 ];
-$cta_heading = 'Get a specialist opinion on sleep Apnea Treatment.';
+$cta_heading = 'Get a specialist opinion on sleep apnea treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,16 +23,14 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Sleep Apnea Treatment in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Reclaim restful sleep and improve your quality of life with precision diagnostics and specialized treatment. Our team at CARE Hospitals, HITEC City offers comprehensive sleep apnea solutions tailored to your needs.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Reclaim restful sleep and improve your quality of life with precision diagnostics and specialized treatment. Our maxillofacial surgeons in Gachibowli offers comprehensive sleep apnea solutions tailored to your needs.</p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Sleep study monitoring for accurate sleep apnea diagnosis - Sleep apnea treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Sleep study monitoring for accurate sleep apnea diagnosis - Sleep apnea treatment</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What if I don\'t like the results?', 'a' => 'Unlike surgery, filler can be completely reversed with an injection of hyaluronidase enzyme. This dissolves the filler within hours if you\'re not satisfied.'],
     ['q' => 'What\'s the cost of nasal cosmetic treatment in Hyderabad?', 'a' => 'Costs vary based on amount of filler needed. We provide transparent pricing during consultation. It\'s significantly less expensive than surgical rhinoplasty.'],
 ];
-$cta_heading = 'Get a specialist opinion on nasal Cosmetic Treatment.';
+$cta_heading = 'Get a specialist opinion on nasal cosmetic treatment.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -33,7 +33,7 @@ include $path_prefix . 'header.php';
                     Nasal Cosmetic Treatment in Hyderabad
                 </h1>
                 <p class="text-xl md:text-2xl text-white/80 mb-8 max-w-3xl mx-auto">
-                    Transform Your Profile Without Surgery. Expert Dermal Filler Treatment at CARE Hospitals, HITEC City for Natural-Looking Enhancement.
+                    Transform Your Profile Without Surgery. Expert Dermal Filler Treatment in Gachibowli, Hyderabad for Natural-Looking Enhancement.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#treatment" class="bg-white text-care-blue px-8 py-4 rounded-full font-semibold hover:bg-warm-deep transition text-lg">

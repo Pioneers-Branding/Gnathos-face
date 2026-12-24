@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Chin Reshaping Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Chin reshaping surgery in Hyderabad. Dr. Suresh P.L. offers genioplasty and chin contouring at CARE Hospitals for improved facial harmony and.';
+$page_description = 'Chin reshaping in Hyderabad: genioplasty and chin contouring to balance the face, explained by maxillofacial surgeons in Gachibowli. Book a consultation.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/chin-reshaping-surgery';
 $page_about = 'Chin Reshaping Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Chin Reshaping Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can chin reshaping be combined with other procedures?', 'a' => 'Yes, chin reshaping is often combined with other facial procedures for comprehensive results. Common combinations include rhinoplasty for profile balance, jaw contouring for overall lower face harmony, or orthognathic surgery for complete facial correction. Your surgeon will discuss the best approach based on your goals.'],
     ['q' => 'Is chin reshaping surgery permanent?', 'a' => 'Yes, surgical chin reshaping provides permanent results. Genioplasty repositions your own bone, creating lasting changes. While the natural aging process continues over time, the fundamental improvements to your chin profile remain stable for many years.'],
 ];
-$cta_heading = 'Get a specialist opinion on chin Reshaping Surgery.';
+$cta_heading = 'Get a specialist opinion on chin reshaping surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -25,7 +25,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Cosmetic Facial Surgery in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Chin Reshaping Surgery in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Transform your facial profile with precision chin reshaping surgery. Dr. Suresh P.L. at CARE Hospitals, HITEC City offers genioplasty and chin contouring to achieve balanced, harmonious proportions that enhance your overall appearance.
+                        Transform your facial profile with precision chin reshaping surgery. Dr. Suresh P.L. in Gachibowli, Hyderabad offers genioplasty and chin contouring to achieve balanced, harmonious proportions that enhance your overall appearance.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -33,10 +33,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Chin reshaping surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Chin reshaping surgery consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

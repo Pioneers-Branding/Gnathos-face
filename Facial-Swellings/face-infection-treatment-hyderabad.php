@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'Will I need surgery for a facial infection?', 'a' => 'Most facial infections are treated with antibiotics alone. Surgery is needed when there is a collection of pus (abscess) that requires drainage, or when necrotic tissue needs removal. Your surgeon will determine this after examination.'],
     ['q' => 'How do I prevent facial infection recurrence?', 'a' => 'Good skin hygiene, prompt cleaning of cuts or abrasions, avoiding squeezing cysts or pimples, and managing conditions like acne or eczema reduce recurrence risk. Any persistent or recurring facial lesion should be evaluated professionally.'],
 ];
-$cta_heading = 'Get a specialist opinion on face Infection Treatment.';
+$cta_heading = 'Get a specialist opinion on face infection treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Face Infection Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Face infections — from superficial skin infections to deep facial cellulitis — require prompt treatment. Our oral and maxillofacial surgeons at CARE Hospitals, HITEC City provide expert care for all types of facial infections.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Face infections — from superficial skin infections to deep facial cellulitis — require prompt treatment. Our oral and maxillofacial surgeons in Gachibowli, Hyderabad provide specialist care for all types of facial infections.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

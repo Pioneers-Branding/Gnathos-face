@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can chin correction be combined with other procedures?', 'a' => 'Yes, chin correction is frequently combined with other procedures for comprehensive facial enhancement. Common combinations include rhinoplasty to improve overall profile balance, jaw surgery for complete lower face correction, neck procedures to enhance the chin-to-neck transition, and facial liposuction for improved jawline definition. Combining procedures can often provide more harmonious results while reducing overall recovery time.'],
     ['q' => 'What is the cost of chin correction treatment in Hyderabad?', 'a' => 'Costs vary depending on the specific correction technique required, type of implant if used, and facility charges at CARE Hospitals. During consultation at our Hyderabad center, we provide detailed estimates covering all aspects of your procedure. We offer financing options and can discuss whether insurance applies if the correction is deemed functionally necessary.'],
 ];
-$cta_heading = 'Get a specialist opinion on chin Correction Treatment.';
+$cta_heading = 'Get a specialist opinion on chin correction treatment.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Chin Correction Treatment in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Achieve facial balance and harmony with precise chin correction treatment. Our expert maxillofacial surgeons at CARE Hospitals, HITEC City address chin irregularities to create improved proportion, profile, and overall facial aesthetics.
+                    Achieve facial balance and harmony with precise chin correction treatment. Our maxillofacial surgeons in Gachibowli address chin irregularities to create improved proportion, profile, and overall facial aesthetics.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Chin correction treatment consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Chin correction treatment consultation</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

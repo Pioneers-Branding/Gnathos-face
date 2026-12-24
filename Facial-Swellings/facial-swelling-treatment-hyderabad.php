@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'How long does facial swelling from dental infection last?', 'a' => 'With appropriate antibiotic treatment, dental infection-related facial swelling typically begins to subside within 48-72 hours. Complete resolution usually occurs within 7-10 days.'],
     ['q' => 'When is facial swelling an emergency?', 'a' => 'Seek emergency care if swelling rapidly spreads, causes difficulty breathing or swallowing, or is accompanied by high fever (above 101°F).'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Swelling Treatment.';
+$cta_heading = 'Get a specialist opinion on facial swelling treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Expert Facial Swelling Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Identify the root cause of facial swelling with precision diagnostics. From dental infections to cysts, our oral and maxillofacial surgeons at CARE Hospitals, HITEC City provide targeted treatment for lasting relief.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Identify the root cause of facial swelling with precision diagnostics. From dental infections to cysts, our oral and maxillofacial surgeons in Gachibowli, Hyderabad provide treatment tailored to the cause.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Evaluation</a>
 </div>

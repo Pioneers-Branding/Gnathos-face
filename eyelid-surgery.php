@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long do results last?', 'a' => 'Eyelid surgery results typically last 5-10 years, though the aging process continues. Upper eyelid skin may eventually require revision after many years. Maintaining a stable weight, protecting skin from sun damage, and a healthy lifestyle help prolong results.'],
     ['q' => 'What are the risks of eyelid surgery?', 'a' => 'While generally safe, eyelid surgery carries some risks including dry eyes, temporary blurred vision, difficulty closing eyes fully, asymmetry, and rarely, vision changes. Serious complications are uncommon when performed by experienced surgeons. We discuss all risks during consultation and take precautions to minimize them.'],
 ];
-$cta_heading = 'Get a specialist opinion on eyelid Surgery (Blepharoplasty).';
+$cta_heading = 'Get a specialist opinion on eyelid surgery (blepharoplasty).';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -25,7 +25,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Eyelid Surgery (Blepharoplasty) in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Restore your vision and rejuvenate your appearance with expert eyelid surgery at CARE Hospitals, HITEC City. Dr. Suresh P.L. and Dr. Navatha Mortha specialize in upper and lower blepharoplasty for both functional and cosmetic concerns.
+                        Restore your vision and rejuvenate your appearance with specialist eyelid surgery in Gachibowli, Hyderabad. Dr. Suresh P.L. and Dr. Navatha Mortha specialize in upper and lower blepharoplasty for both functional and cosmetic concerns.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -33,10 +33,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Maxillofacial surgeon performing eyelid surgery consultation - blepharoplasty"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Maxillofacial surgeon performing eyelid surgery consultation - blepharoplasty</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long until I see the final results of facial reshaping?', 'a' => 'While initial improvements are visible within weeks as major swelling subsides, complete results typically emerge between 3-6 months post-surgery. Bone healing continues for up to a year, during which subtle refinements continue. Our Hyderabad team monitors your progress through regular follow-ups to ensure optimal transformation outcomes.'],
     ['q' => 'What is the cost of facial reshaping surgery in Hyderabad?', 'a' => 'Costs depend on the complexity of your case, specific procedures required, and facility charges at CARE Hospitals. During consultation at our Hyderabad center, we provide itemized estimates covering all aspects of care including surgeon fees, facility charges, anesthesia, and follow-up care. We can also discuss financing options and help determine if insurance applies for functionally necessary procedures.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Reshaping Surgery.';
+$cta_heading = 'Get a specialist opinion on facial reshaping surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Facial Reshaping Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Transform your facial contours with precision reshaping surgery. Our expert maxillofacial surgeons at CARE Hospitals, HITEC City create harmonious, balanced proportions that enhance your natural beauty with long-lasting results.
+                    Transform your facial contours with precision reshaping surgery. Our maxillofacial surgeons in Gachibowli create harmonious, balanced proportions that enhance your natural beauty with long-lasting results.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Facial reshaping surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Facial reshaping surgery consultation</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

@@ -229,7 +229,7 @@ include $path_prefix . 'includes/blog-post-start.php';
 </ul>
 <p>For a deeper look at long-term complications, see <a href="/blogs/side-effects-of-maxillofacial-surgery-risks-complications-and-prevention/">risks and complications of maxillofacial surgery</a>.</p>
 <h2 id="cost">Cost of Broken Jaw Treatment in India</h2>
-<p>Cost varies with the fracture pattern, the hospital, the implants used, and the city. Below is a typical range for 2026 in India. Always ask for an itemised quote.</p>
+<p>Cost varies with the fracture pattern, the hospital, the implants used, and the city. The ranges below are indicative only and change over time — always ask for an itemised written estimate. See our <a href="/cost-and-insurance">cost, insurance and EMI guide</a>.</p>
 <div class="not-prose my-8 overflow-x-auto rounded-xl border border-surface-container-high shadow-sm">
 <table>
 <thead>

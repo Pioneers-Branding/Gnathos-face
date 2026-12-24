@@ -11,7 +11,7 @@ $page_faqs = [
     ['q' => 'How long does treatment take?', 'a' => 'Treatment duration varies based on the cause and treatment type. Non-surgical treatments may take weeks to months, while surgical treatment recovery typically spans 3-6 months for full chewing function to return.'],
     ['q' => 'Will my insurance cover this treatment?', 'a' => 'Coverage varies by insurance provider. When difficulty chewing is caused by a medical condition affecting jaw function, many insurers provide coverage. Our team can help verify your benefits during consultation.'],
 ];
-$cta_heading = 'Get a specialist opinion on difficulty Chewing Treatment.';
+$cta_heading = 'Get a specialist opinion on difficulty chewing treatment.';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
                     Difficulty Chewing Treatment in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Restore your ability to eat comfortably with expert treatment for difficulty chewing due to jaw problems at CARE Hospitals, HITEC City. Our maxillofacial surgeons diagnose and treat the underlying causes of chewing dysfunction.
+                    Restore your ability to eat comfortably with specialist treatment for difficulty chewing due to jaw problems in Gachibowli, Hyderabad. Our maxillofacial surgeons diagnose and treat the underlying causes of chewing dysfunction.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,11 +34,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient receiving treatment for difficulty chewing - Jaw treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient receiving treatment for difficulty chewing - Jaw treatment</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

@@ -37,7 +37,7 @@ $post = [
         ['q' => 'How long does it take to recover from MMA?', 'a' => 'Hospital stay is 1 to 2 nights. Initial swelling subsides within two weeks. Soft diet continues for about six weeks. Most patients feel recovered by three months, with final facial settling complete by twelve months.'],
         ['q' => 'What is the AHI improvement after MMA?', 'a' => 'Most patients see their AHI drop by 60 to 90 percent. A pre-operative AHI of 40 often falls below 10 after surgery. Many patients reach an AHI below 5, which is considered a complete cure.'],
         ['q' => 'Can OSA come back after MMA surgery?', 'a' => 'Significant weight gain or ageing-related soft-tissue changes can cause partial recurrence over years. However, MMA provides durable airway enlargement, and most patients maintain their improvement at ten years and beyond.'],
-        ['q' => 'Is MMA better than CPAP?', 'a' => 'CPAP is the first-line treatment and works whenever it is used. MMA is better for patients who cannot tolerate CPAP, want a one-time permanent solution, or have anatomical jaw retrusion. Both are valuable; the right choice depends on your specific case.'],
+        ['q' => 'Is MMA better than CPAP?', 'a' => 'CPAP is the first-line treatment and works whenever it is used. MMA is better for patients who cannot tolerate CPAP, prefer a one-time surgical option, or have anatomical jaw retrusion. Both are valuable; the right choice depends on your specific case.'],
     ],
     'related' => [
         ['Cosmetic Facial Surgery: Beyond the Basics', '/blogs/cosmetic-facial-surgery-beyond-basics/'],

@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'What is tissue expansion and is it right for me?', 'a' => 'Tissue expansion is a technique where a balloon expander is surgically placed under healthy skin near the burn scar. Over several weeks, saline is injected to gradually expand the skin, creating extra tissue. This expanded skin is then used to replace the burn scar, providing color and texture-matched results. It\'s particularly useful for large burn areas but requires multiple procedures and a commitment to the expansion process.'],
     ['q' => 'How many treatments will I need?', 'a' => 'The number of treatments depends on the severity and type of scarring. Some patients achieve satisfactory results with a single surgical procedure, while others may need staged reconstructions over months or years. Non-surgical treatments like corticosteroid injections typically require multiple sessions spaced 4-6 weeks apart. Your surgeon will discuss the expected treatment timeline during your consultation.'],
 ];
-$cta_heading = 'Get a specialist opinion on burn Scar Treatment.';
+$cta_heading = 'Get a specialist opinion on burn scar treatment.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Burn Scar Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Expert burn scar treatment and burn reconstruction surgery at CARE Hospitals, HITEC City. Our specialists offer comprehensive scar management including surgery, therapy, and advanced revision techniques to restore function and appearance.
+                        Specialist burn scar treatment and burn reconstruction surgery in Gachibowli, Hyderabad. Our specialists offer comprehensive scar management including surgery, therapy, and advanced revision techniques to restore function and appearance.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Burn scar treatment consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Burn scar treatment consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

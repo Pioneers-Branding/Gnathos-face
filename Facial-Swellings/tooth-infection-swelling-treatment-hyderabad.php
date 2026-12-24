@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'How quickly can a tooth infection spread to the face?', 'a' => 'Facial swelling from a tooth infection can develop within 24-48 hours of the infection reaching the root tip. In some cases, especially with wisdom teeth, spread can be even faster and reach deep neck spaces within hours.'],
     ['q' => 'What are signs that a tooth infection is spreading?', 'a' => 'Signs of spreading include increasing facial swelling, redness extending beyond the gum, fever and chills, difficulty opening mouth, difficulty swallowing, lip or chin numbness, and swelling around the eye. Seek emergency care immediately.'],
 ];
-$cta_heading = 'Get a specialist opinion on tooth Infection with Facial Swelling.';
+$cta_heading = 'Get a specialist opinion on tooth infection with facial swelling.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Tooth Infection with Facial Swelling: Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">When a tooth infection spreads beyond the tooth into the surrounding facial tissues, it causes visible facial swelling. Our oral and maxillofacial surgeons at CARE Hospitals, HITEC City provide emergency treatment for spreading tooth infections.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">When a tooth infection spreads beyond the tooth into the surrounding facial tissues, it causes visible facial swelling. Our oral and maxillofacial surgeons in Gachibowli, Hyderabad provide emergency treatment for spreading tooth infections.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

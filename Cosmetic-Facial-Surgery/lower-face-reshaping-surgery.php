@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long does lower face reshaping surgery take?', 'a' => 'Surgery duration varies depending on the procedures involved. Single-area correction like chin reshaping takes 1-2 hours. Combined chin and jaw reshaping typically takes 3-4 hours. Your surgeon will provide a precise estimate during consultation at our Hyderabad center based on your specific treatment plan.'],
     ['q' => 'What is the cost of lower face reshaping surgery in Hyderabad?', 'a' => 'Costs depend on the specific procedures required and their complexity. During consultation at our Hyderabad center, we provide detailed estimates covering all aspects of your reshaping plan. We offer payment options and can discuss financing to make your lower face transformation accessible.'],
 ];
-$cta_heading = 'Get a specialist opinion on lower Face Reshaping Surgery.';
+$cta_heading = 'Get a specialist opinion on lower face reshaping surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Lower Face Reshaping Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Transform your lower face with comprehensive contouring procedures. Our expert surgeons at CARE Hospitals, HITEC City reshape the jawline and chin for improved facial harmony, balance, and aesthetic appeal.
+                    Transform your lower face with comprehensive contouring procedures. Our maxillofacial surgeons in Gachibowli reshape the jawline and chin for improved facial harmony, balance, and aesthetic appeal.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Lower face reshaping surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Lower face reshaping surgery</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

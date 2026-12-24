@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'Does insurance cover sleep apnea treatment in India?', 'a' => 'Coverage varies by insurance provider and policy. Many health insurance plans in India cover sleep studies and surgical treatments for diagnosed obstructive sleep apnea, particularly when deemed medically necessary. Conservative treatments like CPAP devices may have partial coverage. We recommend checking with your insurance provider and can assist with documentation for pre-authorization.'],
     ['q' => 'Can sleep apnea be cured permanently?', 'a' => 'For many patients, surgical treatment like maxillomandibular advancement can provide long-lasting resolution of obstructive sleep apnea by permanently enlarging the airway. Success rates for MMA are among the highest of all OSA treatments. However, results depend on proper patient selection, surgical technique, and individual healing. Non-surgical treatments like CPAP must be continued consistently to be effective.'],
 ];
-$cta_heading = 'Get a specialist opinion on obstructive Sleep Apnea Treatment.';
+$cta_heading = 'Get a specialist opinion on obstructive sleep apnea treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -28,7 +28,7 @@ include $path_prefix . 'header.php';
                     Obstructive Sleep Apnea Treatment in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Restore restful sleep and improve your quality of life. Our expert team offers comprehensive diagnosis and advanced surgical solutions for obstructive sleep apnea at CARE Hospitals, HITEC City.
+                    Restore restful sleep and improve your quality of life. Our specialist team offers comprehensive diagnosis and advanced surgical solutions for obstructive sleep apnea in Gachibowli, Hyderabad.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -39,11 +39,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Sleep study diagnostic equipment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Sleep study diagnostic equipment</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

@@ -15,7 +15,7 @@ $page_faqs = [
     ['q' => 'Is lower jaw correction surgery covered by insurance?', 'a' => 'Coverage depends on medical necessity. Functional problems like difficulty chewing, jaw pain, or speech issues often qualify. Purely cosmetic concerns may not be covered. Our team can help determine your coverage.'],
     ['q' => 'How long do the results of lower jaw surgery last?', 'a' => 'The results are permanent. Once the lower jaw heals in its new corrected position, the correction is stable for life. Following post-surgical orthodontic treatment ensures long-term stability.'],
 ];
-$cta_heading = 'Get a specialist opinion on lower Jaw Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on lower jaw correction surgery.';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -30,7 +30,7 @@ include $path_prefix . 'header.php';
                     Lower Jaw Correction Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Transform your bite and facial profile with expert lower jaw correction surgery (BSSO) at CARE Hospitals, HITEC City. Our maxillofacial surgeons correct underbite, overbite, and lower jaw asymmetry using advanced orthognathic surgical techniques for lasting results.
+                    Transform your bite and facial profile with expert lower jaw correction surgery (BSSO) in Gachibowli, Hyderabad. Our maxillofacial surgeons correct underbite, overbite, and lower jaw asymmetry using advanced orthognathic surgical techniques for lasting results.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -38,11 +38,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient with corrected lower jaw alignment after BSSO surgery - Lower jaw correction"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient with corrected lower jaw alignment after BSSO surgery - Lower jaw correction</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long until I see the final results of my facial aesthetic surgery?', 'a' => 'While you\'ll notice improvements within weeks as swelling subsides, the final results typically emerge between 3-6 months post-surgery. This allows adequate time for tissues to settle, swelling to fully resolve, and scars to mature. Our team monitors your progress through regular follow-up appointments at our Hyderabad center.'],
     ['q' => 'What is the cost of facial aesthetic surgery in Hyderabad?', 'a' => 'Costs vary based on the specific procedures, surgical complexity, and facility charges. During your consultation, we provide detailed estimates including all associated costs. We also discuss payment options and can connect you with financing partners if needed. Your satisfaction with the process is our priority, including clear communication about all financial aspects.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Aesthetic Surgery.';
+$cta_heading = 'Get a specialist opinion on facial aesthetic surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Facial Aesthetic Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Achieve harmonious facial proportions with precision aesthetic surgery. Our expert maxillofacial surgeons at CARE Hospitals, HITEC City combine artistry with advanced techniques to enhance your natural beauty through customized facial aesthetic procedures.
+                    Achieve harmonious facial proportions with precision aesthetic surgery. Our maxillofacial surgeons in Gachibowli combine artistry with advanced techniques to enhance your natural beauty through customized facial aesthetic procedures.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Facial aesthetic surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Facial aesthetic surgery consultation</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

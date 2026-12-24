@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What\'s the best treatment for snoring-related sleep problems?', 'a' => 'Best treatment depends on severity. Options include oral appliances, CPAP, and surgery. MMA provides a long-term relief in 85-90% of cases.'],
     ['q' => 'Can surgery treat snoring permanently?', 'a' => 'MMA surgery can permanently eliminate snoring by permanently enlarging the airway. Other procedures may also provide long-term relief.'],
 ];
-$cta_heading = 'Get a specialist opinion on difficulty Sleeping Due to Snoring Treatment.';
+$cta_heading = 'Get a specialist opinion on difficulty sleeping due to snoring treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,12 +23,12 @@ include $path_prefix . 'header.php';
             odiv class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Difficulty Sleeping Due to Snoring Treatment in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Expert treatment for sleep difficulty caused by snoring. Our specialists at CARE Hospitals, HITEC City address both snoring and sleep quality.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Specialist treatment for sleep difficulty caused by snoring. Our maxillofacial surgeons in Gachibowli address both snoring and sleep quality.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg"><div class="gna-plate w-full h-full" role="img" aria-label="Difficulty sleeping due to snoring treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Difficulty sleeping due to snoring treatment</p></div></div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
     <section class="py-section-gap bg-surface">
@@ -49,7 +49,7 @@ include $path_prefix . 'header.php';
             <div class="text-center mb-16"><h2 class="font-headline-md text-headline-md text-primary mb-4">Treatment Options</h2><p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Solutions to stop snoring and restore restful sleep.</p></div>
             <div class="grid md:grid-cols-2 gap-8">
                 <div class="bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-sm border border-surface-variant"><div class="flex items-center gap-4 mb-6 pb-6 border-b border-surface-variant"><div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary"><span class="material-symbols-outlined">health_and_safety</span></div><h3 class="font-headline-sm text-primary">Non-Surgical Options</h3></div><ul class="space-y-4"><li><h4 class="font-semibold text-primary mb-2">CPAP Therapy</h4><p class="text-on-surface-variant text-sm">Keeps airway open eliminating snoring.</p></li><li><h4 class="font-semibold text-primary mb-2">Oral Appliances</h4><p class="text-on-surface-variant text-sm">Custom devices repositioning jaw.</p></li><li><h4 class="font-semibold text-primary mb-2">Lifestyle Changes</h4><p class="text-on-surface-variant text-sm">Weight loss, sleep position adjustment.</p></li></ul></div>
-                <div class="bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-sm border border-surface-variant"><div class="flex items-center gap-4 mb-6 pb-6 border-b border-surface-variant"><div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary"><span class="material-symbols-outlined">medical_services</span></div><h3 class="font-headline-sm text-primary">Surgical Options</h3></div><ul class="space-y-4"><li><h4 class="font-semibold text-primary mb-2">Soft Tissue Surgery</h4><p class="text-on-surface-variant text-sm">UPPP, tonsillectomy for lasting relief.</p></li><li><h4 class="font-semibold text-primary mb-2">MMA Surgery</h4><p class="text-on-surface-variant text-sm">Permanent solution with 85-90% success.</p></li></ul></div>
+                <div class="bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-sm border border-surface-variant"><div class="flex items-center gap-4 mb-6 pb-6 border-b border-surface-variant"><div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary"><span class="material-symbols-outlined">medical_services</span></div><h3 class="font-headline-sm text-primary">Surgical Options</h3></div><ul class="space-y-4"><li><h4 class="font-semibold text-primary mb-2">Soft Tissue Surgery</h4><p class="text-on-surface-variant text-sm">UPPP or tonsillectomy where appropriate.</p></li><li><h4 class="font-semibold text-primary mb-2">MMA Surgery</h4><p class="text-on-surface-variant text-sm">Permanent solution with 85-90% success.</p></li></ul></div>
             </div>
         </div>
     </section>

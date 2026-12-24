@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long does nose bump removal surgery take?', 'a' => 'Dorsal hump reduction typically takes 2-3 hours depending on the complexity and whether combined procedures are performed. Isolated hump reduction may be quicker, while comprehensive rhinoplasty with tip work and other refinements takes longer. You\'ll be under anesthesia throughout for comfort.'],
     ['q' => 'Is nose bump removal permanent?', 'a' => 'Yes. Once the dorsal hump is reduced, it does not grow back. The bone and cartilage that were removed are permanently gone. Your smooth profile is maintained long-term. Natural aging continues, but the surgical changes to nasal structure are lasting.'],
 ];
-$cta_heading = 'Get a specialist opinion on nose Bump Removal Surgery.';
+$cta_heading = 'Get a specialist opinion on nose bump removal surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -24,16 +24,14 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Rhinoplasty Specialists in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Nose Bump Removal Surgery in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Achieve a smooth, elegant nasal profile with expert nose bump removal surgery at CARE Hospitals, HITEC City. Dr. Suresh P.L. performs precise dorsal hump reduction to create a balanced, harmonious facial profile.
+                        Achieve a smooth, elegant nasal profile with specialist nose bump removal surgery in Gachibowli, Hyderabad. Dr. Suresh P.L. performs precise dorsal hump reduction to create a balanced, harmonious facial profile.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Nose bump removal surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Nose bump removal surgery consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

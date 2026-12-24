@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can treatment cure both snoring and breathing problems?', 'a' => 'Yes, surgical treatment like MMA can permanently address the anatomical cause of both conditions. Non-surgical options effectively manage symptoms.'],
     ['q' => 'How long is recovery?', 'a' => 'Soft tissue surgery: 2-3 weeks. MMA: 6-8 weeks with liquid diet. Most return to work within 2-4 weeks.'],
 ];
-$cta_heading = 'Get a specialist opinion on snoring and Breathing Problem Treatment.';
+$cta_heading = 'Get a specialist opinion on snoring and breathing problem treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,12 +23,12 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Snoring and Breathing Problem Treatment in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Combined treatment for snoring and breathing problems during sleep. Our specialists at CARE Hospitals, HITEC City address both issues for comprehensive relief.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Combined treatment for snoring and breathing problems during sleep. Our maxillofacial surgeons in Gachibowli address both issues for comprehensive relief.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg"><div class="gna-plate w-full h-full" role="img" aria-label="Snoring and breathing problem treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Snoring and breathing problem treatment</p></div></div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
     <section class="py-section-gap bg-surface-container-low">

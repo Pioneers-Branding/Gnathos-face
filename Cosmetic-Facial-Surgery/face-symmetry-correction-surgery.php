@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will people notice I\'ve had face symmetry surgery?', 'a' => 'Our goal is to achieve results that look naturally balanced rather than obviously surgically altered. The improvement should appear as though you\'ve always had a more symmetrical face, not that you\'ve undergone surgery. We aim for subtle enhancement that improves your overall appearance naturally.'],
     ['q' => 'Is face symmetry correction permanent?', 'a' => 'Yes, surgical face symmetry correction provides permanent results. The bone and tissue modifications made during surgery are lasting. While natural aging continues over time, the fundamental improvements in facial symmetry remain stable for many years.'],
 ];
-$cta_heading = 'Get a specialist opinion on face Symmetry Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on face symmetry correction surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -25,7 +25,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Cosmetic Facial Surgery in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Face Symmetry Correction Surgery in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Achieve balanced, harmonious facial features with advanced symmetry correction surgery. Dr. Suresh P.L. at CARE Hospitals, HITEC City provides personalized surgical solutions to help you look and feel your best with naturally balanced proportions.
+                        Achieve balanced, harmonious facial features with advanced symmetry correction surgery. Dr. Suresh P.L. in Gachibowli, Hyderabad provides personalized surgical solutions to help you look and feel your best with naturally balanced proportions.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -33,10 +33,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Face symmetry correction surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Face symmetry correction surgery consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

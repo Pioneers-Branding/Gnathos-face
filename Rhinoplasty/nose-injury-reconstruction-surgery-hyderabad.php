@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will reconstruction restore both appearance and breathing?', 'a' => 'Our goal is complete functional and aesthetic restoration. We address breathing difficulties, structural support, and appearance simultaneously to achieve comprehensive reconstruction.'],
     ['q' => 'How many surgeries might I need for nose injury reconstruction?', 'a' => 'Simple fractures typically need one procedure. Complex injuries with tissue loss may require staged reconstruction over several months to years, with each surgery building on the previous results.'],
 ];
-$cta_heading = 'Get a specialist opinion on nose Injury Reconstruction Surgery.';
+$cta_heading = 'Get a specialist opinion on nose injury reconstruction surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -33,7 +33,7 @@ include $path_prefix . 'header.php';
                     Nose Injury Reconstruction Surgery in Hyderabad
                 </h1>
                 <p class="text-xl md:text-2xl text-white/80 mb-8 max-w-3xl mx-auto">
-                    Restore Form and Function After Trauma. Expert Reconstruction for Complex Nose Injuries at CARE Hospitals, HITEC City.
+                    Restore Form and Function After Trauma. Expert Reconstruction for Complex Nose Injuries in Gachibowli, Hyderabad.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#treatment" class="bg-white text-care-blue px-8 py-4 rounded-full font-semibold hover:bg-warm-deep transition text-lg">

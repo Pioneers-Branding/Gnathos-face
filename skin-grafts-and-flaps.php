@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What is the recovery time before returning to normal activities?', 'a' => 'Recovery varies by procedure. Simple skin grafts may allow return to light activities within 1-2 weeks. More complex flap procedures may require 3-4 weeks for initial healing, with full recovery and return to strenuous activities taking 6-8 weeks or longer. Your surgeon will provide personalized guidance based on your procedure.'],
     ['q' => 'Is skin graft/flap surgery covered by insurance?', 'a' => 'Reconstructive procedures following trauma, burns, or cancer surgery are typically covered under health insurance when deemed medically necessary. Purely cosmetic procedures may not be covered. Our billing team works closely with insurance providers to help determine coverage and manage the pre-authorization process.'],
 ];
-$cta_heading = 'Get a specialist opinion on skin Grafts and Flap Surgery for Facial Reconstruction.';
+$cta_heading = 'Get a specialist opinion on skin grafts and flap surgery for facial reconstruction.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Skin Grafts and Flap Surgery for Facial Reconstruction
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Restore form and function with precision reconstructive techniques. Dr. Suresh P.L. and our team offer advanced skin graft and flap surgery at CARE Hospitals, HITEC City, for trauma, burns, and post-surgical defects.
+                    Restore form and function with precision reconstructive techniques. Dr. Suresh P.L. and our team offer advanced skin graft and flap surgery in Gachibowli, Hyderabad, for trauma, burns, and post-surgical defects.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Reconstructive surgery consultation - maxillofacial surgeon examining patient"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Reconstructive surgery consultation - maxillofacial surgeon examining patient</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

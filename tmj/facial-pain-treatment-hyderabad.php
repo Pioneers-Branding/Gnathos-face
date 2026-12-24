@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Pain Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Facial pain treatment in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers advanced treatment for TMJ-related facial pain, jaw pain, and.';
+$page_description = 'Facial and jaw pain from TMJ disorders, clenching or nerve causes: diagnosis and treatment options in Hyderabad. Consult maxillofacial surgeons in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/tmj/facial-pain-treatment-hyderabad';
 $page_about = 'Facial Pain Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Facial Pain Treatment', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'How effective is physical therapy for facial pain?', 'a' => 'Physical therapy is highly effective for many types of facial pain. Treatment includes jaw exercises, manual therapy to release muscle tension, heat therapy, and relaxation techniques. Most patients experience significant improvement within 4-8 weeks.'],
     ['q' => 'How long does facial pain treatment take?', 'a' => 'Treatment duration depends on the cause and severity. With conservative management, significant improvement is often seen within 4-8 weeks. Some patients may need longer-term management for chronic conditions. Your specialist will provide a personalized treatment timeline.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Pain Treatment.';
+$cta_heading = 'Get a specialist opinion on facial pain treatment.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Pain Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Find effective relief from facial pain with expert treatment at CARE Hospitals, HITEC City. Dr. Suresh P.L. and our team offer comprehensive solutions for TMJ-related facial pain and jaw discomfort.
+                    Find effective relief from facial pain with specialist treatment in Gachibowli, Hyderabad. Dr. Suresh P.L. and our team offer comprehensive solutions for TMJ-related facial pain and jaw discomfort.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Patient consultation for facial pain treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient consultation for facial pain treatment</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

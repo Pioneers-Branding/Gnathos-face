@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long does it take to breathe better after surgery?', 'a' => 'Initial improvement begins within the first week as swelling decreases. Significant breathing improvement is typically noticeable by weeks 2-3. Complete results stabilize over 2-3 months as full healing occurs.'],
     ['q' => 'Can nose blockage return after surgery?', 'a' => 'The anatomical corrections made during surgery are permanent. However, new nasal obstruction can develop from different causes in the future (such as allergies or sinus issues). Follow-up care and management of other nasal conditions help maintain long-term breathing improvement.'],
 ];
-$cta_heading = 'Get a specialist opinion on breathing Problem Due to Nose Blockage Treatment.';
+$cta_heading = 'Get a specialist opinion on breathing problem due to nose blockage treatment.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -24,16 +24,14 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Nasal Airway Experts in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Breathing Problem Due to Nose Blockage Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Find relief from nasal obstruction with expert treatment for breathing problems at CARE Hospitals, HITEC City. Dr. Suresh P.L. provides comprehensive diagnosis and surgical care to restore clear, comfortable breathing through your nose.
+                        Find relief from nasal obstruction with specialist treatment for breathing problems in Gachibowli, Hyderabad. Dr. Suresh P.L. provides comprehensive diagnosis and surgical care to restore clear, comfortable breathing through your nose.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Breathing problem treatment consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Breathing problem treatment consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -222,7 +220,7 @@ include $path_prefix . 'header.php';
 <div class="order-1 md:order-2">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Precision Assessment</span>
 <h2 class="font-headline-md text-headline-md text-primary mb-6">Advanced Diagnostics for Breathing Problems</h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">Accurate diagnosis of the specific cause of your nasal obstruction ensures targeted treatment for lasting relief.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">Accurate diagnosis of the specific cause of your nasal obstruction ensures treatment tailored to the cause.</p>
 <ul class="space-y-4 mb-8">
 <li class="flex items-start gap-3">
 <span class="material-symbols-outlined text-secondary shrink-0 mt-1 icon-fill-1">check_circle</span>

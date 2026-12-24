@@ -3,7 +3,9 @@ $gna_uri = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
 $gna_slug = preg_replace('#\.php$#', '', trim(rawurldecode($gna_uri), '/'));
 $is_blog_active = str_starts_with($gna_slug, 'blogs');
 $is_conditions_active = in_array($gna_slug, ['conditions', 'tmj-disorders', 'facial-injuries', 'obstructive-sleep-apnea', 'oral-cancer', 'cysts-tumors-face', 'facial-swelling-treatment', 'rhinoplasty', 'orthognathic-surgery']);
-$is_treatments_active = !$is_conditions_active && !$is_blog_active && $gna_slug !== '' && !in_array($gna_slug, ['book-appointment', 'privacy-policy', 'terms-of-use', 'medical-disclaimer', 'accessibility']);
+$is_surgeons_active = in_array($gna_slug, ['about', 'dr-suresh-pl', 'dr-navatha-mortha']);
+$is_patients_active = in_array($gna_slug, ['cost-and-insurance', 'travelling-for-treatment', 'maxillofacial-surgeon-gachibowli', 'facial-trauma-emergency-hyderabad', 'book-appointment']);
+$is_treatments_active = !$is_conditions_active && !$is_blog_active && !$is_surgeons_active && !$is_patients_active && $gna_slug !== '' && !in_array($gna_slug, ['privacy-policy', 'terms-of-use', 'medical-disclaimer', 'accessibility', 'conditions']);
 
 $gna_nav_conditions = [
     ['TMJ disorders & jaw pain', '/tmj-treatment'],
@@ -33,6 +35,18 @@ $gna_nav_cosmetic = [
     ['Brow lift', '/brow-lift-treatment'],
     ['Botox & dermal fillers', '/botox-treatment'],
 ];
+$gna_nav_surgeons = [
+    ['About Gnathos Facial', '/about'],
+    ['Dr. Suresh P.L.', '/dr-suresh-pl'],
+    ['Dr. Navatha Mortha', '/dr-navatha-mortha'],
+];
+$gna_nav_patients = [
+    ['Cost, insurance & EMI', '/cost-and-insurance'],
+    ['Clinic location — Gachibowli', '/maxillofacial-surgeon-gachibowli'],
+    ['Travelling from another town', '/travelling-for-treatment'],
+    ['Facial injury? 24/7 trauma line', '/facial-trauma-emergency-hyderabad'],
+    ['Book an appointment', '/book-appointment'],
+];
 ?>
 <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:z-[95] focus:top-2 focus:left-2 focus:bg-navy focus:text-white focus:px-4 focus:py-2 focus:rounded gna-eyebrow">Skip to content</a>
 
@@ -57,7 +71,7 @@ $gna_nav_cosmetic = [
         <img alt="Gnathos Facial" class="h-9 md:h-11 w-auto" src="/asset/gna-logop.png" width="300" height="71"/>
       </a>
 
-      <nav class="hidden lg:flex items-center gap-6 xl:gap-8" aria-label="Primary">
+      <nav class="hidden lg:flex items-center gap-5 xl:gap-8" aria-label="Primary">
         <div class="gna-nav-item relative" data-open="false">
           <button type="button" class="gna-eyebrow <?= $is_conditions_active ? 'text-steel' : 'text-navy hover:text-steel' ?> flex items-center gap-1 py-2" aria-expanded="false" aria-controls="nav-conditions">
             Conditions <span class="text-[9px]" aria-hidden="true">▾</span>
@@ -101,14 +115,36 @@ $gna_nav_cosmetic = [
           </div>
         </div>
 
-        <a href="/#doctors" class="gna-eyebrow whitespace-nowrap text-navy hover:text-steel py-2">Our Surgeons</a>
-        <a href="/blogs/" class="gna-eyebrow <?= $is_blog_active ? 'text-steel' : 'text-navy hover:text-steel' ?> py-2">Patient Guides</a>
-        <a href="/maxillofacial-surgeon-gachibowli" class="gna-eyebrow text-navy hover:text-steel py-2">Location</a>
+        <div class="gna-nav-item relative" data-open="false">
+          <button type="button" class="gna-eyebrow whitespace-nowrap <?= $is_surgeons_active ? 'text-steel' : 'text-navy hover:text-steel' ?> flex items-center gap-1 py-2" aria-expanded="false" aria-controls="nav-surgeons">
+            <span class="hidden xl:inline">Our&nbsp;</span>Surgeons <span class="text-[9px]" aria-hidden="true">▾</span>
+          </button>
+          <div id="nav-surgeons" class="gna-nav-menu gna-float absolute top-full left-0 mt-3 w-72 bg-white border gna-rule rounded-md z-50">
+            <ul class="py-2">
+              <?php foreach ($gna_nav_surgeons as [$l, $u]): ?>
+              <li><a href="<?= $u ?>" class="block px-5 py-2.5 text-[13px] <?= $u === '/facial-trauma-emergency-hyderabad' ? 'text-trauma font-semibold' : 'text-navy' ?> hover:bg-warm-deep hover:text-steel"><?= gna_e($l) ?></a></li>
+              <?php endforeach; ?>
+            </ul>
+          </div>
+        </div>
+        <div class="gna-nav-item relative" data-open="false">
+          <button type="button" class="gna-eyebrow whitespace-nowrap <?= $is_patients_active ? 'text-steel' : 'text-navy hover:text-steel' ?> flex items-center gap-1 py-2" aria-expanded="false" aria-controls="nav-patients">
+            Patients <span class="text-[9px]" aria-hidden="true">▾</span>
+          </button>
+          <div id="nav-patients" class="gna-nav-menu gna-float absolute top-full left-0 mt-3 w-80 bg-white border gna-rule rounded-md z-50">
+            <ul class="py-2">
+              <?php foreach ($gna_nav_patients as [$l, $u]): ?>
+              <li><a href="<?= $u ?>" class="block px-5 py-2.5 text-[13px] <?= $u === '/facial-trauma-emergency-hyderabad' ? 'text-trauma font-semibold' : 'text-navy' ?> hover:bg-warm-deep hover:text-steel"><?= gna_e($l) ?></a></li>
+              <?php endforeach; ?>
+            </ul>
+          </div>
+        </div>
+        <a href="/blogs/" class="gna-eyebrow whitespace-nowrap <?= $is_blog_active ? 'text-steel' : 'text-navy hover:text-steel' ?> py-2"><span class="hidden xl:inline">Patient </span>Guides</a>
       </nav>
 
-      <div class="hidden lg:flex items-center gap-4">
+      <div class="hidden lg:flex items-center gap-4 shrink-0">
         <a href="tel:<?= GNA_PHONE ?>" class="hidden xl:inline-flex text-[13px] font-semibold text-navy hover:text-steel whitespace-nowrap" data-gna-track="call"><?= GNA_PHONE_DISP ?></a>
-        <a href="/book-appointment" class="gna-btn gna-btn-primary !py-2 !px-4 !text-[11px]">Book Appointment</a>
+        <a href="/book-appointment" class="gna-btn gna-btn-primary !py-2 !px-4 !text-[11px] whitespace-nowrap">Book Appointment</a>
       </div>
 
       <button id="gna-mobile-toggle" type="button" class="lg:hidden flex items-center gap-2 text-navy p-2 min-h-[44px] min-w-[44px]" aria-label="Open menu" aria-expanded="false" aria-controls="gna-mobile-menu">
@@ -148,9 +184,23 @@ $gna_nav_cosmetic = [
           </ul>
         </details>
       </li>
-      <li class="border-t gna-rule-soft"><a class="block px-3 py-3 text-navy" href="/#doctors">Our Surgeons</a></li>
+      <li>
+        <details class="group border-t gna-rule-soft">
+          <summary class="flex items-center justify-between px-3 py-3 text-navy">Our Surgeons <span class="transition-transform group-open:rotate-180" aria-hidden="true">▾</span></summary>
+          <ul class="pb-2">
+            <?php foreach ($gna_nav_surgeons as [$l, $u]): ?><li><a class="block px-6 py-2.5 text-[15px] text-slate" href="<?= $u ?>"><?= gna_e($l) ?></a></li><?php endforeach; ?>
+          </ul>
+        </details>
+      </li>
+      <li>
+        <details class="group border-t gna-rule-soft">
+          <summary class="flex items-center justify-between px-3 py-3 text-navy">Patients <span class="transition-transform group-open:rotate-180" aria-hidden="true">▾</span></summary>
+          <ul class="pb-2">
+            <?php foreach (array_slice($gna_nav_patients, 0, 3) as [$l, $u]): ?><li><a class="block px-6 py-2.5 text-[15px] text-slate" href="<?= $u ?>"><?= gna_e($l) ?></a></li><?php endforeach; ?>
+          </ul>
+        </details>
+      </li>
       <li class="border-t gna-rule-soft"><a class="block px-3 py-3 text-navy" href="/blogs/">Patient Guides</a></li>
-      <li class="border-t gna-rule-soft"><a class="block px-3 py-3 text-navy" href="/maxillofacial-surgeon-gachibowli">Clinic in Gachibowli</a></li>
       <li class="border-t gna-rule-soft"><a class="block px-3 py-3 text-trauma font-semibold" href="/facial-trauma-emergency-hyderabad">Facial injury? 24/7 line</a></li>
       <li class="border-t gna-rule-soft"><a class="block px-3 py-3 text-navy" href="/book-appointment">Book an appointment</a></li>
     </ul>
@@ -206,7 +256,7 @@ $gna_nav_cosmetic = [
     </ol>
   </nav>
   <?php if (($page_type ?? '') === 'MedicalWebPage' && empty($hide_review_line)): $gna_rv = $GNA_DOCTORS[$page_reviewer ?? 'suresh']; ?>
-  <p class="text-[12px] text-slate">Medically reviewed by <a href="/#doctors" class="text-navy font-medium hover:text-steel"><?= gna_e($gna_rv['name']) ?>, MDS</a> · <time datetime="<?= gna_e($page_reviewed ?? '2026-11-23') ?>"><?= date('M Y', strtotime($page_reviewed ?? '2026-11-23')) ?></time></p>
+  <p class="text-[12px] text-slate">Medically reviewed by <a href="<?= $gna_rv['url'] ?>" class="text-navy font-medium hover:text-steel"><?= gna_e($gna_rv['name']) ?>, MDS</a> · <time datetime="<?= gna_e($page_reviewed ?? GNA_PAGES_REVIEWED) ?>"><?= date('M Y', strtotime($page_reviewed ?? GNA_PAGES_REVIEWED)) ?></time></p>
   <?php endif; ?>
 </div>
 <?php endif; ?>

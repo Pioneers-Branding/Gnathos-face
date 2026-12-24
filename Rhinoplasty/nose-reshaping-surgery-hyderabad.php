@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can I see what my nose will look like before surgery?', 'a' => 'Yes, we use digital imaging to provide approximate previews of potential surgical outcomes. While these images show an estimation of results, actual outcomes depend on individual healing and anatomy. We discuss realistic expectations during consultation to ensure satisfaction.'],
     ['q' => 'How long do nose reshaping results last?', 'a' => 'Nose reshaping results are permanent. Once healing is complete, the new nasal contour remains stable. While the natural aging process continues, surgical changes to the nose structure are lasting. Most patients enjoy their results for a lifetime.'],
 ];
-$cta_heading = 'Get a specialist opinion on nose Reshaping Surgery.';
+$cta_heading = 'Get a specialist opinion on nose reshaping surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -25,7 +25,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Rhinoplasty Experts in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Nose Reshaping Surgery in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Transform your facial harmony with sophisticated nose reshaping surgery at CARE Hospitals, HITEC City. Dr. Suresh P.L. combines surgical precision with artistic vision to create natural-looking results that complement your unique features.
+                        Transform your facial harmony with sophisticated nose reshaping surgery in Gachibowli, Hyderabad. Dr. Suresh P.L. combines surgical precision with artistic vision to create natural-looking results that complement your unique features.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -33,10 +33,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Nose reshaping surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Nose reshaping surgery consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

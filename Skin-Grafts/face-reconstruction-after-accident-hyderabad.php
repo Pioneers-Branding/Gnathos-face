@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Face Reconstruction After Accident in Hyderabad';
-$page_description = 'Face reconstruction after accident in Hyderabad at CARE Hospitals. Our maxillofacial surgeons restore facial form and function following road accidents and.';
+$page_description = 'Facial reconstruction after road accidents in Hyderabad: fracture repair, wound care, scar revision and staged surgery. Call our 24/7 facial trauma line.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/face-reconstruction-after-accident-hyderabad';
 $page_about = 'Face Reconstruction After Accident';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Face Reconstruction After Accident', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will my face look normal after reconstruction?', 'a' => 'Our goal is to restore your appearance as close as possible to your pre-accident state. While we cannot guarantee identical results, our surgeons use advanced techniques to optimize symmetry and natural appearance. Most patients achieve significant improvement in both function and aesthetics.'],
     ['q' => 'Can I have multiple procedures at once?', 'a' => 'In many cases, multiple reconstructive procedures can be combined into a single surgery, reducing overall recovery time and cost. Your surgeon will develop a comprehensive surgical plan that addresses all your injury-related concerns in the most efficient manner possible.'],
 ];
-$cta_heading = 'Get a specialist opinion on face Reconstruction After Accident.';
+$cta_heading = 'Get a specialist opinion on face reconstruction after accident.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Face reconstruction after accident performed by expert maxillofacial surgeons"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Face reconstruction after accident performed by expert maxillofacial surgeons</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

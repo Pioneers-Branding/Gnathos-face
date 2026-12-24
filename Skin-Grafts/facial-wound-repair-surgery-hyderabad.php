@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'Should I take antibiotics after wound repair?', 'a' => 'Not all facial wounds require antibiotics. For clean, simple lacerations repaired promptly, antibiotics are usually not needed. However, contaminated wounds, animal bites, human bites, wounds with significant tissue damage, or patients with certain medical conditions may benefit from antibiotics. Your surgeon will assess your specific situation and prescribe antibiotics if indicated.'],
     ['q' => 'Will facial wound repair be covered by insurance?', 'a' => 'Facial wound repair following accidental injury is typically covered by health insurance as it is considered medically necessary treatment. This includes both emergency repair and planned reconstruction. If the injury resulted from a motor vehicle accident or other covered incident, additional coverage may be available. Check with your insurer for specific coverage details.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Wound Repair Surgery.';
+$cta_heading = 'Get a specialist opinion on facial wound repair surgery.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Wound Repair Surgery in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Expert facial wound repair surgery at CARE Hospitals, HITEC City. Our maxillofacial surgeons provide meticulous wound closure surgery, emergency wound care, and comprehensive scar management for optimal functional and cosmetic outcomes.
+                        Specialist facial wound repair surgery in Gachibowli, Hyderabad. Our maxillofacial surgeons provide meticulous wound closure surgery, emergency wound care, and comprehensive scar management to support healing.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Facial wound repair surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Facial wound repair surgery consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

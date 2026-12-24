@@ -8,11 +8,11 @@ $breadcrumbs = [['Home', '/'], ['Sleep apnea', '/obstructive-sleep-apnea'], ['Ob
 $page_faqs = [
     ['q' => 'How successful is OSA surgery?', 'a' => 'MMA surgery has an 85-90% success rate and can effectively treat OSA. Other procedures have variable success depending on patient selection.'],
     ['q' => 'What is the recovery time for OSA surgery?', 'a' => 'Soft tissue surgery requires 2-3 weeks recovery. MMA requires 6-8 weeks with liquid diet and 2-4 weeks before returning to work.'],
-    ['q' => 'Is surgery better than CPAP for OSA?', 'a' => 'Surgery provides a long-term relief without nightly device use. CPAP must be used forever but is non-invasive. Surgery is recommended when CPAP fails or for permanent solution.'],
+    ['q' => 'Is surgery better than CPAP for OSA?', 'a' => 'Surgery provides a long-term relief without nightly device use. CPAP must be used forever but is non-invasive. Surgery is recommended when CPAP fails or for surgical options.'],
     ['q' => 'Does insurance cover OSA surgery?', 'a' => 'Many insurance plans cover OSA surgery when documented and conservative treatments have failed. We verify coverage before proceeding.'],
     ['q' => 'What are the risks of OSA surgery?', 'a' => 'Risks include bleeding, infection, anesthesia complications, and for MMA, temporary numbness and difficulty chewing. We discuss all risks during consultation.'],
 ];
-$cta_heading = 'Get a specialist opinion on obstructive Sleep Apnea Surgery.';
+$cta_heading = 'Get a specialist opinion on obstructive sleep apnea surgery.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,12 +23,12 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Obstructive Sleep Apnea Surgery in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Surgical treatment for obstructive sleep apnea. Our specialists at CARE Hospitals, HITEC City offer advanced surgical options including MMA with the highest success rates.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Surgical treatment for obstructive sleep apnea. Our maxillofacial surgeons in Gachibowli offer advanced surgical options including MMA with the highest success rates.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg"><div class="gna-plate w-full h-full" role="img" aria-label="Obstructive sleep apnea surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Obstructive sleep apnea surgery</p></div></div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
     <section class="py-section-gap bg-surface-container-low">
@@ -50,7 +50,7 @@ include $path_prefix . 'header.php';
             <div class="space-y-4">
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">How successful is OSA surgery?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">MMA surgery has an 85-90% success rate and can effectively treat OSA. Other procedures have variable success depending on patient selection.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">What is the recovery time for OSA surgery?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Soft tissue surgery requires 2-3 weeks recovery. MMA requires 6-8 weeks with liquid diet and 2-4 weeks before returning to work.</div></details>
-                <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Is surgery better than CPAP for OSA?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Surgery provides a long-term relief without nightly device use. CPAP must be used forever but is non-invasive. Surgery is recommended when CPAP fails or for permanent solution.</div></details>
+                <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Is surgery better than CPAP for OSA?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Surgery provides a long-term relief without nightly device use. CPAP must be used forever but is non-invasive. Surgery is recommended when CPAP fails or for surgical options.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Does insurance cover OSA surgery?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Many insurance plans cover OSA surgery when documented and conservative treatments have failed. We verify coverage before proceeding.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">What are the risks of OSA surgery?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Risks include bleeding, infection, anesthesia complications, and for MMA, temporary numbness and difficulty chewing. We discuss all risks during consultation.</div></details>
             </div>

@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'How is cheek bone fracture treated?', 'a' => 'Cheek bone fractures are typically treated surgically through incisions hidden in the hairline or inside the mouth. The fractured bone is realigned and fixed with titanium plates for stable healing.'],
     ['q' => 'What is the recovery time?', 'a' => 'Initial healing takes 2-4 weeks with swelling gradually reducing. Most patients return to normal activities within 2-3 weeks. Full bone healing and final results are typically visible within 6-8 weeks.'],
 ];
-$cta_heading = 'Get a specialist opinion on cheek Bone Fracture Treatment.';
+$cta_heading = 'Get a specialist opinion on cheek bone fracture treatment.';
 $cta_topic = 'Facial injury or fracture';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Cheek Bone Fracture Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Expert cheek bone fracture treatment at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in treating zygomatic (cheekbone) fractures with advanced surgical techniques.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Specialist cheek bone fracture treatment in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in treating zygomatic (cheekbone) fractures with advanced surgical techniques.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>

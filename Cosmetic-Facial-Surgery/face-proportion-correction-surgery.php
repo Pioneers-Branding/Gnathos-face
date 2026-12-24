@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can multiple proportion concerns be corrected at once?', 'a' => 'Yes, combined procedures are common for comprehensive proportion correction. For example, you might have chin correction combined with jaw angle adjustment, or cheek enhancement with chin modification. Combining procedures can provide more harmonious overall results while consolidating recovery time into one period. Your surgeon will recommend the best approach based on your proportion analysis and correction goals.'],
     ['q' => 'What is the cost of proportion correction surgery in Hyderabad?', 'a' => 'Costs vary depending on the procedures required and their complexity. During consultation at our Hyderabad center, we provide detailed estimates covering all aspects of your proportion correction. We offer various payment options and can discuss financing if needed to make your correction accessible.'],
 ];
-$cta_heading = 'Get a specialist opinion on face Proportion Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on face proportion correction surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Face Proportion Correction Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Achieve harmonious facial proportions through expert surgical correction. Our skilled surgeons at CARE Hospitals, HITEC City analyze and correct proportion imbalances to create natural-looking balance and aesthetic harmony.
+                    Achieve harmonious facial proportions through expert surgical correction. Our skilled surgeons in Gachibowli, Hyderabad analyze and correct proportion imbalances to create natural-looking balance and aesthetic harmony.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Face proportion correction surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Face proportion correction surgery</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

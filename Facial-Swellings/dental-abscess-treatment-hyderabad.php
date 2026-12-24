@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Dental Abscess Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Dental abscess treatment in Hyderabad at CARE Hospitals. Emergency abscess drainage, root canal, and tooth extraction for lasting relief by oral maxillofacial.';
+$page_description = 'Tooth abscess with facial swelling? Drainage, antibiotics and treatment of the infected tooth in Hyderabad. Call promptly if the swelling is spreading.';
 $canonical_url = 'https://gnathosface.com/Facial-Swellings/dental-abscess-treatment-hyderabad';
 $page_about = 'Dental Abscess Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial swelling', '/facial-swelling-treatment'], ['Dental Abscess Treatment', null]];
@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'How do I know if I need extraction instead of root canal?', 'a' => 'Extraction is recommended when the tooth is severely broken, has insufficient bone support, has canals that cannot be accessed, or when the infection is too advanced. We always attempt to save the natural tooth first — extraction is the last resort.'],
     ['q' => 'Can antibiotics alone cure my dental abscess?', 'a' => 'Antibiotics alone cannot cure a dental abscess — they reduce the spreading infection temporarily, but the source (infected tooth pulp or tissue) must be treated. Without treating the tooth, the abscess will return as soon as antibiotics are stopped.'],
 ];
-$cta_heading = 'Get a specialist opinion on dental Abscess Treatment.';
+$cta_heading = 'Get a specialist opinion on dental abscess treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Expert Dental Abscess Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">A dental abscess is a pocket of pus caused by bacterial infection. Our oral surgeons at CARE Hospitals, HITEC City provide emergency drainage and definitive treatment to eliminate the infection at its source.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">A dental abscess is a pocket of pus caused by bacterial infection. Our oral surgeons in Gachibowli, Hyderabad provide emergency drainage and definitive treatment to eliminate the infection at its source.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>

@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'Will insurance cover burn reconstruction surgery?', 'a' => 'Burn reconstruction surgery is typically covered by health insurance when addressing functional problems like contractures or when treating the aftermath of accidental burns. Purely cosmetic procedures may not be covered. If your burn resulted from a workplace accident or other covered incident, additional coverage may be available. Check with your insurer for specific coverage details.'],
     ['q' => 'How painful is burn reconstruction recovery?', 'a' => 'Post-operative pain varies by procedure but is generally manageable with prescribed medications. Simple scar revisions cause minimal discomfort. More extensive procedures like tissue expansion or large skin grafts may require stronger pain management initially. Tightness and itching are common as scars heal. Most patients are comfortable with oral medications within a few days to a week.'],
 ];
-$cta_heading = 'Get a specialist opinion on burn Reconstruction Surgery.';
+$cta_heading = 'Get a specialist opinion on burn reconstruction surgery.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Burn Reconstruction Surgery in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Expert burn reconstruction surgery at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in facial burn treatment, scar contracture release, and comprehensive tissue reconstruction to restore function and appearance after burn injuries.
+                        Specialist burn reconstruction surgery in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in facial burn treatment, scar contracture release, and comprehensive tissue reconstruction to restore function and appearance after burn injuries.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Burn reconstruction surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Burn reconstruction surgery consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

@@ -9,10 +9,10 @@ $page_faqs = [
     ['q' => 'What types of sleep disorders do you treat?', 'a' => 'We specialize in sleep-related breathing disorders including obstructive sleep apnea, snoring, and upper airway resistance syndrome.'],
     ['q' => 'How is a sleep disorder diagnosed?', 'a' => 'Polysomnography (sleep study) monitors breathing, oxygen levels, heart rate, and sleep stages to diagnose the specific sleep disorder.'],
     ['q' => 'What treatment options are available?', 'a' => 'Options include CPAP/BiPAP therapy, oral appliances, lifestyle modifications, and surgical interventions ranging from soft tissue procedures to MMA jaw surgery.'],
-    ['q' => 'When is surgery recommended for sleep disorders?', 'a' => 'Surgery is recommended when conservative treatments (CPAP, oral appliances) fail or for patients seeking a permanent solution.'],
+    ['q' => 'When is surgery recommended for sleep disorders?', 'a' => 'Surgery is recommended when conservative treatments (CPAP, oral appliances) fail or for patients seeking a longer-term option.'],
     ['q' => 'Does insurance cover sleep disorder treatment?', 'a' => 'Coverage varies by insurance. Many treatments are covered when medically necessary. We verify coverage before proceeding.'],
 ];
-$cta_heading = 'Get a specialist opinion on sleep Disorder Treatment.';
+$cta_heading = 'Get a specialist opinion on sleep disorder treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,12 +23,12 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Sleep Disorder Treatment in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Comprehensive care for sleep disorders. Our specialists at CARE Hospitals, HITEC City diagnose and treat all types of sleep-related conditions.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Comprehensive care for sleep disorders. Our maxillofacial surgeons in Gachibowli diagnose and treat all types of sleep-related conditions.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg"><div class="gna-plate w-full h-full" role="img" aria-label="Sleep disorder treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Sleep disorder treatment</p></div></div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
     <section class="py-section-gap bg-surface-container-low">
@@ -61,7 +61,7 @@ include $path_prefix . 'header.php';
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">What types of sleep disorders do you treat?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">We specialize in sleep-related breathing disorders including obstructive sleep apnea, snoring, and upper airway resistance syndrome.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">How is a sleep disorder diagnosed?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-i18n">Polysomnography (sleep study) monitors breathing, oxygen levels, heart rate, and sleep stages to diagnose the specific sleep disorder.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">What treatment options are available?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Options include CPAP/BiPAP therapy, oral appliances, lifestyle modifications, and surgical interventions ranging from soft tissue procedures to MMA jaw surgery.</div></details>
-                <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">When is surgery recommended for sleep disorders?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Surgery is recommended when conservative treatments (CPAP, oral appliances) fail or for patients seeking a permanent solution.</div></details>
+                <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">When is surgery recommended for sleep disorders?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Surgery is recommended when conservative treatments (CPAP, oral appliances) fail or for patients seeking a longer-term option.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Does insurance cover sleep disorder treatment?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Coverage varies by insurance. Many treatments are covered when medically necessary. We verify coverage before proceeding.</div></details>
             </div>
         </div>

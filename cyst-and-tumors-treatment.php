@@ -6,13 +6,13 @@ $canonical_url = 'https://gnathosface.com/cyst-and-tumors-treatment';
 $page_about = 'Oral Cyst & Tumor Treatment';
 $breadcrumbs = [['Home', '/'], ['Cysts & tumours', '/cyst-and-tumors-treatment'], ['Oral Cyst & Tumor Treatment', null]];
 $page_faqs = [
-    ['q' => 'Are all oral cysts and tumors cancerous?', 'a' => 'No. The majority of oral cysts are benign and respond well to surgical removal. While some oral lesions can be precancerous or malignant, early detection and treatment offer excellent outcomes. A biopsy provides definitive diagnosis to guide appropriate treatment.'],
+    ['q' => 'Are all oral cysts and tumors cancerous?', 'a' => 'No. The majority of oral cysts are benign and respond well to surgical removal. While some oral lesions can be precancerous or malignant, early detection and treatment offer good outcomes in suitable patients. A biopsy provides definitive diagnosis to guide appropriate treatment.'],
     ['q' => 'Will I need general anesthesia for cyst removal?', 'a' => 'Treatment is typically performed under local anesthesia with sedation or under general anesthesia, depending on the lesion size, location, and complexity. Your surgeon will discuss the most appropriate anesthesia option during your pre-operative consultation. Small lesions can often be removed under local anesthesia alone.'],
     ['q' => 'How long does it take for the biopsy results?', 'a' => 'Histopathology results are typically available within 5-7 working days. For urgent cases or during surgery, frozen section analysis can provide preliminary results within 20-30 minutes. Your treating team will contact you with results and discuss the next steps in your treatment plan.'],
     ['q' => 'Can oral cysts recur after removal?', 'a' => 'Some cyst types have a higher recurrence rate than others. Complete enucleation with careful removal of the cyst lining significantly reduces recurrence risk. Certain aggressive lesions like ameloblastomas may require more extensive surgery or long-term monitoring. Your surgeon will explain the specific recurrence risk for your diagnosis.'],
     ['q' => 'Will I need bone grafting after cyst removal?', 'a' => 'Not always. Small cysts that don\'t significantly compromise bone structure often heal naturally. Larger cysts causing substantial bone loss may require bone grafting or reconstruction to restore jaw integrity. Your surgeon will assess the defect size during surgery and recommend appropriate reconstruction if needed.'],
 ];
-$cta_heading = 'Get a specialist opinion on oral Cyst & Tumor Treatment.';
+$cta_heading = 'Get a specialist opinion on oral cyst & tumor treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -25,7 +25,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Expert Oral Cyst & Tumor Treatment</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Experience precise diagnosis and expert surgical care for oral cysts and tumors with Dr. Suresh P.L. at CARE Hospitals, HITEC City. From benign lesions to complex reconstructions.
+                        Experience precise diagnosis and specialist surgical care for oral cysts and tumors with Dr. Suresh P.L. in Gachibowli, Hyderabad. From benign lesions to complex reconstructions.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -33,10 +33,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Oral examination in modern clinical setting"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Oral examination in modern clinical setting</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -394,7 +392,7 @@ include $path_prefix . 'header.php';
                     <span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span>
 </summary>
 <div class="px-6 pb-6 text-on-surface-variant text-sm">
-                    No. The majority of oral cysts are benign and respond well to surgical removal. While some oral lesions can be precancerous or malignant, early detection and treatment offer excellent outcomes. A biopsy provides definitive diagnosis to guide appropriate treatment.
+                    No. The majority of oral cysts are benign and respond well to surgical removal. While some oral lesions can be precancerous or malignant, early detection and treatment offer good outcomes in suitable patients. A biopsy provides definitive diagnosis to guide appropriate treatment.
                 </div>
 </details>
 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden">

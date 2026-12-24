@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'Could a swollen jawline lymph node be cancer?', 'a' => 'Most jawline lymph node swellings are reactive — enlarged in response to an infection in the head and neck region (dental, tonsillar, or skin infections). However, persistent, painless, hard, or progressively enlarging lymph nodes in the jawline/neck require biopsy to rule out lymphoma or metastatic cancer. Our surgeons refer for biopsy when clinical features suggest this possibility.'],
     ['q' => 'Can jawline swelling affect my ability to breathe?', 'a' => 'Yes — severe infections spreading from lower teeth into the submandibular and floor-of-mouth spaces can cause Ludwig\'s angina, a life-threatening bilateral swelling of the floor of the mouth that pushes the tongue upward and can obstruct the airway. This is why spreading jawline swelling should be treated as a medical emergency. CARE Hospitals has ICU and emergency airway management facilities.'],
 ];
-$cta_heading = 'Get a specialist opinion on swelling Near the Jawline.';
+$cta_heading = 'Get a specialist opinion on swelling near the jawline.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Jaw & Neck Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Swelling Near the Jawline: Diagnosis and Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Swelling near the jawline — under the chin or along the lower jaw — can originate from a dental infection, salivary gland, lymph node, or jawbone. Our oral and maxillofacial surgeons at CARE Hospitals, HITEC City diagnose the cause and provide targeted treatment.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Swelling near the jawline — under the chin or along the lower jaw — can originate from a dental infection, salivary gland, lymph node, or jawbone. Our oral and maxillofacial surgeons in Gachibowli, Hyderabad diagnose the cause and provide targeted treatment.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Evaluation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

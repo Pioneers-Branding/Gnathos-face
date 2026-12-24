@@ -7,13 +7,13 @@ $page_about = 'Facial Skin Reconstruction Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Facial Skin Reconstruction Surgery', null]];
 $page_faqs = [
     ['q' => 'What is the difference between skin graft surgery and skin flap surgery?', 'a' => 'Skin graft surgery involves transplanting skin from a donor site to cover the wound - the skin is completely detached and relies on the underlying tissue for blood supply. Skin flap surgery moves tissue with its own blood supply still intact (either pedicled or free with microvascular connection). Flaps generally provide better color and texture match and are preferred for visible areas and complex defects.'],
-    ['q' => 'Will the reconstructed area look natural?', 'a' => 'Our goal is to achieve the most natural-looking result possible. The final appearance depends on factors like the size and location of the defect, the technique used, and individual healing. We carefully match skin color and texture, and our surgeons have extensive experience in achieving aesthetically pleasing results. Some patients may benefit from additional procedures like scar revision for optimal outcomes.'],
+    ['q' => 'Will the reconstructed area look natural?', 'a' => 'Our goal is to achieve the most natural-looking result possible. The final appearance depends on factors like the size and location of the defect, the technique used, and individual healing. We carefully match skin color and texture, and our surgeons have extensive experience in achieving aesthetically pleasing results. Some patients may benefit from additional procedures like scar revision.'],
     ['q' => 'How long does recovery take after facial skin reconstruction surgery?', 'a' => 'Recovery varies depending on the type and extent of reconstruction. Initial healing typically takes 2-3 weeks, during which you\'ll need to avoid strenuous activities. Most patients can return to light activities within 1-2 weeks. The graft or flap settles over 4-6 weeks, and final results with scar maturation may take 6-12 months. Your surgeon will provide a detailed recovery plan specific to your procedure.'],
     ['q' => 'Will I have visible scars after the surgery?', 'a' => 'All surgery creates some scarring, but our surgeons use techniques to minimize visibility. Incisions are placed along natural skin lines and creases whenever possible. The donor site for skin grafts will also leave a scar, though we select sites that can be hidden. Over time, scars typically fade and can be further improved with scar management treatments or revision surgery if needed.'],
     ['q' => 'Can facial skin reconstruction be done after burn injuries?', 'a' => 'Yes, burn reconstruction is a specialized area of facial skin reconstruction surgery. After initial burn healing, scar contractures and deformities can be released and reconstructed using skin grafts, flaps, or tissue expansion techniques. Burn reconstruction often requires staged procedures and may begin months after the initial injury once the burn wounds have fully healed and scar maturation has begun.'],
     ['q' => 'Is facial skin reconstruction covered by insurance?', 'a' => 'Reconstructive surgery following trauma, burns, or cancer removal is typically covered by health insurance as it is considered medically necessary. Cosmetic procedures may not be covered. We recommend checking with your insurance provider before surgery. Our administrative team can help you understand your coverage and discuss payment options.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Skin Reconstruction Surgery.';
+$cta_heading = 'Get a specialist opinion on facial skin reconstruction surgery.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Skin Reconstruction Surgery in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Expert facial skin reconstruction surgery at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in skin graft surgery, flap procedures, and advanced tissue reconstruction to restore form and function after trauma, burns, or cancer.
+                        Specialist facial skin reconstruction surgery in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in skin graft surgery, flap procedures, and advanced tissue reconstruction to restore form and function after trauma, burns, or cancer.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Maxillofacial surgeon performing facial skin reconstruction surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Maxillofacial surgeon performing facial skin reconstruction surgery</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -341,7 +339,7 @@ include $path_prefix . 'header.php';
                     <span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span>
 </summary>
 <div class="px-6 pb-6 text-on-surface-variant text-sm">
-                    Our goal is to achieve the most natural-looking result possible. The final appearance depends on factors like the size and location of the defect, the technique used, and individual healing. We carefully match skin color and texture, and our surgeons have extensive experience in achieving aesthetically pleasing results. Some patients may benefit from additional procedures like scar revision for optimal outcomes.
+                    Our goal is to achieve the most natural-looking result possible. The final appearance depends on factors like the size and location of the defect, the technique used, and individual healing. We carefully match skin color and texture, and our surgeons have extensive experience in achieving aesthetically pleasing results. Some patients may benefit from additional procedures like scar revision.
                 </div>
 </details>
 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden">

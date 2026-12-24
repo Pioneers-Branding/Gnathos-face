@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'Is facial cyst removal covered by insurance?', 'a' => 'If the cyst is symptomatic, infected, or causing functional problems, insurance typically covers the removal. Cosmetic removal of purely aesthetic cysts may not be covered. We can help verify coverage.'],
     ['q' => 'Will facial cyst removal leave a scar?', 'a' => 'All surgical removal leaves some scar, but our specialists use techniques minimally visible scars. The scar typically fades over time and becomes less noticeable with proper aftercare.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Cyst Removal.';
+$cta_heading = 'Get a specialist opinion on facial cyst removal.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -19,11 +19,11 @@ include $path_prefix . 'header.php';
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Facial Cyst Removal in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">Facial cysts require careful surgical removal for natural-looking results. Our specialists at CARE Hospitals, HITEC City provide expert facial cyst removal with minimal scarring.</p>
+<p class="text-lg text-on-surface-variant mb-8">Facial cysts require careful surgical removal for natural-looking results. Our maxillofacial surgeons in Gachibowli provide expert facial cyst removal with minimal scarring.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Facial cyst removal"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Facial cyst removal</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

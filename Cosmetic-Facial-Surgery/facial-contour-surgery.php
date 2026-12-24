@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What is the recovery time for facial contour surgery?', 'a' => 'Initial recovery typically takes 1-2 weeks, during which you may experience swelling and need to follow dietary restrictions. Most patients can return to work and normal activities within 2-3 weeks. However, complete healing and final results emerge over 3-6 months as swelling fully subsides and tissues settle.'],
     ['q' => 'Are the results of facial contour surgery permanent?', 'a' => 'Yes, surgical facial contouring provides permanent results. The bone and tissue changes made during surgery are permanent. While the natural aging process continues, the fundamental improvements to your facial contours remain stable for many years. Maintaining a healthy lifestyle helps preserve your results longer.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Contour Surgery.';
+$cta_heading = 'Get a specialist opinion on facial contour surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -25,7 +25,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Cosmetic Facial Surgery in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Contour Surgery in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Refine and redefine your facial features with precision contour surgery. Dr. Suresh P.L. at CARE Hospitals, HITEC City combines artistic vision with surgical expertise to sculpt naturally beautiful facial contours that enhance your unique beauty.
+                        Refine and redefine your facial features with precision contour surgery. Dr. Suresh P.L. in Gachibowli, Hyderabad combines artistic vision with surgical expertise to sculpt naturally beautiful facial contours that enhance your unique beauty.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -33,10 +33,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Facial contour surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Facial contour surgery consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

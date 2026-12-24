@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Are jaw implants safe and permanent?', 'a' => 'Jaw implants used in cosmetic jaw surgery are made from biocompatible materials that have been extensively used in facial surgery for decades. When placed by experienced surgeons at CARE Hospitals, these implants integrate with surrounding tissue and provide permanent enhancement. As with any implanted material, there\'s a very small risk of complications, but our thorough surgical technique minimizes these concerns.'],
     ['q' => 'Can cosmetic jaw surgery be combined with other procedures?', 'a' => 'Yes, cosmetic jaw surgery is often combined with other facial enhancing procedures for comprehensive results. Common combinations include chin enhancement to complement jaw projection, cheek augmentation for overall facial balance, or neck procedures to enhance the transition from jaw to neck. Combining procedures can provide more complete facial harmony while reducing overall recovery time.'],
 ];
-$cta_heading = 'Get a specialist opinion on cosmetic Jaw Surgery.';
+$cta_heading = 'Get a specialist opinion on cosmetic jaw surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Cosmetic Jaw Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Enhance your jawline aesthetics with precision cosmetic surgery. Our expert maxillofacial surgeons at CARE Hospitals, HITEC City sculpt defined, harmonious jaw contours that complement your facial structure and boost your confidence.
+                    Enhance your jawline aesthetics with precision cosmetic surgery. Our maxillofacial surgeons in Gachibowli sculpt defined, harmonious jaw contours that complement your facial structure and boost your confidence.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Cosmetic jaw surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Cosmetic jaw surgery consultation</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

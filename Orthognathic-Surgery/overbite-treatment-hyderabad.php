@@ -11,7 +11,7 @@ $page_faqs = [
     ['q' => 'How long does overbite treatment take?', 'a' => 'Treatment duration varies. Orthodontic treatment alone takes 18-30 months. Combined orthodontic and surgical treatment takes 2-3 years total including pre and post-surgical orthodontics.'],
     ['q' => 'Is overbite treatment covered by insurance?', 'a' => 'Coverage varies by insurance provider. When overbite correction is medically necessary to improve function, many insurers provide coverage. Purely cosmetic treatment may not be covered.'],
 ];
-$cta_heading = 'Get a specialist opinion on overbite Treatment.';
+$cta_heading = 'Get a specialist opinion on overbite treatment.';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
                     Overbite Treatment in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Achieve proper bite alignment with expert overbite treatment at CARE Hospitals, HITEC City. Our maxillofacial surgeons provide both surgical and orthodontic solutions for severe overbite correction.
+                    Achieve proper bite alignment with specialist overbite treatment in Gachibowli, Hyderabad. Our maxillofacial surgeons provide both surgical and orthodontic solutions for severe overbite correction.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,11 +34,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient with corrected overbite after treatment - Overbite correction"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient with corrected overbite after treatment - Overbite correction</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What is the success rate of sleep apnea surgery?', 'a' => 'Success rates vary by procedure. MMA (jaw advancement) has the highest success rate at 85-90%. Soft tissue surgeries have variable success rates depending on patient selection.'],
     ['q' => 'How long is recovery from sleep apnea surgery?', 'a' => 'Soft tissue surgery recovery is 2-3 weeks. Jaw surgery (MMA) requires 6-8 weeks for initial healing, with full results taking several months.'],
 ];
-$cta_heading = 'Get a specialist opinion on stop Breathing While Sleeping Treatment.';
+$cta_heading = 'Get a specialist opinion on stop breathing while sleeping treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,12 +23,12 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Stop Breathing While Sleeping Treatment in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">If you or your partner notice breathing stopping during sleep, our specialists at CARE Hospitals, HITEC City can help. We offer comprehensive diagnosis and effective treatment for this serious condition.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">If you or your partner notice breathing stopping during sleep, our maxillofacial surgeons in Gachibowli can help. We offer comprehensive diagnosis and effective treatment for this serious condition.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg"><div class="gna-plate w-full h-full" role="img" aria-label="Treatment for breathing cessation during sleep"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Treatment for breathing cessation during sleep</p></div></div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
     <section class="py-section-gap bg-surface-container-low">

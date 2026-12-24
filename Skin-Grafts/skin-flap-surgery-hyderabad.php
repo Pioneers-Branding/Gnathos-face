@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long does flap surgery take?', 'a' => 'Duration varies significantly based on flap type. Simple local flaps may take 1-2 hours. More complex regional flaps take 3-5 hours. Microvascular free flaps, which require connecting small blood vessels under microscope, typically take 6-10 hours. Your surgeon will provide a specific estimate during consultation.'],
     ['q' => 'Will the flap feel normal after healing?', 'a' => 'Flap sensation typically improves over time but may never be completely normal, especially for free flaps. The flap will have some numbness initially and sensation gradually returns partially. Flap texture and color also improve over months but remain somewhat different from surrounding tissue. Most patients find the functional and aesthetic improvement far outweighs these minor differences.'],
 ];
-$cta_heading = 'Get a specialist opinion on skin Flap Surgery.';
+$cta_heading = 'Get a specialist opinion on skin flap surgery.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Skin Flap Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Advanced skin flap surgery at Gnathos Facial for optimal tissue coverage and natural-looking reconstructive outcomes. Expert maxillofacial surgeons at CARE Hospitals, HITEC City.
+                    Advanced skin flap surgery at Gnathos Facial for optimal tissue coverage and natural-looking reconstructive outcomes. Specialist maxillofacial surgeons in Gachibowli, Hyderabad.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Skin flap surgery performed by expert maxillofacial surgeons"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Skin flap surgery performed by expert maxillofacial surgeons</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

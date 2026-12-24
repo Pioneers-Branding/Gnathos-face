@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will the new scar be better than my original scar?', 'a' => 'The goal is to improve the appearance of the scar, not create a new one that looks the same. Proper surgical technique and good healing typically result in a less noticeable revised scar. However, factors like your individual healing response, skin type, and adherence to postoperative care affect the final result.'],
     ['q' => 'Can acne scars be treated with scar revision?', 'a' => 'Some acne scars can be improved with surgical revision, particularly ice pick scars or depressed scars that can be surgically excised. However, many acne scars are better treated with techniques like microneedling, laser therapy, or dermal fillers. Your surgeon will recommend the best approach for your specific acne scars.'],
 ];
-$cta_heading = 'Get a specialist opinion on scar Revision Surgery.';
+$cta_heading = 'Get a specialist opinion on scar revision surgery.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Scar Revision Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Expert scar revision surgery at Gnathos Facial. Our maxillofacial surgeons improve facial scar appearance through advanced surgical techniques for natural-looking results.
+                    Specialist scar revision surgery at Gnathos Facial. Our maxillofacial surgeons improve facial scar appearance through advanced surgical techniques for natural-looking results.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Scar revision surgery performed by expert maxillofacial surgeons"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Scar revision surgery performed by expert maxillofacial surgeons</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

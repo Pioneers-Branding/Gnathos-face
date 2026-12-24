@@ -8,11 +8,11 @@ $breadcrumbs = [['Home', '/'], ['Sleep apnea', '/obstructive-sleep-apnea'], ['Sl
 $page_faqs = [
     ['q' => 'How do I choose a sleep apnea specialist?', 'a' => 'Look for specialists with board certification, surgical experience, and access to comprehensive sleep labs. Our specialists meet all these criteria with 20+ years of experience.'],
     ['q' => 'What tests does a sleep apnea specialist perform?', 'a' => 'Polysomnography (sleep study), physical examination,CBCT imaging, and drug-induced sleep endoscopy help identify the cause and best treatment.'],
-    ['q' => 'Should I see a specialist if CPAP didn\'t work?', 'a' => 'Yes, specialists can evaluate surgical options like MMA that may provide a permanent solution when CPAP fails.'],
+    ['q' => 'Should I see a specialist if CPAP didn\'t work?', 'a' => 'Yes, specialists can evaluate surgical options like MMA that may provide a longer-term option when CPAP fails.'],
     ['q' => 'What is the experience of your specialists?', 'a' => 'Dr. Suresh P.L. has 20+ years and Dr. Navatha Mortha has 15+ years of experience in sleep apnea diagnosis and surgical treatment.'],
     ['q' => 'Where do your specialists practice?', 'a' => 'Our specialists practice at CARE Hospitals, Hyderabad - a leading healthcare facility with full diagnostic and surgical capabilities.'],
 ];
-$cta_heading = 'Get a specialist opinion on sleep Apnea Specialist.';
+$cta_heading = 'Get a specialist opinion on sleep apnea specialist.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,12 +23,12 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Sleep Apnea Specialist in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Consult expert sleep apnea specialists at CARE Hospitals, HITEC City. Our specialists offer comprehensive diagnosis and surgical treatment for sleep apnea.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Consult specialist sleep apnea specialists in Gachibowli, Hyderabad. Our specialists offer comprehensive diagnosis and surgical treatment for sleep apnea.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg"><div class="gna-plate w-full h-full" role="img" aria-label="Sleep apnea specialist"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Sleep apnea specialist</p></div></div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
     <section class="py-section-gap bg-surface">
@@ -74,7 +74,7 @@ include $path_prefix . 'header.php';
             <div class="space-y-4">
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">How do I choose a sleep apnea specialist?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Look for specialists with board certification, surgical experience, and access to comprehensive sleep labs. Our specialists meet all these criteria with 20+ years of experience.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">What tests does a sleep apnea specialist perform?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Polysomnography (sleep study), physical examination,CBCT imaging, and drug-induced sleep endoscopy help identify the cause and best treatment.</div></details>
-                <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Should I see a specialist if CPAP didn't work?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Yes, specialists can evaluate surgical options like MMA that may provide a permanent solution when CPAP fails.</div></details>
+                <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Should I see a specialist if CPAP didn't work?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Yes, specialists can evaluate surgical options like MMA that may provide a longer-term option when CPAP fails.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">What is the experience of your specialists?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Dr. Suresh P.L. has 20+ years and Dr. Navatha Mortha has 15+ years of experience in sleep apnea diagnosis and surgical treatment.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Where do your specialists practice?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Our specialists practice at CARE Hospitals, HITEC City, Hyderabad - a leading healthcare facility with full diagnostic and surgical capabilities.</div></details>
             </div>

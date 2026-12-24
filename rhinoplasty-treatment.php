@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'What is the cost of rhinoplasty in Hyderabad?', 'a' => 'Rhinoplasty costs vary based on the complexity of the procedure, whether functional corrections are needed, and hospital charges. We provide detailed cost estimates during consultation after evaluating your specific needs. Some functional procedures may be partially covered by insurance if deemed medically necessary.'],
     ['q' => 'How long until I see the final results?', 'a' => 'While you\'ll see significant improvement within the first 6 weeks as major swelling resolves, the final refined result emerges over 12-18 months. The nasal tip takes longest to settle and may feel firm or slightly elevated initially before softening into its final position.'],
 ];
-$cta_heading = 'Get a specialist opinion on rhinoplasty Surgery.';
+$cta_heading = 'Get a specialist opinion on rhinoplasty surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -36,11 +36,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Rhinoplasty surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Rhinoplasty surgery consultation</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'Are oral cysts cancer?', 'a' => 'Most oral cysts are benign (non-cancerous). However, some types like odontogenic keratocysts are more aggressive and require careful treatment. All cysts should be evaluated by a specialist.'],
     ['q' => 'Do oral cysts need to be removed?', 'a' => 'Treatment depends on cyst size, location, and type. Small asymptomatic cysts may be monitored, while larger or aggressive cysts typically require surgical removal to prevent bone damage or recurrence.'],
 ];
-$cta_heading = 'Get a specialist opinion on oral Cyst Treatment.';
+$cta_heading = 'Get a specialist opinion on oral cyst treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -19,11 +19,11 @@ include $path_prefix . 'header.php';
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Oral Cyst Treatment in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">Oral cysts are fluid-filled or semi-solid growths that may require treatment. Our specialists at CARE Hospitals, HITEC City provide accurate diagnosis and effective treatment for all types of oral cysts.</p>
+<p class="text-lg text-on-surface-variant mb-8">Oral cysts are fluid-filled or semi-solid growths that may require treatment. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective treatment for all types of oral cysts.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Oral cyst treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Oral cyst treatment</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

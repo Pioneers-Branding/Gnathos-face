@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Plastic Reconstruction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Plastic reconstruction surgery in Hyderabad at CARE Hospitals. Our maxillofacial surgeons provide comprehensive facial plastic surgery for trauma, tumors, and.';
+$page_description = 'Reconstructive facial surgery in Hyderabad for injuries, tumours and deformities, restoring function and appearance. Consult surgeons in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/plastic-reconstruction-surgery-hyderabad';
 $page_about = 'Plastic Reconstruction Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Plastic Reconstruction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can plastic reconstruction fix previous surgery results?', 'a' => 'Yes, secondary or revision reconstruction can often improve results from previous surgeries. This may involve correcting asymmetry, improving contour, revising scars, or addressing functional issues. Your surgeon will assess your specific situation and discuss what improvements are possible.'],
     ['q' => 'How do I choose the right surgeon for plastic reconstruction?', 'a' => 'Look for a surgeon with extensive experience specifically in facial reconstruction. Board certification in oral and maxillofacial surgery or plastic surgery indicates proper training. Review before and after photos of similar cases. During consultation, assess whether the surgeon understands your goals and explains options clearly.'],
 ];
-$cta_heading = 'Get a specialist opinion on plastic Reconstruction Surgery.';
+$cta_heading = 'Get a specialist opinion on plastic reconstruction surgery.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Plastic Reconstruction Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Expert plastic reconstruction surgery at Gnathos Facial. Our maxillofacial surgeons restore facial form and function after trauma, tumor removal, and congenital conditions.
+                    Specialist plastic reconstruction surgery at Gnathos Facial. Our maxillofacial surgeons restore facial form and function after trauma, tumor removal, and congenital conditions.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Plastic reconstruction surgery performed by expert maxillofacial surgeons"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Plastic reconstruction surgery performed by expert maxillofacial surgeons</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

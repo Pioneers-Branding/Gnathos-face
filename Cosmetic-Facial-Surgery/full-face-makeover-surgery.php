@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long is the recovery for a full face makeover?', 'a' => 'Full face makeover recovery is extended compared to single-area procedures. Initial swelling and recovery typically spans 2-4 weeks before returning to normal activities. Complete healing and final results develop over 6-12 months as all treated areas settle into their transformed state. Your surgical team provides detailed recovery guidance and support throughout the process at our Hyderabad center.'],
     ['q' => 'What is the cost of full face makeover surgery in Hyderabad?', 'a' => 'Costs depend on the specific procedures involved in your makeover plan. During consultation at our Hyderabad center, we provide detailed estimates covering all aspects of your transformation. We offer various payment options and financing to help make comprehensive facial transformation accessible for qualified patients.'],
 ];
-$cta_heading = 'Get a specialist opinion on full Face Makeover Surgery.';
+$cta_heading = 'Get a specialist opinion on full face makeover surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Full Face Makeover Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Achieve a complete facial transformation with comprehensive makeover surgery. Our expert surgical team at CARE Hospitals, HITEC City combines multiple procedures to create harmonious, natural-looking enhancement across your entire face.
+                    Achieve a complete facial transformation with comprehensive makeover surgery. Our expert surgical team in Gachibowli, Hyderabad combines multiple procedures to create harmonious, natural-looking enhancement across your entire face.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Full face makeover surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Full face makeover surgery</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

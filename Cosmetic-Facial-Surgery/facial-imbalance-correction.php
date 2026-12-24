@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will facial imbalance correction affect my bite or chewing?', 'a' => 'When facial imbalance involves jaw discrepancies, correction often improves bite function rather than harming it. However, there\'s typically an adjustment period following surgery where you\'ll need to eat soft foods while your bite settles into its new position. Our team coordinates with dental specialists to ensure optimal occlusal outcomes alongside improved facial balance.'],
     ['q' => 'Is facial imbalance correction covered by insurance?', 'a' => 'Insurance coverage depends on whether the procedure is deemed medically necessary versus purely cosmetic. If facial imbalance causes functional problems such as difficulty chewing, speaking, or breathing, insurance may provide coverage. Additionally, if the imbalance results from trauma or congenital conditions, coverage may be available. Our Hyderabad team can help determine potential insurance coverage and discuss financing options.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Imbalance Correction.';
+$cta_heading = 'Get a specialist opinion on facial imbalance correction.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Facial Imbalance Correction in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Restore facial harmony and balance through precision correction surgery. Our expert maxillofacial surgeons at CARE Hospitals, HITEC City address facial imbalance to help you achieve natural symmetry and proportion.
+                    Restore facial harmony and balance through precision correction surgery. Our maxillofacial surgeons in Gachibowli address facial imbalance to help you achieve natural symmetry and proportion.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Facial imbalance correction consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Facial imbalance correction consultation</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

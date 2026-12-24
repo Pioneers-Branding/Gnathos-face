@@ -15,7 +15,7 @@ $page_faqs = [
     ['q' => 'Is facial asymmetry treatment covered by insurance?', 'a' => 'Coverage depends on medical necessity. Functional problems like difficulty chewing, jaw pain, or breathing issues often qualify. Purely cosmetic concerns may not be covered. Our team can help determine your coverage.'],
     ['q' => 'How long do the results of facial asymmetry treatment last?', 'a' => 'The results are permanent. Once the bones heal in their new balanced position, the facial symmetry correction is stable for life. Natural aging may cause some changes over time.'],
 ];
-$cta_heading = 'Get a specialist opinion on face Asymmetry Treatment.';
+$cta_heading = 'Get a specialist opinion on face asymmetry treatment.';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -30,7 +30,7 @@ include $path_prefix . 'header.php';
                     Face Asymmetry Treatment in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Restore facial balance and harmony with expert face asymmetry treatment at CARE Hospitals, HITEC City. Our maxillofacial surgeons correct uneven facial features, jaw asymmetry, and facial imbalance using advanced surgical techniques for natural-looking results.
+                    Restore facial balance and harmony with specialist face asymmetry treatment in Gachibowli, Hyderabad. Our maxillofacial surgeons correct uneven facial features, jaw asymmetry, and facial imbalance using advanced surgical techniques for natural-looking results.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -38,11 +38,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient with balanced facial features after face asymmetry treatment - Facial correction"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient with balanced facial features after face asymmetry treatment - Facial correction</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

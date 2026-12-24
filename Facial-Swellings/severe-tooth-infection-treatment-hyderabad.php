@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'How quickly must a spreading tooth infection be treated?', 'a' => 'A spreading tooth infection can double in size within hours. Once the airway or systemic symptoms appear (difficulty swallowing, fever, neck stiffness), it is a medical emergency requiring immediate hospitalization. If you have facial swelling from a tooth infection, you should be seen the same day.'],
     ['q' => 'Will I need to have my tooth removed?', 'a' => 'Not always — if the tooth is structurally sound and the bone around it is not completely destroyed, root canal therapy can save the tooth after the infection is controlled. Our surgeons assess tooth restorability as part of the emergency evaluation and will always attempt to preserve teeth where viable.'],
 ];
-$cta_heading = 'Get a specialist opinion on severe Tooth Infection.';
+$cta_heading = 'Get a specialist opinion on severe tooth infection.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Emergency Dental Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Severe Tooth Infection: Emergency Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">A severe tooth infection can spread rapidly to surrounding facial tissues, the jawbone, or even the bloodstream. Our oral surgeons at CARE Hospitals, HITEC City provide emergency treatment to drain infections, preserve teeth where possible, and prevent life-threatening complications.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">A severe tooth infection can spread rapidly to surrounding facial tissues, the jawbone, or even the bloodstream. Our oral surgeons in Gachibowli, Hyderabad provide emergency treatment to drain infections, preserve teeth where possible, and prevent life-threatening complications.</p>
 <a href="tel:+919000666476" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Get Emergency Treatment</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

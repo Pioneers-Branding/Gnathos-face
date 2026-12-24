@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'Will I need surgery for my jaw clicking?', 'a' => 'Surgery is typically considered only when conservative treatments fail to provide adequate relief, or if the clicking progresses to jaw locking. Minimally invasive procedures like TMJ arthroscopy can be highly effective for disc repositioning. Your specialist will recommend the most appropriate treatment based on your specific condition.'],
     ['q' => 'Can jaw clicking come back after treatment?', 'a' => 'Jaw clicking can potentially recur, especially if underlying factors like teeth grinding, stress, or poor posture persist. Ongoing maintenance with jaw exercises, stress management, and regular follow-ups can help prevent recurrence. Your treatment team will provide guidance for long-term management.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Clicking Sound Treatment.';
+$cta_heading = 'Get a specialist opinion on jaw clicking sound treatment.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Jaw Clicking Sound Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Find effective relief from jaw clicking and popping sounds. Our specialists at CARE Hospitals, HITEC City provide advanced diagnosis and treatment for TMJ-related clicking using modern therapeutic and surgical approaches.
+                    Find effective relief from jaw clicking and popping sounds. Our maxillofacial surgeons in Gachibowli provide advanced diagnosis and treatment for TMJ-related clicking using modern therapeutic and surgical approaches.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Patient consultation for jaw clicking treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient consultation for jaw clicking treatment</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

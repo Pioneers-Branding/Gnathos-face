@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'Are lumps inside the cheek cancer?', 'a' => 'Most lumps inside the cheek are benign (non-cancerous) like fibromas or mucoceles. However, any persistent lump should be evaluated by a specialist, especially if it grows, changes color, or has irregular borders.'],
     ['q' => 'How are cheek lumps treated?', 'a' => 'Treatment depends on the type of lump. Most benign lumps are surgically removed for both treatment and diagnosis. The removed tissue is always sent for histopathological analysis to confirm the diagnosis.'],
 ];
-$cta_heading = 'Get a specialist opinion on lump Inside Cheek Treatment.';
+$cta_heading = 'Get a specialist opinion on lump inside cheek treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -19,11 +19,11 @@ include $path_prefix . 'header.php';
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Lump Inside Cheek Treatment in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">A lump inside the cheek can result from various conditions and requires expert evaluation. Our specialists at CARE Hospitals, HITEC City provide accurate diagnosis and effective treatment for all types of cheek lumps.</p>
+<p class="text-lg text-on-surface-variant mb-8">A lump inside the cheek can result from various conditions and requires specialist evaluation. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective treatment for all types of cheek lumps.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Lump inside cheek treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Lump inside cheek treatment</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

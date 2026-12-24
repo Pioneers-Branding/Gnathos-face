@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'What is the prognosis for oral cancer?', 'a' => 'Prognosis depends heavily on the stage at diagnosis. Early-stage oral cancers (stage I and II) have excellent survival rates exceeding 80-90% with appropriate treatment. Advanced cancers require more aggressive therapy but still have meaningful survival rates. Early detection is crucial, which is why any persistent mouth lesion lasting more than 2 weeks should be evaluated promptly.'],
     ['q' => 'Will I need follow-up care after treatment?', 'a' => 'Yes, long-term follow-up is essential. You will have regular appointments for clinical examination and imaging to monitor for recurrence. Most follow-up visits are frequent initially (every 1-3 months) and become less frequent over time. Survivors also need monitoring for second primary cancers and management of treatment-related side effects.'],
 ];
-$cta_heading = 'Get a specialist opinion on oral Cancer Treatment.';
+$cta_heading = 'Get a specialist opinion on oral cancer treatment.';
 $cta_topic = 'Mouth ulcer, patch or lump (oral cancer screening)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Comprehensive Oral Cancer Treatment</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Expert surgical care for oral cancer at CARE Hospitals, HITEC City. From early detection to advanced reconstruction, our team provides compassionate, evidence-based treatment led by Dr. Suresh P.L.
+                        Specialist surgical care for oral cancer in Gachibowli, Hyderabad. From early detection to advanced reconstruction, our team provides compassionate, evidence-based treatment led by Dr. Suresh P.L.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Maxillofacial surgeon in consultation - oral cancer treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Maxillofacial surgeon in consultation - oral cancer treatment</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

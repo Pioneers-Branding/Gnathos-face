@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long does facial cyst surgery take?', 'a' => 'The duration varies based on lesion size, depth, and complexity. Simple superficial cysts can be removed in 15-30 minutes under local anesthesia. Larger or deeper lesions, particularly those requiring reconstruction, may take 1-2 hours or longer. Your surgeon will provide a time estimate during consultation.'],
     ['q' => 'What type of anesthesia is used for facial cyst removal?', 'a' => 'Most facial cyst removals are performed under local anesthesia, sometimes with mild sedation for patient comfort. Small, superficial lesions can often be removed with local anesthesia alone. Larger lesions or those in sensitive areas may be treated under general anesthesia or sedation. Your surgeon will recommend the safest option for your specific case.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Cyst & Tumor Treatment.';
+$cta_heading = 'Get a specialist opinion on facial cyst & tumor treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -25,7 +25,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Expert Facial Cyst & Tumor Treatment</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Experience precise diagnosis and expert surgical care for facial cysts and tumors with Dr. Suresh P.L. at CARE Hospitals, HITEC City. From benign skin lesions to complex facial masses requiring meticulous removal.
+                        Experience precise diagnosis and specialist surgical care for facial cysts and tumors with Dr. Suresh P.L. in Gachibowli, Hyderabad. From benign skin lesions to complex facial masses requiring meticulous removal.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -33,10 +33,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Facial examination with precision diagnostic equipment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Facial examination with precision diagnostic equipment</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

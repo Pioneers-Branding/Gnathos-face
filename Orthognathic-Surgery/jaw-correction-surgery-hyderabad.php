@@ -15,7 +15,7 @@ $page_faqs = [
     ['q' => 'Is jaw correction surgery covered by insurance?', 'a' => 'Coverage depends on medical necessity. Functional problems like difficulty chewing, breathing issues, or speech problems often qualify. Purely cosmetic concerns may not be covered. Our team can help determine your insurance coverage.'],
     ['q' => 'How long do the results of jaw correction surgery last?', 'a' => 'The results of jaw correction surgery are permanent. Once the bones heal in their new position, the correction is stable for life. However, natural aging and dental changes may occur over time, which is why regular dental follow-up is recommended.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on jaw correction surgery.';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -30,7 +30,7 @@ include $path_prefix . 'header.php';
                     Jaw Correction Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Achieve proper jaw alignment and facial harmony with expert jaw correction surgery at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in correcting asymmetric jaws, misaligned bites, and facial deformities using advanced orthognathic techniques.
+                    Achieve proper jaw alignment and facial harmony with specialist jaw correction surgery in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in correcting asymmetric jaws, misaligned bites, and facial deformities using advanced orthognathic techniques.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -38,11 +38,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient with corrected jaw alignment after jaw correction surgery - Jaw correction"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient with corrected jaw alignment after jaw correction surgery - Jaw correction</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 
@@ -289,7 +287,7 @@ include $path_prefix . 'header.php';
             <div class="text-center mb-16">
                 <h2 class="font-headline-md text-headline-md text-primary mb-4">Comprehensive Treatment Pathways</h2>
                 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-                    Based on your condition and goals, our surgeons recommend the most appropriate approach for optimal outcomes.
+                    Based on your condition and goals, our surgeons recommend the most appropriate approach.
                 </p>
             </div>
             <div class="grid md:grid-cols-2 gap-8">

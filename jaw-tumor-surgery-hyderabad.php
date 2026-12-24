@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'Is jaw tumor surgery major surgery?', 'a' => 'Jaw tumor surgery is typically major surgery performed under general anesthesia. The extent depends on tumor size and location. Our specialists use advanced techniques to minimize complications and maximize functional and aesthetic outcomes.'],
     ['q' => 'Will jaw tumor surgery affect my appearance?', 'a' => 'Our surgeons prioritize both tumor removal and aesthetic outcome. Reconstruction may be performed immediately to maintain facial contour. We work with you to achieve the best possible functional and cosmetic results.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Tumor Surgery.';
+$cta_heading = 'Get a specialist opinion on jaw tumor surgery.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -19,11 +19,11 @@ include $path_prefix . 'header.php';
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Jaw Tumor Surgery in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">Jaw tumors require specialized surgical care. Our specialists at CARE Hospitals, HITEC City provide expert surgical removal of jaw tumors with jaw reconstruction when needed.</p>
+<p class="text-lg text-on-surface-variant mb-8">Jaw tumors require specialized surgical care. Our maxillofacial surgeons in Gachibowli provide expert surgical removal of jaw tumors with jaw reconstruction when needed.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Jaw tumor surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Jaw tumor surgery</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -31,7 +31,7 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12">
 <div class="text-center mb-16">
 <h2 class="text-3xl text-primary font-semibold mb-4">Types of Jaw Tumors We Treat Surgically</h2>
-<p class="text-lg text-on-surface-variant max-w-2xl mx-auto">We surgically treat various benign and malignant jaw tumors with excellent outcomes.</p>
+<p class="text-lg text-on-surface-variant max-w-2xl mx-auto">We surgically treat various benign and malignant jaw tumors.</p>
 </div>
 <div class="grid md:grid-cols-3 gap-8">
 <div class="bg-white p-8 rounded-xl shadow-sm border border-surface-variant">

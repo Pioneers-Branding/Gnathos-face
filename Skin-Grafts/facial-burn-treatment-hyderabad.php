@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Burn Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Facial burn treatment in Hyderabad at CARE Hospitals. Our maxillofacial surgeons provide comprehensive burn care including acute treatment, reconstruction, and.';
+$page_description = 'Facial burn care in Hyderabad: acute wound management, skin grafts, scar release and reconstruction. Speak to maxillofacial surgeons in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/facial-burn-treatment-hyderabad';
 $page_about = 'Facial Burn Treatment';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Facial Burn Treatment', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long does burn scar rehabilitation take?', 'a' => 'Burn scar rehabilitation is a long-term process. Initial treatment may take weeks to months, but full scar maturation continues for 1-2 years or longer. Ongoing scar care including moisturizing, sun protection, and therapy is typically continued indefinitely to maintain results.'],
     ['q' => 'Can facial function be restored after burns?', 'a' => 'Facial function lost due to burn scar contractures can often be restored through surgical release and reconstruction. Common areas needing treatment include eyelid function, mouth opening, and neck movement. Our team works to restore both appearance and function for burn survivors.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Burn Treatment.';
+$cta_heading = 'Get a specialist opinion on facial burn treatment.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Facial Burn Treatment in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Expert facial burn treatment at Gnathos Facial. Our maxillofacial surgeons provide comprehensive care from acute burn management to reconstructive surgery.
+                    Specialist facial burn treatment at Gnathos Facial. Our maxillofacial surgeons provide comprehensive care from acute burn management to reconstructive surgery.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Facial burn treatment performed by expert maxillofacial surgeons"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Facial burn treatment performed by expert maxillofacial surgeons</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

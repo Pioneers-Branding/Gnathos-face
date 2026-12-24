@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Pain Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Jaw pain treatment in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers advanced TMJ pain relief with surgical and non-surgical solutions for.';
+$page_description = 'Jaw pain treatment in Hyderabad: causes, examination and options from splints and physiotherapy to arthroscopy. Consult TMJ surgeons in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/tmj/jaw-pain-treatment-hyderabad';
 $page_about = 'Jaw Pain Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Jaw Pain Treatment', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'What is TMJ arthroscopy and when is it recommended?', 'a' => 'TMJ arthroscopy is a minimally invasive surgical procedure where a small camera is inserted into the joint to diagnose and treat problems. It is recommended when conservative treatments have not provided sufficient relief and a more definitive treatment is needed. It offers faster recovery compared to open surgery.'],
     ['q' => 'How long does it take to recover from jaw pain treatment?', 'a' => 'Recovery varies depending on the treatment. With conservative management, most patients see improvement within weeks. After TMJ arthroscopy, recovery typically takes 1-2 weeks for initial healing, with full benefits appearing over 3-6 months. Your doctor will provide a personalized timeline based on your condition.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Pain Treatment.';
+$cta_heading = 'Get a specialist opinion on jaw pain treatment.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Jaw Pain Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Find lasting relief from jaw pain with expert treatment at CARE Hospitals, HITEC City. Dr. Suresh P.L. and our team provide comprehensive TMJ pain solutions using advanced techniques for effective, long-lasting comfort.
+                    Get a specialist assessment of jaw pain with specialist treatment in Gachibowli, Hyderabad. Dr. Suresh P.L. and our team provide comprehensive TMJ pain solutions using advanced techniques and a clear plan for your symptoms.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Patient consultation for jaw pain treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient consultation for jaw pain treatment</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -48,7 +46,7 @@ include $path_prefix . 'header.php';
 <div class="text-center mb-16">
 <h2 class="font-headline-md text-headline-md text-primary mb-4">Understanding Jaw Pain and TMJ Disorders</h2>
 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-                Jaw pain can result from various conditions affecting the temporomandibular joint (TMJ), jaw musicians, or surrounding structures. Understanding the cause is essential for effective treatment.
+                Jaw pain can result from various conditions affecting the temporomandibular joint (TMJ), jaw muscles, or surrounding structures. Understanding the cause is essential for effective treatment.
             </p>
 </div>
 <div class="grid md:grid-cols-3 gap-8">
@@ -65,7 +63,7 @@ include $path_prefix . 'header.php';
 <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-surface-variant hover-lift">
 <span class="material-symbols-outlined text-4xl text-secondary mb-4 icon-fill-1">local_hospital</span>
 <h3 class="font-headline-sm text-xl text-primary mb-3">Trauma and Injury</h3>
-<p class="text-on-surface-variant">Facial injuries, dental procedures, orwhiplash can lead to temporomandibular joint dysfunction and pain.</p>
+<p class="text-on-surface-variant">Facial injuries, dental procedures, or whiplash can lead to temporomandibular joint dysfunction and pain.</p>
 </div>
 </div>
 </div>

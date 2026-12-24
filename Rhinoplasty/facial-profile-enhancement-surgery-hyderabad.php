@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What role does the chin play in facial profile?', 'a' => 'The chin position significantly affects profile perception. A weak chin makes the nose appear more prominent; a strong chin balances a large nose. Chin surgery often accompanies rhinoplasty for optimal profile balance.'],
     ['q' => 'How long does facial profile enhancement surgery take?', 'a' => 'Surgery duration depends on procedures performed—2-3 hours for rhinoplasty alone, 4-6 hours if combining multiple procedures. Recovery follows combined procedure timelines with slightly longer healing.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Profile Enhancement Surgery.';
+$cta_heading = 'Get a specialist opinion on facial profile enhancement surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -33,7 +33,7 @@ include $path_prefix . 'header.php';
                     Facial Profile Enhancement Surgery in Hyderabad
                 </h1>
                 <p class="text-xl md:text-2xl text-white/80 mb-8 max-w-3xl mx-auto">
-                    Balance Your Entire Profile for Harmony. Expert Comprehensive Profile Surgery at CARE Hospitals, HITEC City.
+                    Balance Your Entire Profile for Harmony. Expert Comprehensive Profile Surgery in Gachibowli, Hyderabad.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#treatment" class="bg-white text-care-blue px-8 py-4 rounded-full font-semibold hover:bg-warm-deep transition text-lg">

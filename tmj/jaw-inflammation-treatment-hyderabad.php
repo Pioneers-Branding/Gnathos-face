@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'Can stress cause jaw inflammation?', 'a' => 'Yes, stress can contribute to jaw inflammation through increased clenching and grinding, which puts stress on the TMJ and jaw muscles. Stress management and protective appliances like night guards can help.'],
     ['q' => 'When should I see a doctor for jaw inflammation?', 'a' => 'See a specialist if jaw swelling is severe or worsening, accompanied by fever, causing significant difficulty opening the mouth, persistent for more than a week, or recurrent despite home care.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Inflammation Treatment.';
+$cta_heading = 'Get a specialist opinion on jaw inflammation treatment.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Expert Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Jaw Inflammation Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Experiencing jaw swelling or joint inflammation? Expert diagnosis and treatment at CARE Hospitals, HITEC City. Dr. Suresh P.L. offers effective solutions for TMJ inflammation.
+                    Experiencing jaw swelling or joint inflammation? Specialist diagnosis and treatment in Gachibowli, Hyderabad. Dr. Suresh P.L. offers treatment options for TMJ inflammation.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Treatment for jaw inflammation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Treatment for jaw inflammation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -173,7 +171,7 @@ include $path_prefix . 'header.php';
 <div class="text-center mb-16">
 <h2 class="font-headline-md text-headline-md text-primary mb-4">Your TMJ Specialist</h2>
 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-                Expert care from a highly experienced oral and maxillofacial surgeon.
+                Specialist care from a highly experienced oral and maxillofacial surgeon.
             </p>
 </div>
 <div class="bg-surface-container-lowest rounded-xl shadow-sm border border-surface-variant p-8 md:p-12">
@@ -187,7 +185,7 @@ include $path_prefix . 'header.php';
 <h3 class="font-headline-md text-headline-md text-primary mb-2">Dr. Suresh P.L.</h3>
 <p class="text-secondary font-semibold mb-4">Oral and Maxillofacial Surgeon</p>
 <p class="text-on-surface-variant mb-6 leading-relaxed">
-                        Dr. Suresh P.L. specializes in treating jaw inflammation conditions. With 20+ years of experience in TMJ disorders, he provides effective solutions for patients experiencing jaw swelling and joint inflammation.
+                        Dr. Suresh P.L. specializes in treating jaw inflammation conditions. With 20+ years of experience in TMJ disorders, he provides treatment options for patients experiencing jaw swelling and joint inflammation.
                     </p>
 <div class="grid md:grid-cols-2 gap-4">
 <div class="flex items-center gap-3">

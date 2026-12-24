@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long does recovery from snoring surgery take?', 'a' => 'Minimally invasive procedures like radiofrequency ablation require 1-2 weeks recovery. Traditional soft palate surgery requires 2-3 weeks with diet restrictions.'],
     ['q' => 'Do snoring mouthpieces really work?', 'a' => 'Custom-fitted oral appliances are effective for many patients with mild to moderate snoring. They work by advancing the jaw to keep airways more open during sleep.'],
 ];
-$cta_heading = 'Get a specialist opinion on loud Snoring Treatment.';
+$cta_heading = 'Get a specialist opinion on loud snoring treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,12 +23,12 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Loud Snoring Treatment in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Find relief from disruptive loud snoring. Our specialists at CARE Hospitals, HITEC City offer effective treatments to restore peaceful sleep for you and your partner.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Find relief from disruptive loud snoring. Our maxillofacial surgeons in Gachibowli offer effective treatments to restore peaceful sleep for you and your partner.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg"><div class="gna-plate w-full h-full" role="img" aria-label="Loud snoring treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Loud snoring treatment</p></div></div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
     <section class="py-section-gap bg-surface-container-low">

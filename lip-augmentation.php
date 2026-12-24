@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'What are the risks of lip augmentation?', 'a' => 'When performed by qualified surgeons, lip augmentation is very safe. Minor risks include swelling, bruising, and temporary asymmetry. Rare complications can include infection, lumps, or allergic reaction. HA fillers can be dissolved if needed. Surgical complications are rare but include prolonged swelling or sensory changes. We discuss all risks during your consultation.'],
     ['q' => 'How much does lip augmentation cost in Hyderabad?', 'a' => 'Costs vary based on the technique chosen. Dermal fillers typically range from INR 15,000-50,000 depending on the filler brand and amount needed. Surgical options are more expensive due to operating room time and longer procedure. During your consultation at CARE Hospitals, we provide detailed cost estimates based on your personalized treatment plan.'],
 ];
-$cta_heading = 'Get a specialist opinion on lip Augmentation Treatment for Naturally Fuller Lips.';
+$cta_heading = 'Get a specialist opinion on lip augmentation treatment for naturally fuller lips.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -36,11 +36,9 @@ include $path_prefix . 'header.php';
                 </a>
             </div>
         </div>
-        <div class="md:col-span-6 relative mt-12 md:mt-0">
-            <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                <div class="gna-plate w-full h-full" role="img" aria-label="Professional lip augmentation treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Professional lip augmentation treatment</p></div>
-            </div>
-        </div>
+        <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
     </div>
 </section>
 

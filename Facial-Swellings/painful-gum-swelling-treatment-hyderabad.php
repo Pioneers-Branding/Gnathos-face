@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'Can a gumboil heal on its own?', 'a' => 'No — a gumboil represents an active bacterial infection. It may temporarily reduce in size if the pus drains into the mouth, but the source tooth infection remains. Without treatment of the source (root canal or extraction), the gumboil recurs. Antibiotics alone without addressing the cause are not a cure.'],
     ['q' => 'Will I need my tooth removed for a gumboil?', 'a' => 'Not necessarily — if the tooth is structurally sound and there is sufficient bone support, root canal treatment can eliminate the infection and save the tooth. Extraction is reserved for non-restorable teeth or teeth with severe periodontal bone loss. Our surgeons always assess whether a tooth can be saved first.'],
 ];
-$cta_heading = 'Get a specialist opinion on painful Gum Swelling.';
+$cta_heading = 'Get a specialist opinion on painful gum swelling.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Gum & Periodontal Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Painful Gum Swelling: Causes and Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">A painful swollen gum near a tooth can be a gumboil, periodontal abscess, or pericoronitis — all requiring prompt diagnosis and treatment. Our oral surgeons at CARE Hospitals, HITEC City provide expert gum swelling evaluation and targeted treatment.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">A painful swollen gum near a tooth can be a gumboil, periodontal abscess, or pericoronitis — all requiring prompt diagnosis and treatment. Our oral surgeons in Gachibowli, Hyderabad provide expert gum swelling evaluation and targeted treatment.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Evaluation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

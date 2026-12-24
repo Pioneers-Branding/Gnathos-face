@@ -28,7 +28,10 @@ foreach ($it as $f) {
     if (preg_match("/\\\$canonical_url\s*=\s*['\"]([^'\"]+)['\"]/", $src, $m) && rtrim($m[1], '/') !== rtrim($loc, '/')) continue;
     $depth = substr_count(parse_url($loc, PHP_URL_PATH), '/');
     $prio = $loc === $site . '/' ? '1.0' : (str_starts_with($rel, 'blogs/') ? '0.6' : ($depth <= 1 ? '0.9' : '0.5'));
-    $git = trim((string) @shell_exec('git -C ' . escapeshellarg($root) . ' log -1 --format=%cs -- ' . escapeshellarg($rel) . ' 2>' . (PHP_OS_FAMILY === 'Windows' ? 'NUL' : '/dev/null')));
+    $null = PHP_OS_FAMILY === 'Windows' ? 'NUL' : '/dev/null';
+    // Uncommitted edits count as changed today; otherwise use the last commit that touched the file
+    $dirty = trim((string) @shell_exec('git -C ' . escapeshellarg($root) . ' status --porcelain -- ' . escapeshellarg($rel) . ' 2>' . $null));
+    $git = $dirty !== '' ? date('Y-m-d') : trim((string) @shell_exec('git -C ' . escapeshellarg($root) . ' log -1 --format=%cs -- ' . escapeshellarg($rel) . ' 2>' . $null));
     $urls[$loc] = [$git ?: date('Y-m-d', filemtime($f->getPathname())), $prio];
 }
 ksort($urls);

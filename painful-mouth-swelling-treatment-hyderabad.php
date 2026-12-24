@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'What should I do for painful mouth swelling at home?', 'a' => 'For temporary relief, you can rinse with warm salt water, apply cold compresses to the outside of the cheek, take over-the-counter pain relievers, and avoid very hot or spicy foods. However, painful swelling usually requires professional treatment.'],
     ['q' => 'When should I seek urgent care for painful mouth swelling?', 'a' => 'Seek immediate care if you have difficulty breathing or swallowing, fever above 101°F, swelling rapidly spreading, severe pain not relieved by medication, or swelling after dental procedure.'],
 ];
-$cta_heading = 'Get a specialist opinion on painful Mouth Swelling Treatment.';
+$cta_heading = 'Get a specialist opinion on painful mouth swelling treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -19,11 +19,11 @@ include $path_prefix . 'header.php';
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Painful Mouth Swelling Treatment in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">Painful mouth swelling requires prompt evaluation. Our specialists at CARE Hospitals, HITEC City provide rapid diagnosis and effective treatment to relieve your pain and address the underlying cause.</p>
+<p class="text-lg text-on-surface-variant mb-8">Painful mouth swelling requires prompt evaluation. Our maxillofacial surgeons in Gachibowli provide rapid diagnosis and effective treatment to relieve your pain and address the underlying cause.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Painful mouth swelling treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Painful mouth swelling treatment</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

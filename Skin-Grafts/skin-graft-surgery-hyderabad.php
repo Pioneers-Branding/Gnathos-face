@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long does it take for the graft to take fully?', 'a' => 'Initial graft take occurs within the first 1-2 weeks. However, full integration and maturation takes several months. Complete graft maturation can take 6-12 months or longer.'],
     ['q' => 'Can a failed graft be repeated?', 'a' => 'Yes, skin grafting can be repeated if the initial graft fails. Before repeat grafting, the wound is reassessed to identify and address factors that may have contributed to the failure. Alternative techniques such as flap surgery may also be considered.'],
 ];
-$cta_heading = 'Get a specialist opinion on skin Graft Surgery.';
+$cta_heading = 'Get a specialist opinion on skin graft surgery.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Skin Graft Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Expert skin graft surgery at Gnathos Facial. Our maxillofacial surgeons perform skin grafting for wounds, burns, and surgical defects with excellent outcomes.
+                    Specialist skin graft surgery at Gnathos Facial. Our maxillofacial surgeons perform skin grafting for wounds, burns, and surgical defects.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Skin graft surgery performed by expert maxillofacial surgeons"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Skin graft surgery performed by expert maxillofacial surgeons</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Cosmetic Nose Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Cosmetic nose surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer aesthetic rhinoplasty for enhanced facial beauty and.';
+$page_description = 'Cosmetic nose surgery in Hyderabad: what aesthetic rhinoplasty can change, how it is planned, recovery and risks. Consult Dr. Navatha Mortha in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/cosmetic-nose-surgery-hyderabad';
 $page_about = 'Cosmetic Nose Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Cosmetic Nose Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will cosmetic surgery affect my breathing?', 'a' => 'We take care to maintain or improve nasal function. In fact, many patients breathe better after surgery if they had pre-existing breathing issues. Septorhinoplasty addresses both aesthetics and function.'],
     ['q' => 'How long do cosmetic surgery results last?', 'a' => 'Cosmetic rhinoplasty results are permanent. Your nose will maintain its new shape long-term. Aging continues naturally but your enhanced profile remains.'],
 ];
-$cta_heading = 'Get a specialist opinion on cosmetic Nose Surgery.';
+$cta_heading = 'Get a specialist opinion on cosmetic nose surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -33,7 +33,7 @@ include $path_prefix . 'header.php';
                     Cosmetic Nose Surgery in Hyderabad
                 </h1>
                 <p class="text-xl md:text-2xl text-white/80 mb-8 max-w-3xl mx-auto">
-                    Enhance Your Natural Beauty. Expert Cosmetic Rhinoplasty at CARE Hospitals, HITEC City for Confidence and Facial Harmony.
+                    Enhance Your Natural Beauty. Expert Cosmetic Rhinoplasty in Gachibowli, Hyderabad for Confidence and Facial Harmony.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#treatment" class="bg-white text-care-blue px-8 py-4 rounded-full font-semibold hover:bg-warm-deep transition text-lg">
@@ -55,7 +55,7 @@ include $path_prefix . 'header.php';
                     What is Cosmetic Nose Surgery?
                 </h2>
                 <p class="text-gray-600 max-w-3xl mx-auto text-lg">
-                    Cosmetic nose surgery, or rhinoplasty, reshapes the nose to enhance facial harmony and your natural beauty. At CARE Hospitals, HITEC City, our expert surgeons create natural-looking results that complement your unique features.
+                    Cosmetic nose surgery, or rhinoplasty, reshapes the nose to enhance facial harmony and your natural beauty. At CARE Hospitals, HITEC City, our surgeons create natural-looking results that complement your unique features.
                 </p>
             </div>
 

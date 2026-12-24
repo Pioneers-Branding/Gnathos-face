@@ -3,7 +3,7 @@ $path_prefix = '';
 $page_title = 'Jaw Surgery in Hyderabad | Corrective Jaw Surgery | Gnathos';
 $page_description = 'Corrective jaw surgery in Hyderabad for underbite, overbite, open bite and facial asymmetry, planned with 3D imaging alongside your orthodontist.';
 $canonical_url = 'https://gnathosface.com/jaw-surgery';
-$page_about = 'Jaw Surgery (Orthognathic Surgery)';
+$page_about = 'Jaw surgery (orthognathic surgery)';
 $breadcrumbs = [['Home', '/'], ['Treatments', '/treatments'], ['Jaw Surgery (Orthognathic Surgery)', null]];
 $page_faqs = [
     ['q' => 'Will I experience a lot of pain after surgery?', 'a' => 'Most patients report more discomfort from swelling and nasal congestion than actual pain. Pain is well-managed with prescribed medications during the initial recovery period.'],
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What can I eat during recovery?', 'a' => 'You will be on a strict liquid or pureed diet for the first few weeks, gradually transitioning to a soft "no-chew" diet as healing progresses over the next 4-6 weeks.'],
     ['q' => 'Is jaw surgery covered by insurance?', 'a' => 'Coverage varies widely. When performed to correct significant functional deficits (like chewing difficulty or sleep apnea), it is often covered. We will assist you in verifying your benefits before treatment.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Surgery (Orthognathic Surgery).';
+$cta_heading = 'Get a specialist opinion on jaw surgery (orthognathic surgery).';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,34 +27,30 @@ include $path_prefix . 'header.php';
     <div class="relative z-10 flex flex-col justify-center px-margin-mobile md:px-16 py-16 md:py-24 text-on-primary">
       <div class="max-w-xl">
         <div class="inline-flex items-center gap-2 mb-6">
-          <span class="bg-secondary/25 text-secondary-fixed px-3 py-1 rounded font-label-sm text-label-sm border border-secondary/35 tracking-wider uppercase">Clinical Excellence</span>
-          <span class="font-label-sm text-label-sm text-primary-fixed-dim">CARE Hospitals, Hyderabad</span>
+          <span class="bg-secondary/25 text-secondary-fixed px-3 py-1 rounded font-label-sm text-label-sm border border-secondary/35 tracking-wider uppercase">Orthognathic surgery</span>
+          <span class="font-label-sm text-label-sm text-primary-fixed-dim">Gachibowli, Hyderabad</span>
         </div>
         <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg mb-6 leading-tight text-on-primary">
-          Advanced Jaw Surgery <br/>
+          Jaw Surgery in Hyderabad <br/>
           <span class="text-secondary-fixed font-light italic">(Orthognathic Surgery)</span>
         </h1>
         <p class="font-body-lg text-body-lg text-primary-fixed-dim mb-10 leading-relaxed">
-          Restore facial harmony, correct bite abnormalities, and improve breathing functionality. Led by Dr. Suresh P.L., utilizing 3D Virtual Surgical Planning for unparalleled precision in complex maxillofacial reconstructions.
+          Corrective jaw surgery for underbites, overbites, open bites, facial asymmetry and some breathing problems — planned with 3D virtual surgical planning and carried out together with your orthodontist. Consultations with Dr. Suresh P.L. and Dr. Navatha Mortha in Gachibowli; surgery at NABH-accredited partner hospitals.
         </p>
         <div class="flex flex-col sm:flex-row gap-4">
           <a href="/book-appointment" class="inline-flex items-center justify-center bg-secondary text-on-secondary font-label-md text-label-md px-8 py-4 rounded hover:brightness-110 hover:shadow-[0_0_20px_rgba(19,104,112,0.4)] transition-all duration-300 text-center font-bold">
-            Request Assessment
+            Book consultation
           </a>
-          <a href="/conditions" class="inline-flex items-center justify-center border border-outline-variant/60 text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-white/10 hover:border-white/40 hover:shadow-lg transition-all duration-300 text-center">
-            Explore Case Studies
+          <a href="/blogs/jaw-surgery-cost-factors-hyderabad/" class="inline-flex items-center justify-center border border-outline-variant/60 text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-white/10 hover:border-white/40 hover:shadow-lg transition-all duration-300 text-center">
+            Cost &amp; insurance guide
           </a>
         </div>
       </div>
     </div>
     
-    <!-- Right panel (Clinical image) -->
-    <div class="relative min-h-[350px] md:min-h-full overflow-hidden">
-      <!-- Right image -->
-      <div class="gna-plate w-full h-full" role="img" aria-label="Clinical operating theater background"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Clinical operating theater background</p></div>
-      
-      <!-- Subtle dark gradient wash over the image to blend into the dark page layout -->
-      <div class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-primary via-primary/30 to-transparent pointer-events-none z-20"></div>
+    <!-- Right panel: speak to a surgeon -->
+    <div class="relative hidden md:flex items-center justify-center p-10 lg:p-16">
+<?php gna_hero_panel(); ?>
     </div>
   </div>
 </section>
@@ -62,8 +58,8 @@ include $path_prefix . 'header.php';
 <section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-background">
 <div class="max-w-container-max mx-auto">
 <div class="text-center mb-16">
-<h2 class="font-headline-md text-headline-md text-primary mb-4">The Standard of Care in Maxillofacial Surgery</h2>
-<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">We combine academic expertise with modern technology to deliver predictable, transformative outcomes for complex facial deformities.</p>
+<h2 class="font-headline-md text-headline-md text-primary mb-4">How We Approach Jaw Surgery</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">How we plan and carry out corrective jaw surgery — from the first assessment to the final orthodontic finish.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
 <!-- Feature 1 -->
@@ -72,7 +68,7 @@ include $path_prefix . 'header.php';
 <span class="material-symbols-outlined text-primary" data-icon="3d_rotation" data-weight="fill">3d_rotation</span>
 </div>
 <h3 class="font-headline-sm text-headline-sm text-primary mb-3">3D Virtual Planning</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Every procedure is meticulously mapped in a digital environment before surgery, allowing for customized 3D-printed splints and microscopic precision.</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Every procedure is meticulously mapped in a digital environment before surgery, allowing customised 3D-printed surgical splints and a precise, rehearsed plan.</p>
 </div>
 <!-- Feature 2 -->
 <div class="bg-surface-container-lowest p-8 rounded-lg border border-surface-container-highest ambient-shadow hover-lift">

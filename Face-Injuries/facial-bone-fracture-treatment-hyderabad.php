@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'Do all facial bone fractures require surgery?', 'a' => 'Not all facial bone fractures require surgery. Minor, non-displaced fractures may heal with conservative treatment. Surgery is recommended for displaced fractures affecting function or appearance.'],
     ['q' => 'What is the recovery time?', 'a' => 'Initial healing takes 2-4 weeks. Full bone healing typically takes 6-8 weeks. Most patients return to normal activities within 2-4 weeks.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Bone Fracture Treatment.';
+$cta_heading = 'Get a specialist opinion on facial bone fracture treatment.';
 $cta_topic = 'Facial injury or fracture';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Bone Fracture Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Expert facial bone fracture treatment at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in treating all types of facial bone fractures with advanced surgical techniques.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Specialist facial bone fracture treatment in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in treating all types of facial bone fractures with advanced surgical techniques.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>

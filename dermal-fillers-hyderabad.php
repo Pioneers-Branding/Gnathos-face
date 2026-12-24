@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'Can dermal fillers be reversed?', 'a' => 'Yes, one of the key advantages of hyaluronic acid fillers is that they can be completely reversed using an enzyme called hyaluronidase. If you\'re unhappy with the results or experience any complications, hyaluronidase can be injected to dissolve the filler within 24-48 hours. This provides an additional layer of safety and peace of mind for patients.'],
     ['q' => 'What\'s the difference between Botox and dermal fillers?', 'a' => 'Botox (botulinum toxin) and dermal fillers serve different purposes. Botox relaxes muscles to smooth dynamic wrinkles (like forehead lines and crow\'s feet) that appear with facial expressions. Dermal fillers add volume to restore lost facial volume, fill static wrinkles, and enhance facial contours. Many patients benefit from both treatments used together for comprehensive facial rejuvenation. During consultation, we\'ll recommend the most appropriate treatment for your specific concerns.'],
 ];
-$cta_heading = 'Get a specialist opinion on dermal Fillers for Natural-Looking Facial Rejuvenation.';
+$cta_heading = 'Get a specialist opinion on dermal fillers for natural-looking facial rejuvenation.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Aesthetic Medicine in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Dermal Fillers for Natural-Looking Facial Rejuvenation</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Restore lost volume, smooth fine lines, and enhance facial contours with FDA-approved hyaluronic acid fillers. Expert treatment at CARE Hospitals, HITEC City by MDS-qualified specialists.
+                        Restore lost volume, smooth fine lines, and enhance facial contours with FDA-approved hyaluronic acid fillers. Specialist treatment in Gachibowli, Hyderabad by MDS-qualified specialists.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Dermal filler treatment for facial rejuvenation - skin fillers"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Dermal filler treatment for facial rejuvenation - skin fillers</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

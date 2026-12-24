@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Is jaw surgery better than CPAP?', 'a' => 'Jaw surgery provides a long-term relief without requiring nightly device use. CPAP must be used forever. For patients who cannot tolerate CPAP, surgery is an excellent alternative.'],
     ['q' => 'Does insurance cover jaw surgery for sleep apnea?', 'a' => 'Many insurance plans cover MMA when sleep apnea is documented and conservative treatments have failed. We work with insurance companies to verify coverage.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Surgery for Sleep Apnea.';
+$cta_heading = 'Get a specialist opinion on jaw surgery for sleep apnea.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,12 +23,12 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Jaw Surgery for Sleep Apnea in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Consider MMA (maxillomandibular advancement) for a permanent solution to sleep apnea. Our specialists at CARE Hospitals, HITEC City offer advanced jaw surgery for lasting relief.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Consider MMA (maxillomandibular advancement) as a longer-term option for sleep apnea. Our maxillofacial surgeons in Gachibowli offer advanced jaw surgery tailored to the cause.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg"><div class="gna-plate w-full h-full" role="img" aria-label="Jaw surgery for sleep apnea"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Jaw surgery for sleep apnea</p></div></div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
     <section class="py-section-gap bg-surface-container-low">
@@ -40,7 +40,7 @@ include $path_prefix . 'header.php';
             <div class="grid md:grid-cols-3 gap-8">
                 <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-surface-variant hover-lift"><span class="material-symbols-outlined text-4xl text-secondary mb-4 icon-fill-1">air</span><h3 class="font-headline-sm text-xl text-primary mb-3">How It Works</h3><p class="text-on-surface-variant">Both the upper jaw (maxilla) and lower jaw (mandible) are moved forward, permanently enlarging the airway space behind the tongue.</p></div>
                 <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-surface-variant hover-lift"><span class="material-symbols-outlined text-4xl text-secondary mb-4 icon-fill-1">done_all</span><h3 class="font-headline-sm text-xl text-primary mb-3">High Success Rate</h3><p class="text-on-surface-variant">MMA has the highest success rate (85-90%) among all sleep apnea surgeries, often curing the condition permanently.</p></div>
-                <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-surface-variant hover-lift"><span class="material-symbols-outlined text-4xl text-secondary mb-4 icon-fill-1">group</span><h3 class="font-headline-sm text-xl text-primary mb-3">Ideal Candidates</h3><p class="text-on-surface-variant">Patients with moderate to severe sleep apnea who have not responded to CPAP therapy or want a permanent solution.</p></div>
+                <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-surface-variant hover-lift"><span class="material-symbols-outlined text-4xl text-secondary mb-4 icon-fill-1">group</span><h3 class="font-headline-sm text-xl text-primary mb-3">Ideal Candidates</h3><p class="text-on-surface-variant">Patients with moderate to severe sleep apnea who have not responded to CPAP therapy or want a longer-term option.</p></div>
             </div>
         </div>
     </section>

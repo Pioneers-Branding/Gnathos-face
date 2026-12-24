@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'How quickly does facial cellulitis respond to antibiotics?', 'a' => 'Most patients show measurable improvement within 24–48 hours of starting appropriate antibiotics — reduced redness, warmth, and swelling. If there is no improvement within 48–72 hours, the diagnosis should be reconsidered (abscess formation, resistant bacteria, or wrong antibiotic). Call us on +91 90006 66476 if facial redness is worsening despite antibiotics.'],
     ['q' => 'Can facial cellulitis be prevented?', 'a' => 'Facial cellulitis from dental sources can be prevented by treating dental infections promptly — not delaying root canal treatment or tooth extractions. Skin-origin cellulitis can be reduced by proper wound care of facial cuts, avoiding scratching insect bites, and treating skin conditions that cause breaks in the skin. Good oral hygiene reduces dental-origin facial cellulitis risk.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Cellulitis Treatment.';
+$cta_heading = 'Get a specialist opinion on facial cellulitis treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Skin Infection Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Cellulitis Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Facial cellulitis is a spreading bacterial skin infection that requires prompt antibiotic treatment. Left untreated, it can spread to deep facial spaces or the bloodstream. Our oral surgeons at CARE Hospitals, HITEC City provide rapid evaluation and IV antibiotic care.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Facial cellulitis is a spreading bacterial skin infection that requires prompt antibiotic treatment. Left untreated, it can spread to deep facial spaces or the bloodstream. Our oral surgeons in Gachibowli, Hyderabad provide rapid evaluation and IV antibiotic care.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Evaluation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

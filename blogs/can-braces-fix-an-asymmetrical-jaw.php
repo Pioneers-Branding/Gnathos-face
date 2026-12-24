@@ -25,7 +25,7 @@ $post = [
     ],
     'faqs' => [
         ['q' => 'How do I know if my asymmetry is dental or skeletal?', 'a' => 'A maxillofacial exam plus a panoramic X-ray or CBCT scan shows whether the jaw bones themselves are uneven. Most specialists can tell within minutes of looking at the scan.'],
-        ['q' => 'Can clear aligners fix an asymmetrical jaw?', 'a' => 'For mild dental cases, yes — Invisalign or similar systems can produce excellent results. For skeletal asymmetries, aligners alone cannot correct the underlying bone difference.'],
+        ['q' => 'Can clear aligners fix an asymmetrical jaw?', 'a' => 'For mild dental cases, yes — Invisalign or similar systems can produce good results in suitable patients. For skeletal asymmetries, aligners alone cannot correct the underlying bone difference.'],
         ['q' => 'How long does combined braces + jaw surgery take?', 'a' => 'Plan for 18–24 months total — about a year of pre-surgical orthodontics, the surgery itself, then 6–9 months of post-surgical orthodontics. See <a href="/blogs/recovery-time-after-jaw-surgery-complete-healing-timeline-and-care-tips/">the full recovery timeline</a>.'],
         ['q' => 'Will braces fix my facial asymmetry?', 'a' => 'Only if the asymmetry is dental. If the jaw bones are uneven, facial asymmetry will persist after braces alone. For these cases, jaw surgery is the only structural correction.'],
         ['q' => 'Can asymmetry come back after treatment?', 'a' => 'Dental relapse can happen without retainers. Skeletal relapse after jaw surgery is uncommon but can occur if condylar growth continues or there are muscle imbalances.'],

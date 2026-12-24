@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'What should I expect during an oral cancer screening?', 'a' => 'An oral cancer screening is quick and painless. Your dentist or specialist will visually examine your lips, gums, tongue, cheeks, palate, and throat. They\'ll also feel the tissues in your mouth and check your neck for any lumps. If any suspicious areas are found, a biopsy may be recommended for further evaluation.'],
     ['q' => 'Can oral cancer be cured?', 'a' => 'Yes, oral cancer has excellent survival rates when detected early. Stage I and II oral cancers have survival rates of 80-90% with appropriate treatment. Even advanced cancers can often be treated successfully, though treatment may be more intensive. Early detection remains the most important factor in achieving a cure.'],
 ];
-$cta_heading = 'Get a specialist opinion on understanding Oral Cancer.';
+$cta_heading = 'Get a specialist opinion on understanding oral cancer.';
 $cta_topic = 'Mouth ulcer, patch or lump (oral cancer screening)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -37,10 +37,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Oral cancer awareness - dental examination for early detection"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Oral cancer awareness - dental examination for early detection</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

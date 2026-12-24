@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'Is oral growth removal painful?', 'a' => 'The procedure is performed under local anesthesia, so you won\'t feel pain during the surgery. Mild discomfort after the procedure can be managed with prescribed pain medication.'],
     ['q' => 'Will the growth come back after removal?', 'a' => 'Most benign growths don\'t recur after complete removal. However, some conditions like mucoceles may recur if the underlying cause (like salivary gland blockage) isn\'t addressed. Regular follow-up helps monitor for any recurrence.'],
 ];
-$cta_heading = 'Get a specialist opinion on oral Growth Removal Surgery.';
+$cta_heading = 'Get a specialist opinion on oral growth removal surgery.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -19,11 +19,11 @@ include $path_prefix . 'header.php';
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Oral Growth Removal Surgery in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">Oral growths require careful surgical removal for both treatment and diagnosis. Our specialists at CARE Hospitals, HITEC City provide safe and effective surgical removal of all types of oral growths.</p>
+<p class="text-lg text-on-surface-variant mb-8">Oral growths require careful surgical removal for both treatment and diagnosis. Our maxillofacial surgeons in Gachibowli provide safe and effective surgical removal of all types of oral growths.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Oral growth removal surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Oral growth removal surgery</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

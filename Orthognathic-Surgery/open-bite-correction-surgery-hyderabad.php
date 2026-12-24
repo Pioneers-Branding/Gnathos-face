@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long does open bite correction take?', 'a' => 'The complete treatment process typically takes 2-3 years including pre-surgical orthodontics, surgery, and post-surgical orthodontics. Surgical recovery is 6-12 months for full function to return.'],
     ['q' => 'Is open bite correction covered by insurance?', 'a' => 'Coverage varies by insurance provider. When open bite correction is medically necessary to improve function for eating or speech, many insurers provide coverage. Our team can help verify your benefits during consultation.'],
 ];
-$cta_heading = 'Get a specialist opinion on open Bite Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on open bite correction surgery.';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Open Bite Correction Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Achieve proper bite alignment with expert open bite correction surgery at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in treating open bite conditions using advanced orthognathic techniques.
+                    Achieve proper bite alignment with specialist open bite correction surgery in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in treating open bite conditions using advanced orthognathic techniques.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient with corrected open bite after surgery - Open bite correction"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient with corrected open bite after surgery - Open bite correction</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

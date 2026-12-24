@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long does jaw reduction surgery take?', 'a' => 'Wide jaw reduction surgery typically takes 2-3 hours depending on the specific techniques used and whether correction is needed on one or both sides. Your surgeon will provide a more precise estimate during consultation at CARE Hospitals based on your planned procedure.'],
     ['q' => 'What is the cost of wide jaw reduction surgery in Hyderabad?', 'a' => 'Costs vary depending on the specific reduction techniques required and whether treatment is unilateral or bilateral. During consultation at our Hyderabad center, we provide detailed estimates covering all aspects of the procedure. We offer payment options to make jaw reduction accessible for qualified patients.'],
 ];
-$cta_heading = 'Get a specialist opinion on wide Jaw Reduction Surgery.';
+$cta_heading = 'Get a specialist opinion on wide jaw reduction surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Wide Jaw Reduction Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Achieve a more balanced, defined facial appearance with expert wide jaw reduction surgery. Our skilled maxillofacial surgeons at CARE Hospitals, HITEC City reduce excessive jaw width for improved facial harmony and aesthetics.
+                    Achieve a more balanced, defined facial appearance with expert wide jaw reduction surgery. Our skilled maxillofacial surgeons in Gachibowli, Hyderabad reduce excessive jaw width for improved facial harmony and aesthetics.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Wide jaw reduction surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Wide jaw reduction surgery</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

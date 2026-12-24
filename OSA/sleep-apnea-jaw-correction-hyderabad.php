@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Is jaw surgery better than CPAP?', 'a' => 'Surgery provides long-term relief without nightly device use. For CPAP-intolerant patients, it\'s an excellent alternative.'],
     ['q' => 'Does insurance cover this surgery?', 'a' => 'Many plans cover MMA when sleep apnea is documented and conservative treatments have failed. We verify coverage before proceeding.'],
 ];
-$cta_heading = 'Get a specialist opinion on sleep Apnea Jaw Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on sleep apnea jaw correction surgery.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,12 +23,12 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Sleep Apnea Jaw Correction Surgery in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Correct jaw positioning for permanent sleep apnea relief. Our specialists at CARE Hospitals, HITEC City offer MMA surgery for lasting results.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Correct jaw positioning for permanent sleep apnea relief. Our maxillofacial surgeons in Gachibowli offer MMA surgery for lasting results.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg"><div class="gna-plate w-full h-full" role="img" aria-label="Sleep apnea jaw correction surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Sleep apnea jaw correction surgery</p></div></div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
     <section class="py-section-gap bg-surface-container-low">
@@ -39,7 +39,7 @@ include $path_prefix . 'header.php';
             </div>
             <div class="grid md:grid-cols-3 gap-8">
                 <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-surface-variant hover-lift"><span class="material-symbols-outlined text-4xl text-secondary mb-4 icon-fill-1">air</span><h3 class="font-headline-sm text-xl text-primary mb-3">How It Works</h3><p class="text-on-surface-variant">Both upper and lower jaws are surgically moved forward, creating more space behind the tongue and permanently opening the airway.</p></div>
-                <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-surface-variant hover-lift"><span class="material-symbols-outlined text-4xl text-secondary mb-4 icon-fill-1">psychology</span><h3 class="font-headline-sm text-xl text-primary mb-3">Ideal Candidates</h3><p class="text-on-surface-variant">Patients with moderate to severe sleep apnea, those who cannot tolerate CPAP, or those seeking a permanent solution.</p></div>
+                <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-surface-variant hover-lift"><span class="material-symbols-outlined text-4xl text-secondary mb-4 icon-fill-1">psychology</span><h3 class="font-headline-sm text-xl text-primary mb-3">Ideal Candidates</h3><p class="text-on-surface-variant">Patients with moderate to severe sleep apnea, those who cannot tolerate CPAP, or those seeking a longer-term option.</p></div>
                 <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-surface-variant hover-lift"><span class="material-symbols-outlined text-4xl text-secondary mb-4 icon-fill-1">timeline</span><h3 class="font-headline-sm text-xl text-primary mb-3">Recovery</h3><p class="text-on-surface-variant">Initial healing 6-8 weeks with liquid diet. Full results at 3-6 months. Most patients return to work in 2-4 weeks.</p></div>
             </div>
         </div>

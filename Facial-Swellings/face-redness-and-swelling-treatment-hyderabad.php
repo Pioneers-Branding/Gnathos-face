@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'Can facial redness and swelling spread to my eye or brain?', 'a' => 'Yes. Facial infections can spread upward to involve the periorbital tissues and orbit (orbital cellulitis), or downward into oral/floor-of-mouth spaces. In rare cases, cavernous sinus thrombosis occurs — a life-threatening blood clot behind the eyes. Prompt treatment prevents these complications.'],
     ['q' => 'Will facial redness go away on its own with antibiotics?', 'a' => 'For uncomplicated cellulitis, antibiotics usually resolve redness within 7–14 days. However, if there is an underlying abscess or dental source not treated, the infection will recur. Our surgeons ensure the source is identified and addressed alongside antibiotic therapy.'],
 ];
-$cta_heading = 'Get a specialist opinion on face Redness and Swelling.';
+$cta_heading = 'Get a specialist opinion on face redness and swelling.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Skin & Soft Tissue Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Face Redness and Swelling: Cellulitis and Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Redness and swelling on the face can signal a spreading soft tissue infection that requires prompt medical attention. Our oral and maxillofacial surgeons at CARE Hospitals, HITEC City diagnose and treat all causes — from cellulitis to abscess formation.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Redness and swelling on the face can signal a spreading soft tissue infection that requires prompt medical attention. Our oral and maxillofacial surgeons in Gachibowli, Hyderabad diagnose and treat all causes — from cellulitis to abscess formation.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Evaluation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

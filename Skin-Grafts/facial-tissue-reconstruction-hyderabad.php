@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Tissue Reconstruction in Hyderabad | Gnathos Facial';
-$page_description = 'Facial tissue reconstruction in Hyderabad at CARE Hospitals. Advanced soft tissue repair, reconstructive facial surgery, and tissue transfer by.';
+$page_description = 'Soft-tissue reconstruction of the face in Hyderabad: local flaps, grafts and tissue transfer after injury or surgery. Book a consultation in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/facial-tissue-reconstruction-hyderabad';
 $page_about = 'Facial Tissue Reconstruction';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Facial Tissue Reconstruction', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What if my reconstruction fails?', 'a' => 'While uncommon, flap failure can occur due to various factors including blood supply issues, infection, or patient factors. If partial failure occurs, the area may heal on its own or require a second minor procedure. Complete flap failure requires repeat reconstruction, often with an alternative technique. We take extensive precautions to minimize risk and monitor flaps closely after surgery.'],
     ['q' => 'Will reconstruction be covered by insurance?', 'a' => 'Reconstructive surgery following trauma, burns, cancer surgery, or congenital conditions is typically covered by health insurance as medically necessary. Purely cosmetic procedures are not covered. We recommend checking with your insurance provider about coverage for your specific situation. Our administrative team can help explain coverage and payment options.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Tissue Reconstruction.';
+$cta_heading = 'Get a specialist opinion on facial tissue reconstruction.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -25,7 +25,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Tissue Reconstruction in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Expert reconstructive facial surgery at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in facial tissue reconstruction, soft tissue repair, and plastic reconstruction surgery to restore form and function.
+                        Specialist reconstructive facial surgery in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in facial tissue reconstruction, soft tissue repair, and plastic reconstruction surgery to restore form and function.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -33,10 +33,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Facial tissue reconstruction consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Facial tissue reconstruction consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

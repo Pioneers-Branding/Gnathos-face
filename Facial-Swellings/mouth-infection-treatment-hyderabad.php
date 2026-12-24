@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'Can mouth infections spread to other parts of the body?', 'a' => 'Yes — mouth infections can spread locally into facial spaces (causing facial swelling), spread hematogenously (through the bloodstream) to affect the heart (endocarditis), joints (septic arthritis), or sinuses. In severe cases, a mouth abscess can cause Ludwig\'s angina (floor-of-mouth infection that obstructs the airway). This is why mouth infections should never be ignored.'],
     ['q' => 'Will antibiotics alone cure my mouth infection?', 'a' => 'No — for tooth-origin (odontogenic) infections, antibiotics alone provide temporary relief. The source of the infection (the tooth) remains, and the infection recurs once antibiotics are stopped. Definitive treatment requires addressing the source: either root canal therapy to save the tooth, or extraction to remove it. Our surgeons always discuss tooth-preservation options before recommending extraction.'],
 ];
-$cta_heading = 'Get a specialist opinion on mouth Infection Treatment.';
+$cta_heading = 'Get a specialist opinion on mouth infection treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Oral Infection Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Expert Mouth Infection Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Mouth infections can affect the teeth, gums, palate, tongue, salivary glands, or spread into facial tissues. Our oral and maxillofacial surgeons at CARE Hospitals, HITEC City provide comprehensive diagnosis and targeted treatment for all types of oral infections.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Mouth infections can affect the teeth, gums, palate, tongue, salivary glands, or spread into facial tissues. Our oral and maxillofacial surgeons in Gachibowli, Hyderabad provide comprehensive diagnosis and targeted treatment for all types of oral infections.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Evaluation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

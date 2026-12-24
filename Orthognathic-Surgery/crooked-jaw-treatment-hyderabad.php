@@ -11,7 +11,7 @@ $page_faqs = [
     ['q' => 'What is the recovery time after crooked jaw surgery?', 'a' => 'Initial recovery takes 2-3 weeks for most daily activities, with full recovery and final results visible over 6-12 months. Hospital stay is typically 1-2 days, followed by a period of liquid and soft foods. Most patients return to work within 3-4 weeks depending on their occupation.'],
     ['q' => 'Is crooked jaw treatment covered by insurance?', 'a' => 'Coverage varies by insurance provider and policy. When crooked jaw surgery is deemed medically necessary to correct bite function, breathing, or speech difficulties, many insurers provide coverage. Our administrative team can help verify your benefits and discuss payment options during your consultation.'],
 ];
-$cta_heading = 'Get a specialist opinion on crooked Jaw Treatment.';
+$cta_heading = 'Get a specialist opinion on crooked jaw treatment.';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
                     Crooked Jaw Treatment in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Restore facial balance and proper bite function with expert crooked jaw treatment at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in correcting asymmetric jaws using advanced orthognathic techniques.
+                    Restore facial balance and proper bite function with specialist crooked jaw treatment in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in correcting asymmetric jaws using advanced orthognathic techniques.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,11 +34,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient with corrected jaw alignment after crooked jaw treatment - Crooked jaw correction"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient with corrected jaw alignment after crooked jaw treatment - Crooked jaw correction</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 
@@ -294,7 +292,7 @@ include $path_prefix . 'header.php';
             <div class="text-center mb-16">
                 <h2 class="font-headline-md text-headline-md text-primary mb-4">Comprehensive Treatment Pathways</h2>
                 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-                    Based on your condition and goals, our surgeons recommend the most appropriate approach for optimal outcomes.
+                    Based on your condition and goals, our surgeons recommend the most appropriate approach.
                 </p>
             </div>
             <div class="grid md:grid-cols-2 gap-8">

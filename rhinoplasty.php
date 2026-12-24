@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'How much does rhinoplasty cost in Hyderabad?', 'a' => 'Rhinoplasty costs vary based on the complexity of the procedure, surgeon experience, and facility used. During your consultation, we provide a detailed breakdown of all costs including surgeon fees, anesthesia, facility charges, and any preparatory imaging. We believe in complete transparency regarding pricing so there are no surprises.'],
     ['q' => 'Is rhinoplasty painful?', 'a' => 'Most patients report minimal discomfort after rhinoplasty, describing it more as pressure or congestion rather than pain. Any discomfort is effectively managed with prescribed pain medications during the first few days. The splint and packing (if used) are removed before significant discomfort develops, making the recovery quite tolerable for most patients.'],
 ];
-$cta_heading = 'Get a specialist opinion on rhinoplasty Surgery for Facial Harmony & Function.';
+$cta_heading = 'Get a specialist opinion on rhinoplasty surgery for facial harmony & function.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -39,11 +39,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Rhinoplasty consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Rhinoplasty consultation</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

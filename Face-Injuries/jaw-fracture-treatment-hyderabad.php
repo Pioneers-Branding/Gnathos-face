@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will there be visible scars after jaw fracture surgery?', 'a' => 'No, jaw fracture surgery is performed through incisions inside the mouth. There are no visible external scars from the surgical treatment.'],
     ['q' => 'Will jaw fracture treatment be covered by insurance?', 'a' => 'Jaw fracture treatment following accidental trauma is typically covered by health insurance as it addresses medically necessary consequences of injury. Check with your insurer for specific coverage details.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Fracture Treatment.';
+$cta_heading = 'Get a specialist opinion on jaw fracture treatment.';
 $cta_topic = 'Facial injury or fracture';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,7 +23,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Jaw Fracture Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Expert jaw fracture treatment at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in treating mandibular fractures and jaw injuries using advanced surgical techniques.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Specialist jaw fracture treatment in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in treating mandibular fractures and jaw injuries using advanced surgical techniques.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>

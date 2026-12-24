@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Reconstruction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Nose reconstruction surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer complete nasal reconstruction for trauma, cancer, and.';
+$page_description = 'Nasal reconstruction in Hyderabad after injury, cancer surgery or earlier operations: grafts, flaps and staged repair. Consult our surgeons in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nose-reconstruction-surgery-hyderabad';
 $page_about = 'Nose Reconstruction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nose Reconstruction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will the reconstructed nose look natural?', 'a' => 'With modern techniques, reconstructed noses can achieve excellent cosmetic and functional results. The goal is a natural-appearing nose with proper support, breathing function, and aesthetic harmony with your face.'],
     ['q' => 'Is nose reconstruction covered by insurance?', 'a' => 'Reconstruction after cancer removal or trauma is typically covered by health insurance. Cosmetic reconstruction may have different coverage. We can help verify your benefits during consultation.'],
 ];
-$cta_heading = 'Get a specialist opinion on nose Reconstruction Surgery.';
+$cta_heading = 'Get a specialist opinion on nose reconstruction surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -33,7 +33,7 @@ include $path_prefix . 'header.php';
                     Nose Reconstruction Surgery in Hyderabad
                 </h1>
                 <p class="text-xl md:text-2xl text-white/80 mb-8 max-w-3xl mx-auto">
-                    Restore Form and Function. Expert Nasal Reconstruction After Cancer, Trauma, or Defects at CARE Hospitals, HITEC City.
+                    Restore Form and Function. Expert Nasal Reconstruction After Cancer, Trauma, or Defects in Gachibowli, Hyderabad.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#treatment" class="bg-white text-care-blue px-8 py-4 rounded-full font-semibold hover:bg-warm-deep transition text-lg">

@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'Is orthognathic surgery covered by insurance?', 'a' => 'Coverage depends on medical necessity. Functional problems like difficulty chewing, breathing issues, or speech problems often qualify. Purely cosmetic concerns may not be covered.'],
     ['q' => 'When can I return to normal activities after surgery?', 'a' => 'Most patients return to office work within 2-3 weeks. Strenuous activities should be avoided for 4-6 weeks. Contact sports should be avoided for 8-12 weeks for proper bone healing.'],
 ];
-$cta_heading = 'Get a specialist opinion on orthognathic Surgery.';
+$cta_heading = 'Get a specialist opinion on orthognathic surgery.';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -28,7 +28,7 @@ include $path_prefix . 'header.php';
                     Expert Orthognathic Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Transform your bite, facial harmony, and quality of life with precision corrective jaw surgery. Our specialists at CARE Hospitals, HITEC City combine surgical expertise with advanced 3D planning for predictable outcomes.
+                    Transform your bite, facial harmony, and quality of life with precision corrective jaw surgery. Our maxillofacial surgeons in Gachibowli combine surgical expertise with advanced 3D planning for predictable outcomes.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -36,11 +36,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient with corrected jaw alignment after orthognathic surgery - Jaw surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient with corrected jaw alignment after orthognathic surgery - Jaw surgery</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 
@@ -287,7 +285,7 @@ include $path_prefix . 'header.php';
             <div class="text-center mb-16">
                 <h2 class="font-headline-md text-headline-md text-primary mb-4">Surgical Procedures We Offer</h2>
                 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-                    Based on your condition and goals, our surgeons recommend the most appropriate procedure for optimal outcomes.
+                    Based on your condition and goals, our surgeons recommend the most appropriate procedure.
                 </p>
             </div>
             <div class="grid md:grid-cols-2 gap-8">

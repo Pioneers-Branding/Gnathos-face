@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'How long does it take to recover from TMJ treatment?', 'a' => 'Recovery varies by treatment. With conservative management, improvement is typically seen within 2-8 weeks. After TMJ arthroscopy, initial recovery takes 1-2 weeks with soft diet restrictions, and full benefits develop over 3-6 months with physiotherapy.'],
     ['q' => 'Can TMJ disorders come back after treatment?', 'a' => 'TMJ disorders can recur, especially if underlying factors like teeth grinding, stress, or poor posture persist. Long-term management with jaw exercises, stress management, regular follow-ups, and avoiding triggers significantly reduces the risk of recurrence.'],
 ];
-$cta_heading = 'Get a specialist opinion on TMJ Disorder Treatment.';
+$cta_heading = 'Get a specialist opinion on TMJ disorder treatment.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">TMJ Disorder Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Find lasting relief from TMJ disorders with expert treatment at CARE Hospitals, HITEC City. Dr. Suresh P.L. and our team offer comprehensive solutions for jaw pain, clicking, locking, and all TMJ-related conditions.
+                    Get a specialist assessment of TMJ disorders with specialist treatment in Gachibowli, Hyderabad. Dr. Suresh P.L. and our team offer comprehensive solutions for jaw pain, clicking, locking, and all TMJ-related conditions.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Patient consultation for TMJ disorder treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient consultation for TMJ disorder treatment</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
