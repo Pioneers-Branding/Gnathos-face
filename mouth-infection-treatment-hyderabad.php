@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '';
 $page_title = 'Mouth Infection Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Mouth infection treatment in Hyderabad. Dr. Suresh P.L. provides diagnosis and treatment for oral infections at CARE Hospitals.';
+$page_description = 'Mouth infection with pain, pus or a bad taste? When home care is not enough, and what treatment involves. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/mouth-infection-treatment-hyderabad';
 $page_about = 'Mouth Infection Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial swelling', '/facial-swelling-treatment'], ['Mouth Infection Treatment', null]];
@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'What causes mouth infections?', 'a' => 'Mouth infections are commonly caused by untreated dental decay, gum disease, cracked teeth, or failed dental work. Bacteria enter the tooth or gum tissue and cause infection. Poor oral hygiene and weakened immune system increase risk.'],
     ['q' => 'When should I seek urgent care for mouth infection?', 'a' => 'Seek immediate care if you have fever, difficulty swallowing, breathing problems, swelling spreading to the neck or face, severe pain that doesn\'t improve, or facial asymmetry. These may indicate serious infection requiring urgent treatment.'],
 ];
-$cta_heading = 'Get a specialist opinion on mouth Infection Treatment.';
+$cta_heading = 'Get a specialist opinion on mouth infection treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -18,12 +18,12 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Mouth Infection Treatment in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">Mouth infections can range from minor to life-threatening. Our specialists at CARE Hospitals, HITEC City provide accurate diagnosis and effective treatment for all types of oral infections.</p>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Mouth Infection Treatment in Hyderabad</h1>
+<p class="text-lg text-on-surface-variant mb-8">Mouth infections can range from minor to life-threatening. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective treatment for all types of oral infections.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Mouth infection treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Mouth infection treatment</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

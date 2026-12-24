@@ -15,7 +15,7 @@ $page_faqs = [
     ['q' => 'How long do brow lift results last?', 'a' => 'While brow lift cannot stop aging, results are long-lasting. Most patients enjoy their elevated brow position for 10-15 years before considering a revision procedure. Maintaining a healthy lifestyle, protecting skin from sun damage, and non-surgical treatments can help prolong results.'],
     ['q' => 'What are the risks of brow lift surgery?', 'a' => 'Brow lift is generally safe with an experienced surgeon. Potential risks include temporary numbness, hair loss around incisions, asymmetry, elevated hairline, and rare complications like facial nerve injury. Our surgeons discuss all risks during consultation and take precautions to minimize them.'],
 ];
-$cta_heading = 'Get a specialist opinion on brow Lift Surgery.';
+$cta_heading = 'Get a specialist opinion on brow lift surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -28,7 +28,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Brow Lift Surgery in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Restore a youthful, refreshed appearance with expert brow lift surgery at CARE Hospitals, HITEC City. Our maxillofacial surgeons offer both endoscopic and open brow lift techniques to address forehead wrinkles, drooping eyebrows, and tired-looking eyes.
+                        Restore a youthful, refreshed appearance with specialist brow lift surgery in Gachibowli, Hyderabad. Our maxillofacial surgeons offer both endoscopic and open brow lift techniques to address forehead wrinkles, drooping eyebrows, and tired-looking eyes.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -36,10 +36,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Brow lift consultation - facial rejuvenation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Brow lift consultation - facial rejuvenation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

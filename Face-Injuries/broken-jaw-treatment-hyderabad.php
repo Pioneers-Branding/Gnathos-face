@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Broken Jaw Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Broken jaw treatment in Hyderabad at CARE Hospitals. Surgical repair of mandibular fractures and jaw injuries by Dr. Suresh P.L. Call +91 90006 66476 to book.';
+$page_description = 'Teeth not meeting after a blow to the jaw? Signs of a broken jaw, plates or wiring, soft diet and healing time. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/broken-jaw-treatment-hyderabad';
 $page_about = 'Broken Jaw Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Broken Jaw Treatment', null]];
@@ -11,7 +11,7 @@ $page_faqs = [
     ['q' => 'What is the recovery time?', 'a' => 'Initial healing takes 2-4 weeks with liquid diet. Full bone healing takes 6-8 weeks. Most patients return to normal activities within 2-4 weeks.'],
     ['q' => 'Will there be visible scars?', 'a' => 'No, broken jaw surgery is performed through incisions inside the mouth. There are no visible external scars from the surgical treatment.'],
 ];
-$cta_heading = 'Get a specialist opinion on broken Jaw Treatment.';
+$cta_heading = 'Get a specialist opinion on broken jaw treatment.';
 $cta_topic = 'Facial injury or fracture';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -22,7 +22,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Broken Jaw Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Expert broken jaw treatment at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in treating mandibular fractures using advanced surgical techniques for optimal functional outcomes.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Specialist broken jaw treatment in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in treating mandibular fractures using advanced surgical techniques for optimal functional outcomes.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>

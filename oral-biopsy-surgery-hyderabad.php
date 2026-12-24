@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '';
 $page_title = 'Oral Biopsy Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Oral biopsy surgery in Hyderabad. Dr. Suresh P.L. provides oral tissue biopsy at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Advised to have an oral biopsy? What happens, whether it hurts, how to care for the site, and getting results. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/oral-biopsy-surgery-hyderabad';
 $page_about = 'Oral Biopsy Surgery';
 $breadcrumbs = [['Home', '/'], ['Cysts & tumours', '/cyst-and-tumors-treatment'], ['Oral Biopsy Surgery', null]];
@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'Is oral biopsy painful?', 'a' => 'Oral biopsy is performed under local anesthesia, so you won\'t feel pain during the procedure. Most patients experience only mild discomfort afterward, easily managed with prescribed pain medication.'],
     ['q' => 'How long does it take to get biopsy results?', 'a' => 'Typically, biopsy results are available within 5-7 days. Complex cases or those requiring special stains may take longer. We ensure accurate diagnosis rather than rushing results.'],
 ];
-$cta_heading = 'Get a specialist opinion on oral Biopsy Surgery.';
+$cta_heading = 'Get a specialist opinion on oral biopsy surgery.';
 $cta_topic = 'Mouth ulcer, patch or lump (oral cancer screening)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -18,12 +18,12 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Oral Biopsy Surgery in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">An oral biopsy provides definitive diagnosis for suspicious lesions. Our specialists at CARE Hospitals, HITEC City perform precise oral biopsy surgery with accurate histopathological analysis.</p>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Oral Biopsy Surgery in Hyderabad</h1>
+<p class="text-lg text-on-surface-variant mb-8">An oral biopsy provides definitive diagnosis for suspicious lesions. Our maxillofacial surgeons in Gachibowli perform precise oral biopsy surgery with accurate histopathological analysis.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Oral biopsy surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Oral biopsy surgery</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

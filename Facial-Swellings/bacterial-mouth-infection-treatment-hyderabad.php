@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'Can bacteria from a mouth infection enter my bloodstream?', 'a' => 'Yes — oral bacteria regularly enter the bloodstream during dental procedures and can cause bacteremia. In patients with certain heart conditions or prosthetic joints, this can lead to serious complications like infective endocarditis. Our surgeons assess these risks during treatment planning.'],
     ['q' => 'How long does a bacterial mouth infection take to heal?', 'a' => 'With appropriate antibiotic treatment, most oral bacterial infections improve within 48–72 hours and resolve in 7–14 days. Surgical drainage of abscesses typically gives pain relief within hours. Recurrence is prevented only when the source tooth or tissue is also treated — not just with antibiotics alone.'],
 ];
-$cta_heading = 'Get a specialist opinion on bacterial Mouth Infection.';
+$cta_heading = 'Get a specialist opinion on bacterial mouth infection.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Oral Infection Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Bacterial Mouth Infection: Antibiotic and Surgical Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Bacterial mouth infections range from localized gum inflammation to life-threatening spreading infections of facial spaces. Our oral surgeons at CARE Hospitals, HITEC City manage the full spectrum — from targeted antibiotics to surgical drainage.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Bacterial mouth infections range from localized gum inflammation to life-threatening spreading infections of facial spaces. Our oral surgeons in Gachibowli, Hyderabad manage the full spectrum — from targeted antibiotics to surgical drainage.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Evaluation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

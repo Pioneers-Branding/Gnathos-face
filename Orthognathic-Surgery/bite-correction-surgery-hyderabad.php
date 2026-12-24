@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Bite Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Bite correction surgery in Hyderabad at CARE Hospitals. Correct overbite, underbite, open bite, and crossbite with advanced orthognathic jaw surgery techniques.';
+$page_description = 'Overbite, underbite, open bite or crossbite? When braces are enough and when jaw surgery is needed to correct it. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/bite-correction-surgery-hyderabad';
 $page_about = 'Bite Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Bite Correction Surgery', null]];
@@ -15,7 +15,7 @@ $page_faqs = [
     ['q' => 'Is bite correction surgery covered by insurance?', 'a' => 'Coverage depends on medical necessity. Functional problems like difficulty chewing, jaw pain, or speech issues often qualify for insurance coverage. Purely cosmetic concerns may not be covered. Our team can help determine your coverage.'],
     ['q' => 'How long do the results of bite correction surgery last?', 'a' => 'The results are permanent. Once the bones heal in their new corrected position, the bite correction is stable for life. Following post-surgical orthodontic treatment ensures long-term stability.'],
 ];
-$cta_heading = 'Get a specialist opinion on bite Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on bite correction surgery.';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -30,7 +30,7 @@ include $path_prefix . 'header.php';
                     Bite Correction Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Achieve proper bite alignment and restore chewing function with expert bite correction surgery at CARE Hospitals, HITEC City. Our maxillofacial surgeons correct overbite, underbite, open bite, and crossbite using advanced orthognathic surgical techniques for lasting results.
+                    Achieve proper bite alignment and restore chewing function with specialist bite correction surgery in Gachibowli, Hyderabad. Our maxillofacial surgeons correct overbite, underbite, open bite, and crossbite using advanced orthognathic surgical techniques for lasting results.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -38,11 +38,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient with corrected bite alignment after bite correction surgery - Bite correction"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient with corrected bite alignment after bite correction surgery - Bite correction</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

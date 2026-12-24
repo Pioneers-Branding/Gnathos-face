@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Deformity Correction Surgery in Hyderabad';
-$page_description = 'Facial deformity correction surgery in Hyderabad. Dr. Suresh P.L. at CARE Hospitals offers advanced reconstruction for congenital and acquired.';
+$page_description = 'Surgery for facial differences present from birth or after injury: assessment, staged planning and recovery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/facial-deformity-correction-surgery';
 $page_about = 'Facial Deformity Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Facial Deformity Correction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Is facial reconstruction covered by insurance?', 'a' => 'Many insurance plans cover facial deformity correction when deemed medically necessary, particularly for congenital conditions, traumatic injuries, or functionally impairing deformities. Our Hyderabad team can assist with insurance verification and documentation to support coverage claims for qualified procedures.'],
     ['q' => 'What is the cost of facial deformity correction surgery in Hyderabad?', 'a' => 'Costs depend significantly on the complexity of the deformity and required reconstruction procedures. During consultation at our Hyderabad center, we provide detailed estimates and can discuss insurance coverage, payment plans, and other financial options to help make reconstruction accessible.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Deformity Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on facial deformity correction surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Facial Deformity Correction Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Restore facial form and function with expert reconstructive surgery. Our skilled maxillofacial surgeons at CARE Hospitals, HITEC City address congenital and acquired deformities to help you regain natural appearance and confidence.
+                    Restore facial form and function with expert reconstructive surgery. Our skilled maxillofacial surgeons in Gachibowli, Hyderabad address congenital and acquired deformities to help you regain natural appearance and confidence.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Facial deformity correction surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Facial deformity correction surgery</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

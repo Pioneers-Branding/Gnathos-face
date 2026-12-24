@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nasal Reconstruction After Injury or Cancer | Hyderabad';
-$page_description = 'Nose reconstruction surgery in Hyderabad at CARE Hospitals. Our maxillofacial surgeons restore nasal form and function after tumor removal, trauma, and.';
+$page_description = 'Rebuilding the nose after skin cancer removal or injury in Hyderabad: forehead and cheek flaps, cartilage and skin grafts. Consult us in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/nose-reconstruction-surgery-hyderabad';
 $page_about = 'Nose Reconstruction Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Nose Reconstruction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can nose reconstruction fix previous surgery results?', 'a' => 'Yes, revision nose reconstruction can often improve results from previous surgeries. This may involve correcting asymmetry, improving contour, revising scars, or addressing functional issues. Your surgeon will assess your specific situation and discuss available options.'],
     ['q' => 'How do I choose between local and forehead flap reconstruction?', 'a' => 'The choice depends on defect size, location, and depth. Small superficial defects often heal well with local flaps. Larger defects, those involving cartilage support, or those needing structural reconstruction typically require forehead flaps. Your surgeon will recommend the best approach for your specific defect.'],
 ];
-$cta_heading = 'Get a specialist opinion on nose Reconstruction Surgery.';
+$cta_heading = 'Get a specialist opinion on nose reconstruction surgery.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,11 +23,9 @@ include $path_prefix . 'header.php';
         <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">
-                    Nose Reconstruction Surgery in Hyderabad
-                </h1>
+                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Nasal Reconstruction After Injury or Cancer in Hyderabad</h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Expert nose reconstruction surgery at Gnathos Facial. Our maxillofacial surgeons restore nasal form, function, and aesthetics after tumor removal, trauma, and congenital differences.
+                    Specialist nose reconstruction surgery at Gnathos Facial. Our maxillofacial surgeons restore nasal form, function, and aesthetics after tumor removal, trauma, and congenital differences.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +33,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Nose reconstruction surgery performed by expert maxillofacial surgeons"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Nose reconstruction surgery performed by expert maxillofacial surgeons</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

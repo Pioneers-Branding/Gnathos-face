@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Uneven Jaw Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Uneven jaw treatment in Hyderabad at CARE Hospitals. Correct jaw asymmetry, facial imbalance, and misaligned bites with advanced orthognathic surgical.';
+$page_description = 'One side of the jaw longer or lower? How uneven growth, joint problems or old injuries are found and treated. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/uneven-jaw-treatment-hyderabad';
 $page_about = 'Uneven Jaw Treatment';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Uneven Jaw Treatment', null]];
@@ -15,7 +15,7 @@ $page_faqs = [
     ['q' => 'Is uneven jaw treatment covered by insurance?', 'a' => 'Coverage depends on medical necessity. Functional problems like difficulty chewing, breathing issues, or speech problems often qualify. Purely cosmetic concerns may not be covered. Our team can help determine your coverage.'],
     ['q' => 'How long do the results of uneven jaw treatment last?', 'a' => 'The results are permanent. Once the bones heal in their new symmetric position, the correction is stable for life. Natural aging may cause some changes over time, which is why regular dental follow-up is recommended.'],
 ];
-$cta_heading = 'Get a specialist opinion on uneven Jaw Treatment.';
+$cta_heading = 'Get a specialist opinion on uneven jaw treatment.';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -30,7 +30,7 @@ include $path_prefix . 'header.php';
                     Uneven Jaw Treatment in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Restore facial symmetry and proper jaw function with expert uneven jaw treatment at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in correcting jaw asymmetry through advanced orthognathic surgical techniques for balanced, natural-looking results.
+                    Restore facial symmetry and proper jaw function with specialist uneven jaw treatment in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in correcting jaw asymmetry through advanced orthognathic surgical techniques for balanced, natural-looking results.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -38,11 +38,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient with balanced jaw alignment after uneven jaw treatment - Jaw asymmetry correction"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient with balanced jaw alignment after uneven jaw treatment - Jaw asymmetry correction</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

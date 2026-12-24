@@ -69,7 +69,6 @@ ErrorDocument 404 /404.php
 # --- BEGIN GNA-Face-New-Website 301 Redirects ---
 
 # Services and contact.php are redirected via RewriteRules at the top of the file to prevent conflicts.
-Redirect 301 "/about" "/#about"
 Redirect 301 "/contact-us" "/book-appointment"
 Redirect 301 "/cosmetic-facial-surgery" "/cosmetic-facial-surgery-treatment"
 Redirect 301 "/cosmetic-facial-surgery-in-andhra-pradesh" "/cosmetic-facial-surgery-treatment"

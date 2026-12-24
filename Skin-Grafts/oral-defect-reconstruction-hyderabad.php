@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Oral Defect Reconstruction in Hyderabad | Gnathos Facial';
-$page_description = 'Oral defect reconstruction in Hyderabad at CARE Hospitals. Our maxillofacial surgeons restore oral structures after tumor removal, trauma, and congenital.';
+$page_description = 'After mouth tumour surgery or injury, grafts and flaps can help restore eating and speech. How it is planned. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/oral-defect-reconstruction-hyderabad';
 $page_about = 'Oral Defect Reconstruction';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Oral Defect Reconstruction', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can palate defects be reconstructed?', 'a' => 'Yes, palate defects from tumor removal, trauma, or congenital differences can be reconstructed. Specialized techniques are used to restore both the structural support and the functional separation between mouth and nose that is essential for normal speech and swallowing.'],
     ['q' => 'Will I need speech therapy after oral reconstruction?', 'a' => 'Many patients benefit from speech therapy after oral reconstruction to optimize communication function. Your surgical team will assess your specific needs and may recommend referral to a speech-language pathologist as part of your comprehensive rehabilitation plan.'],
 ];
-$cta_heading = 'Get a specialist opinion on oral Defect Reconstruction.';
+$cta_heading = 'Get a specialist opinion on oral defect reconstruction.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Oral defect reconstruction performed by expert maxillofacial surgeons"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Oral defect reconstruction performed by expert maxillofacial surgeons</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

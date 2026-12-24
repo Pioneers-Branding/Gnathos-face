@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Bulbous Nose Correction Surgery in Hyderabad';
-$page_description = 'Bulbous nose correction surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer refined tip rhinoplasty for a sculpted, elegant.';
+$page_description = 'Rounded or wide nose tip? How tip surgery refines the cartilage, why swelling takes months, and the risks. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/bulbous-nose-correction-surgery-hyderabad';
 $page_about = 'Bulbous Nose Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Bulbous Nose Correction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long does recovery take for bulbous nose correction?', 'a' => 'Initial recovery takes 1-2 weeks with splint removal. Most patients return to work within 7-10 days. Final refined appearance emerges over 3-12 months as tissues heal and settle.'],
     ['q' => 'Will tip refinement affect my breathing?', 'a' => 'Tip refinement focuses on external appearance but can sometimes affect internal structures. We carefully preserve nasal function while improving aesthetics, often improving breathing if obstructions exist.'],
 ];
-$cta_heading = 'Get a specialist opinion on bulbous Nose Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on bulbous nose correction surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -33,7 +33,7 @@ include $path_prefix . 'header.php';
                     Bulbous Nose Correction Surgery in Hyderabad
                 </h1>
                 <p class="text-xl md:text-2xl text-white/80 mb-8 max-w-3xl mx-auto">
-                    Sculpt a Defined, Elegant Nasal Tip. Expert Tip Refinement Surgery at CARE Hospitals, HITEC City for Natural-Looking Results.
+                    Sculpt a Defined, Elegant Nasal Tip. Expert Tip Refinement Surgery in Gachibowli, Hyderabad for Natural-Looking Results.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#treatment" class="bg-white text-care-blue px-8 py-4 rounded-full font-semibold hover:bg-warm-deep transition text-lg">

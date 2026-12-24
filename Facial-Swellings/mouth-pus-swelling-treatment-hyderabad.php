@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'How do you drain pus from the mouth?', 'a' => 'Pus is drained through a small surgical incision in the oral tissue, usually under local anesthesia. The area is then irrigated and packed to allow continued drainage. The procedure provides immediate pain relief.'],
     ['q' => 'Will mouth pus go away on its own?', 'a' => 'No — mouth pus requires professional drainage and treatment of the source infection. Without treatment, the infection can spread to deeper tissues, jawbone, or enter the bloodstream, leading to serious complications.'],
 ];
-$cta_heading = 'Get a specialist opinion on mouth Pus and Swelling.';
+$cta_heading = 'Get a specialist opinion on mouth pus and swelling.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Mouth Pus and Swelling: Treatment Options in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Pus inside the mouth with swelling indicates an active infection that requires professional drainage and treatment. Our oral and maxillofacial surgeons at CARE Hospitals, HITEC City provide effective care for all oral pus conditions.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Pus inside the mouth with swelling indicates an active infection that requires professional drainage and treatment. Our oral and maxillofacial surgeons in Gachibowli, Hyderabad provide effective care for all oral pus conditions.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

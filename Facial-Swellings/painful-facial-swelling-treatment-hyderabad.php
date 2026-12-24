@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Painful Facial Swelling Treatment in Hyderabad';
-$page_description = 'Painful facial swelling diagnosis and treatment in Hyderabad at CARE Hospitals. Our oral surgeons treat facial pain and swelling from infections, abscesses.';
+$page_description = 'Facial swelling that hurts often points to infection. What to check, when it is urgent, and how it is treated. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Facial-Swellings/painful-facial-swelling-treatment-hyderabad';
 $page_about = 'Painful Facial Swelling';
 $breadcrumbs = [['Home', '/'], ['Facial swelling', '/facial-swelling-treatment'], ['Painful Facial Swelling', null]];
@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'How quickly can facial pain and swelling from infection be treated?', 'a' => 'Abscess drainage provides immediate pain relief — patients typically feel better within hours of drainage. Antibiotics for cellulitis begin showing results within 24–48 hours. Complete resolution of swelling takes 7–14 days. Source treatment (extraction or root canal) is scheduled within the same visit or follow-up to prevent recurrence.'],
     ['q' => 'Can facial swelling and pain indicate something serious?', 'a' => 'Yes — facial pain and swelling together can be a sign of a spreading infection that may involve deep facial spaces, the orbit, or the airway. Rapid worsening of facial swelling, difficulty swallowing, or breathing problems are medical emergencies. Even without these red flags, the underlying cause (often a dental abscess) should be treated promptly to prevent recurrence and complications.'],
 ];
-$cta_heading = 'Get a specialist opinion on painful Facial Swelling.';
+$cta_heading = 'Get a specialist opinion on painful facial swelling.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Facial Pain Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Painful Facial Swelling: Causes, Diagnosis & Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Facial pain with swelling is a warning sign — it typically indicates an active infection or inflammatory process requiring prompt evaluation. Our oral surgeons at CARE Hospitals, HITEC City diagnose the cause and provide targeted treatment for rapid pain relief.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Facial pain with swelling is a warning sign — it typically indicates an active infection or inflammatory process requiring prompt evaluation. Our oral surgeons in Gachibowli, Hyderabad diagnose the cause and provide targeted treatment for rapid pain relief.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Evaluation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

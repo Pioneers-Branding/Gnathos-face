@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Joint Pain Specialist in Hyderabad | Gnathos Facial';
-$page_description = 'Consult the best jaw joint pain specialist in Hyderabad at CARE Hospitals. Dr. Suresh P.L. Book a consultation in Gachibowli: +91 90006 66476.';
+$page_description = 'Pain in front of the ear when you chew? What a jaw joint specialist checks, and how treatment is stepped up. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/jaw-joint-pain-specialist-hyderabad';
 $page_about = 'Jaw Joint Pain Specialist';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Jaw Joint Pain Specialist', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'Can TMJ be treated without surgery?', 'a' => 'Yes, most TMJ disorders respond well to conservative treatment including physical therapy, medications, stress management, and appliance therapy. Surgery is considered only when conservative treatment doesn\'t provide adequate relief or for specific conditions that require surgical intervention.'],
     ['q' => 'How do I prepare for my specialist consultation?', 'a' => 'Prepare by documenting your symptoms including when they started, what triggers them, and what makes them better or worse. Bring any previous imaging reports, list current medications, and prepare questions about your condition and treatment options.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Joint Pain Specialist.';
+$cta_heading = 'Get a specialist opinion on jaw joint pain specialist.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Expert Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Jaw Joint Pain Specialist in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Consult the best jaw joint pain specialists at CARE Hospitals, HITEC City. Dr. Suresh P.L. brings 20+ years of experience in diagnosing and treating TMJ joint pain, clicking, locking, and all related conditions.
+                    Consult the best jaw joint pain specialists in Gachibowli, Hyderabad. Dr. Suresh P.L. brings 20+ years of experience in diagnosing and treating TMJ joint pain, clicking, locking, and all related conditions.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Consultation with jaw joint pain specialist"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Consultation with jaw joint pain specialist</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

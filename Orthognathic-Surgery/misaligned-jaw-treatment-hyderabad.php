@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Misaligned Jaw Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Misaligned jaw treatment in Hyderabad. Dr. Suresh P.L. provides surgical correction of jaw alignment issues at CARE Hospitals.';
+$page_description = 'Signs of a misaligned jaw, problems it can cause, and how braces, splints and surgery are chosen. Consult a maxillofacial surgeon in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/misaligned-jaw-treatment-hyderabad';
 $page_about = 'Misaligned Jaw Treatment';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Misaligned Jaw Treatment', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What is the recovery time for misaligned jaw surgery?', 'a' => 'Initial recovery takes 2-3 weeks for most daily activities, with full recovery over 6-12 months. Hospital stay is typically 1-2 days, followed by a liquid and soft food diet. Most patients return to work within 3-4 weeks.'],
     ['q' => 'Is misaligned jaw treatment covered by insurance?', 'a' => 'Coverage varies by insurance provider. When misaligned jaw surgery is medically necessary to correct bite function, breathing, or speech, many insurers provide coverage. Our team can help verify your benefits during consultation.'],
 ];
-$cta_heading = 'Get a specialist opinion on misaligned Jaw Treatment.';
+$cta_heading = 'Get a specialist opinion on misaligned jaw treatment.';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Misaligned Jaw Treatment in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Restore proper bite function and facial balance with expert misaligned jaw treatment at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in correcting jaw alignment issues using advanced orthognathic techniques.
+                    Restore proper bite function and facial balance with specialist misaligned jaw treatment in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in correcting jaw alignment issues using advanced orthognathic techniques.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient with corrected jaw alignment after misaligned jaw treatment - Jaw alignment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient with corrected jaw alignment after misaligned jaw treatment - Jaw alignment</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 
@@ -288,7 +286,7 @@ include $path_prefix . 'header.php';
             <div class="text-center mb-16">
                 <h2 class="font-headline-md text-headline-md text-primary mb-4">Comprehensive Treatment Pathways</h2>
                 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-                    Based on your condition and goals, our surgeons recommend the most appropriate approach for optimal outcomes.
+                    Based on your condition and goals, our surgeons recommend the most appropriate approach.
                 </p>
             </div>
             <div class="grid md:grid-cols-2 gap-8">

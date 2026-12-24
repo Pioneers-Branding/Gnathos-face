@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Face Fracture Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Face fracture treatment in Hyderabad at CARE Hospitals. Treatment for facial bone fractures, cheek fractures, and orbital fractures by Dr. Suresh P.L.';
+$page_description = 'Signs of a fracture in the cheek, eye socket, nose or jaw, when surgery is needed, and how recovery usually goes. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/face-fracture-treatment-hyderabad';
 $page_about = 'Face Fracture Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Face Fracture Treatment', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What is the recovery time for face fracture treatment?', 'a' => 'Initial healing takes 2-4 weeks. Most patients return to normal activities within 2-4 weeks. Full bone healing and final results are typically visible within 6-8 weeks to 3 months.'],
     ['q' => 'Will there be visible scars after face fracture surgery?', 'a' => 'Our surgeons use hidden incision approaches whenever possible, placing incisions within the mouth, behind the hairline, or in natural skin creases to minimize visible scarring.'],
 ];
-$cta_heading = 'Get a specialist opinion on face Fracture Treatment.';
+$cta_heading = 'Get a specialist opinion on face fracture treatment.';
 $cta_topic = 'Facial injury or fracture';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,7 +23,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Face Fracture Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Expert face fracture treatment at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in treating facial bone fractures using advanced surgical techniques for optimal functional and cosmetic outcomes.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Specialist face fracture treatment in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in treating facial bone fractures using advanced surgical techniques.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>

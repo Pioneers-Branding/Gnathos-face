@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Injury Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Nose injury treatment in Hyderabad at CARE Hospitals. Treatment for nasal fractures, nose trauma, and septal injuries by Dr. Suresh P.L.';
+$page_description = 'Swollen, bleeding or crooked nose after a knock? When to be seen, the warning signs, and when it needs resetting. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/nose-injury-treatment-hyderabad';
 $page_about = 'Nose Injury Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Nose Injury Treatment', null]];
@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'When should I seek treatment for a nose injury?', 'a' => 'Nose injuries should be evaluated promptly, especially if there\'s significant swelling, deformity, breathing difficulty, or persistent bleeding. Early treatment within the first 2 weeks offers the best outcomes for nasal fractures.'],
     ['q' => 'Can old nose injuries still be treated?', 'a' => 'Yes, old nasal injuries can be treated through reconstructive procedures. Whether the injury is weeks or years old, we can assess and recommend treatment to improve both function and appearance.'],
 ];
-$cta_heading = 'Get a specialist opinion on nose Injury Treatment.';
+$cta_heading = 'Get a specialist opinion on nose injury treatment.';
 $cta_topic = 'Facial injury or fracture';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Nose Injury Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Expert nose injury treatment at CARE Hospitals, HITEC City. Our maxillofacial surgeons provide comprehensive care for nasal fractures, nose trauma, and septal injuries.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Specialist nose injury treatment in Gachibowli, Hyderabad. Our maxillofacial surgeons provide comprehensive care for nasal fractures, nose trauma, and septal injuries.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>

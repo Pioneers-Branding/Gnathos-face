@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Wide Nose Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Wide nose correction surgery in Hyderabad. Dr. Suresh P.L. performs nasal narrowing procedures at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Wide bridge, tip or nostrils each need a different step. How narrowing is planned, scars and healing. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/wide-nose-correction-surgery-hyderabad';
 $page_about = 'Wide Nose Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Wide Nose Correction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will narrowing affect breathing?', 'a' => 'When performed by experienced surgeons, nasal narrowing does not worsen breathing. We preserve adequate airway dimensions and may even improve breathing if internal corrections are made simultaneously.'],
     ['q' => 'Is wide nose correction permanent?', 'a' => 'Yes. The narrowing achieved through surgery is permanent. Once healing is complete, the refined nasal width remains stable long-term as the bones heal in their new position.'],
 ];
-$cta_heading = 'Get a specialist opinion on wide Nose Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on wide nose correction surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,15 +23,13 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Rhinoplasty Excellence in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Wide Nose Correction Surgery in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Achieve balanced facial proportions with expert wide nose correction surgery at CARE Hospitals, HITEC City. Dr. Suresh P.L. provides precise nasal narrowing for refined, harmonious contours.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Achieve balanced facial proportions with specialist wide nose correction surgery in Gachibowli, Hyderabad. Dr. Suresh P.L. provides precise nasal narrowing for refined, harmonious contours.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Wide nose correction surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Wide nose correction surgery</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

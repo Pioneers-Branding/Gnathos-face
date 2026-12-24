@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'TMJ Specialist Near Me in Hyderabad | Gnathos Facial';
-$page_description = 'Looking for a TMJ specialist near me in Hyderabad? Dr. Suresh P.L. at CARE Hospitals is a TMJ specialist offering expert diagnosis and treatment.';
+$page_description = 'Looking for a TMJ specialist near you? What the first visit covers, what to bring, and how to find our clinic. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/tmj-specialist-near-me-hyderabad';
 $page_about = 'TMJ Specialist Near Me';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['TMJ Specialist Near Me', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'How do I prepare for my first TMJ specialist appointment?', 'a' => 'Prepare by noting your symptoms, when they started, what makes them better or worse, and any previous treatments you\'ve tried. Bring any previous imaging or dental records. Be ready to discuss how the symptoms affect your daily life.'],
     ['q' => 'Is TMJ treatment covered by insurance?', 'a' => 'Many insurance plans cover TMJ treatment, especially conservative treatments. Coverage for advanced treatments like surgery may vary. Our office can help you understand your insurance benefits and payment options.'],
 ];
-$cta_heading = 'Get a specialist opinion on TMJ Specialist Near Me.';
+$cta_heading = 'Get a specialist opinion on TMJ specialist near me.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -24,9 +24,9 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Expert Care in Hyderabad</span>
-<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">TMJ Specialist Near Me in Hyderabad</h1>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">TMJ Specialist in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Looking for a TMJ specialist near you in Hyderabad? Dr. Suresh P.L. at CARE Hospitals, HITEC City is a TMJ specialist with 20+ years of experience treating jaw joint disorders.
+                    Looking for a TMJ specialist near you in Hyderabad? Dr. Suresh P.L. in Gachibowli, Hyderabad is a TMJ specialist with 20+ years of experience treating jaw joint disorders.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="TMJ specialist Dr. Suresh P.L."><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">TMJ specialist Dr. Suresh P.L.</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -154,7 +152,7 @@ include $path_prefix . 'header.php';
 <div class="text-center mb-16">
 <h2 class="font-headline-md text-headline-md text-primary mb-4">Your TMJ Specialist</h2>
 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-                Expert care from a highly experienced oral and maxillofacial surgeon.
+                Specialist care from a highly experienced oral and maxillofacial surgeon.
             </p>
 </div>
 <div class="bg-surface-container-lowest rounded-xl shadow-sm border border-surface-variant p-8 md:p-12">

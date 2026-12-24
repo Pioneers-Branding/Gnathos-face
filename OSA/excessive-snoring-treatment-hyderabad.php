@@ -1,18 +1,18 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Excessive Snoring Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Excessive snoring treatment in Hyderabad at CARE Hospitals. Advanced solutions for severe chronic snoring by Dr. Suresh P.L. Call +91 90006 66476 to book.';
+$page_description = 'Heavy snoring every night can be a sign of sleep apnea. How it is assessed and treated, with or without surgery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/OSA/excessive-snoring-treatment-hyderabad';
 $page_about = 'Excessive Snoring Treatment';
 $breadcrumbs = [['Home', '/'], ['Sleep apnea', '/obstructive-sleep-apnea'], ['Excessive Snoring Treatment', null]];
 $page_faqs = [
     ['q' => 'What causes excessive snoring?', 'a' => 'Excessive snoring is caused by significant airway narrowing from enlarged tonsils, excess soft tissue, nasal obstruction, obesity, or anatomical factors.'],
     ['q' => 'Is excessive snoring dangerous?', 'a' => 'While snoring itself is not always dangerous, excessive snoring can indicate sleep apnea which has serious health risks. Proper evaluation is important.'],
-    ['q' => 'Can excessive snoring be cured?', 'a' => 'Surgery can permanently reduce or eliminate snoring by addressing the anatomical cause. Oral appliances and lifestyle changes can also provide significant relief.'],
+    ['q' => 'Can excessive snoring be cured?', 'a' => 'Surgery can reduce snoring by addressing the anatomical cause, although it may not stop it completely. Oral appliances and lifestyle changes can also provide significant relief.'],
     ['q' => 'How long is recovery from snoring surgery?', 'a' => 'Minimally invasive procedures require 1-2 weeks. Traditional surgery requires 2-3 weeks with diet restrictions.'],
     ['q' => 'Do snoring devices really work?', 'a' => 'Custom oral appliances are effective for many patients with mild to moderate snoring, reducing or eliminating the problem.'],
 ];
-$cta_heading = 'Get a specialist opinion on excessive Snoring Treatment.';
+$cta_heading = 'Get a specialist opinion on excessive snoring treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,12 +23,12 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Excessive Snoring Treatment in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Find relief from excessive, disruptive snoring. Our specialists at CARE Hospitals, HITEC City offer effective treatments to restore peaceful sleep for you and your partner.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Find relief from excessive, disruptive snoring. Our maxillofacial surgeons in Gachibowli offer effective treatments to restore peaceful sleep for you and your partner.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg"><div class="gna-plate w-full h-full" role="img" aria-label="Excessive snoring treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Excessive snoring treatment</p></div></div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
     <section class="py-section-gap bg-surface-container-low">
@@ -73,7 +73,7 @@ include $path_prefix . 'header.php';
             <div class="space-y-4">
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">What causes excessive snoring?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Excessive snoring is caused by significant airway narrowing from enlarged tonsils, excess soft tissue, nasal obstruction, obesity, or anatomical factors.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Is excessive snoring dangerous?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">While snoring itself is not always dangerous, excessive snoring can indicate sleep apnea which has serious health risks. Proper evaluation is important.</div></details>
-                <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Can excessive snoring be cured?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Surgery can permanently reduce or eliminate snoring by addressing the anatomical cause. Oral appliances and lifestyle changes can also provide significant relief.</div></details>
+                <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Can excessive snoring be cured?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Surgery can reduce snoring by addressing the anatomical cause, although it may not stop it completely. Oral appliances and lifestyle changes can also provide significant relief.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">How long is recovery from snoring surgery?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Minimally invasive procedures require 1-2 weeks. Traditional surgery requires 2-3 weeks with diet restrictions.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Do snoring devices really work?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Custom oral appliances are effective for many patients with mild to moderate snoring, reducing or eliminating the problem.</div></details>
             </div>

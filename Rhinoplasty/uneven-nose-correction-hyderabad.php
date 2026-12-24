@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Uneven Nose Correction in Hyderabad | Gnathos Facial';
-$page_description = 'Uneven nose correction in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer advanced asymmetric nose surgery for facial harmony.';
+$page_description = 'Uneven nostrils or a nose that leans? How the cause is found, and what surgery can and cannot even out. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/uneven-nose-correction-hyderabad';
 $page_about = 'Uneven Nose Correction';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Uneven Nose Correction', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long does uneven nose correction surgery take?', 'a' => 'Surgery typically takes 2-3 hours depending on complexity. Complex cases with significant deviation may take longer. Most patients go home the same day or after overnight observation.'],
     ['q' => 'What\'s the difference between open and closed approach for uneven nose?', 'a' => 'Open approach provides direct visualization of asymmetry for precise correction but leaves a small scar. Closed approach hides all incisions inside but offers limited view. Your surgeon recommends the best approach for your case.'],
 ];
-$cta_heading = 'Get a specialist opinion on uneven Nose Correction.';
+$cta_heading = 'Get a specialist opinion on uneven nose correction.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -33,7 +33,7 @@ include $path_prefix . 'header.php';
                     Uneven Nose Correction in Hyderabad
                 </h1>
                 <p class="text-xl md:text-2xl text-white/80 mb-8 max-w-3xl mx-auto">
-                    Achieve Facial Harmony with Expert Correction of Asymmetric Noses at CARE Hospitals, HITEC City.
+                    Achieve Facial Harmony with Expert Correction of Asymmetric Noses in Gachibowli, Hyderabad.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#treatment" class="bg-white text-care-blue px-8 py-4 rounded-full font-semibold hover:bg-warm-deep transition text-lg">

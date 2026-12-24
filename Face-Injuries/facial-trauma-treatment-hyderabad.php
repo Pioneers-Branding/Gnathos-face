@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Trauma Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Facial trauma treatment in Hyderabad at CARE Hospitals. Comprehensive care for facial injuries, fractures, and soft tissue damage by Dr. Suresh P.L.';
+$page_description = 'How facial trauma is treated step by step: airway and bleeding first, then scans, fracture repair and follow-up. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/facial-trauma-treatment-hyderabad';
 $page_about = 'Facial Trauma Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Facial Trauma Treatment', null]];
@@ -11,7 +11,7 @@ $page_faqs = [
     ['q' => 'What is the recovery time for facial trauma treatment?', 'a' => 'Recovery varies depending on injury severity. Simple repairs heal in 1-2 weeks. Complex trauma may require 4-6 weeks for initial healing with full recovery over 3-6 months.'],
     ['q' => 'Will facial trauma treatment leave visible scars?', 'a' => 'We use advanced techniques to minimize scarring including hidden incisions and fine suturing. While some scarring is inevitable, proper scar management helps achieve the natural-looking results.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Trauma Treatment.';
+$cta_heading = 'Get a specialist opinion on facial trauma treatment.';
 $cta_topic = 'Facial injury or fracture';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -22,7 +22,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Trauma Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Expert facial trauma treatment at CARE Hospitals, HITEC City. Our maxillofacial surgeons provide comprehensive care for all types of facial injuries, from soft tissue damage to complex fractures.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Specialist facial trauma treatment in Gachibowli, Hyderabad. Our maxillofacial surgeons provide comprehensive care for all types of facial injuries, from soft tissue damage to complex fractures.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>
@@ -114,7 +114,7 @@ include $path_prefix . 'header.php';
 <div class="order-2 md:order-1">
 <div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline-sm mb-6">3</div>
 <h3 class="font-headline-sm text-2xl text-primary mb-4">Recovery & Rehabilitation</h3>
-<p class="text-on-surface-variant mb-6">Comprehensive post-treatment care including wound management, physiotherapy, and long-term follow-up for optimal outcomes.</p>
+<p class="text-on-surface-variant mb-6">Comprehensive post-treatment care including wound management, physiotherapy, and long-term follow-up.</p>
 <ul class="space-y-3">
 <li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary">check_circle</span> <span class="text-on-surface-variant">Wound Care Protocol</span></li>
 <li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary">check_circle</span> <span class="text-on-surface-variant">Scar Management</span></li>

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Wound Closure Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Wound closure surgery in Hyderabad at CARE Hospitals. Our maxillofacial surgeons provide meticulous facial wound repair with optimal aesthetic outcomes.';
+$page_description = 'Open or slow-healing facial wound? When it can be closed directly, when it needs a graft or flap, and aftercare. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/wound-closure-surgery-hyderabad';
 $page_about = 'Wound Closure Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Wound Closure Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How do I care for my wound after closure?', 'a' => 'Aftercare involves keeping the wound clean and protected, following your surgeon\'s dressing change schedule, avoiding activities that stress the wound, and beginning scar care after suture removal. Detailed instructions will be provided at your appointment.'],
     ['q' => 'What can be done about an existing scar?', 'a' => 'Scar revision surgery can improve wide, raised, or otherwise prominent scars. This may involve excision and precise reclosure, steroid injections to flatten scars, laser treatments, or silicone therapy. Your surgeon will recommend the best approach for your specific scar.'],
 ];
-$cta_heading = 'Get a specialist opinion on wound Closure Surgery.';
+$cta_heading = 'Get a specialist opinion on wound closure surgery.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Wound Closure Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Expert wound closure surgery at Gnathos Facial. Our maxillofacial surgeons provide meticulous facial wound repair with techniques that minimize scarring and optimize healing.
+                    Specialist wound closure surgery at Gnathos Facial. Our maxillofacial surgeons provide meticulous facial wound repair with techniques that minimize scarring and optimize healing.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Wound closure surgery performed by expert maxillofacial surgeons"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Wound closure surgery performed by expert maxillofacial surgeons</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

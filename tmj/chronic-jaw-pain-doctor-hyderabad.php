@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'What is the best treatment for chronic jaw pain?', 'a' => 'The best treatment depends on the specific cause. Options include long-term medication management, physical therapy, botulinum toxin injections, trigger point injections, and in some cases, TMJ arthroscopy or open surgery.'],
     ['q' => 'When should I see a specialist for chronic jaw pain?', 'a' => 'See a specialist if jaw pain persists for more than 3 months, has not responded to initial treatments, is worsening over time, significantly affects your quality of life, or is accompanied by other symptoms like clicking, locking, or limited opening.'],
 ];
-$cta_heading = 'Get a specialist opinion on chronic Jaw Pain Doctor.';
+$cta_heading = 'Get a specialist opinion on chronic jaw pain doctor.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Expert Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Chronic Jaw Pain Doctor in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Living with persistent jaw pain? Find relief with Dr. Suresh P.L. at CARE Hospitals, HITEC City. Trusted chronic jaw pain specialist with 20+ years of experience treating TMJ disorders.
+                    Living with persistent jaw pain? Find relief with Dr. Suresh P.L. in Gachibowli, Hyderabad. Trusted chronic jaw pain specialist with 20+ years of experience treating TMJ disorders.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Chronic jaw pain doctor Dr. Suresh P.L."><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Chronic jaw pain doctor Dr. Suresh P.L.</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -174,7 +172,7 @@ include $path_prefix . 'header.php';
 <div class="text-center mb-16">
 <h2 class="font-headline-md text-headline-md text-primary mb-4">Your Chronic Jaw Pain Specialist</h2>
 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-                Expert care from a highly experienced oral and maxillofacial surgeon.
+                Specialist care from a highly experienced oral and maxillofacial surgeon.
             </p>
 </div>
 <div class="bg-surface-container-lowest rounded-xl shadow-sm border border-surface-variant p-8 md:p-12">
@@ -188,7 +186,7 @@ include $path_prefix . 'header.php';
 <h3 class="font-headline-md text-headline-md text-primary mb-2">Dr. Suresh P.L.</h3>
 <p class="text-secondary font-semibold mb-4">Oral and Maxillofacial Surgeon</p>
 <p class="text-on-surface-variant mb-6 leading-relaxed">
-                        Dr. Suresh P.L. specializes in treating chronic jaw pain conditions. With 20+ years of experience in TMJ disorders, he provides effective solutions for patients who have struggled with persistent jaw pain that hasn't responded to other treatments.
+                        Dr. Suresh P.L. specializes in treating chronic jaw pain conditions. With 20+ years of experience in TMJ disorders, he provides treatment options for patients who have struggled with persistent jaw pain that hasn't responded to other treatments.
                     </p>
 <div class="grid md:grid-cols-2 gap-4">
 <div class="flex items-center gap-3">

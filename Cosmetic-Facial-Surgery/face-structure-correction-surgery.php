@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Face Structure Correction Surgery in Hyderabad';
-$page_description = 'Face structure correction surgery in Hyderabad. Dr. Suresh P.L. at CARE Hospitals offers advanced surgical correction for facial asymmetry and.';
+$page_description = 'Correction of facial asymmetry and skeletal imbalance in Hyderabad, from jaw surgery to contouring. See maxillofacial surgeons at our Gachibowli clinic.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/face-structure-correction-surgery';
 $page_about = 'Face Structure Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Face Structure Correction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What are the risks associated with face structure correction surgery?', 'a' => 'As with any surgery, risks include infection, bleeding, and anesthesia complications. Specific to facial bone surgery, risks may include nerve injury causing numbness, relapse of correction over time, or asymmetry recurrence. Our surgeons at CARE Hospitals take extensive precautions including computer-guided planning and careful technique to minimize these risks.'],
     ['q' => 'How much does face structure correction surgery cost in Hyderabad?', 'a' => 'Costs depend on the complexity of your case, specific procedures required, and facility charges. During consultation at our Hyderabad center, we provide itemized estimates covering all aspects of care. We also offer financing options and can discuss payment plans. Insurance may cover procedures deemed medically necessary for functional improvement.'],
 ];
-$cta_heading = 'Get a specialist opinion on face Structure Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on face structure correction surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Face Structure Correction Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Restore facial harmony and balance with precision structural correction surgery. Our expert maxillofacial surgeons at CARE Hospitals, HITEC City address complex facial bone concerns to improve both form and function.
+                    Restore facial harmony and balance with precision structural correction surgery. Our maxillofacial surgeons in Gachibowli address complex facial bone concerns to improve both form and function.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Face structure correction surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Face structure correction surgery consultation</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

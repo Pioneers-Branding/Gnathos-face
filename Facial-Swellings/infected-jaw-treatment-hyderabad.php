@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'How long does infected jaw treatment take?', 'a' => 'Infected jaw treatment is prolonged — typically 6-8 weeks of IV antibiotics followed by several months of oral antibiotics. Surgical recovery adds additional time. Total treatment can span 3-6 months for complete resolution.'],
     ['q' => 'Can an infected jaw be cured completely?', 'a' => 'With appropriate aggressive treatment — adequate IV antibiotics combined with surgical removal of dead bone — most jawbone infections can be cured completely. Early treatment significantly improves outcomes.'],
 ];
-$cta_heading = 'Get a specialist opinion on infected Jaw.';
+$cta_heading = 'Get a specialist opinion on infected jaw.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Infected Jaw: Bone Infection Diagnosis and Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">An infected jaw (osteomyelitis) is a serious bone infection requiring aggressive long-term treatment. Our oral and maxillofacial surgeons at CARE Hospitals, HITEC City provide expert care for jawbone infections.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">An infected jaw (osteomyelitis) is a serious bone infection requiring aggressive long-term treatment. Our oral and maxillofacial surgeons in Gachibowli, Hyderabad provide specialist care for jawbone infections.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

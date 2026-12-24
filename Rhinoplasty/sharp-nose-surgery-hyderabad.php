@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Sharp Nose Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Sharp nose surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer refined nose tip and bridge surgery for elegant contours.';
+$page_description = 'Want a more defined nose tip and bridge? What surgery can achieve, how skin thickness matters, and the limits. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/sharp-nose-surgery-hyderabad';
 $page_about = 'Sharp Nose Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Sharp Nose Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will sharp nose surgery leave visible scars?', 'a' => 'Most sharp nose refinements can be done with closed technique (no external scars). If open approach is needed, the small columellar scar typically heals very well and is barely noticeable.'],
     ['q' => 'How long does recovery take after sharp nose surgery?', 'a' => 'Initial recovery takes 1-2 weeks with splint removal. Most patients return to work within 7-10 days. Final refined results emerge over 3-12 months as tissues settle and swelling resolves.'],
 ];
-$cta_heading = 'Get a specialist opinion on sharp Nose Surgery.';
+$cta_heading = 'Get a specialist opinion on sharp nose surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -33,7 +33,7 @@ include $path_prefix . 'header.php';
                     Sharp Nose Surgery in Hyderabad
                 </h1>
                 <p class="text-xl md:text-2xl text-white/80 mb-8 max-w-3xl mx-auto">
-                    Create Elegant, Defined Nasal Contours. Expert Refinement Surgery at CARE Hospitals, HITEC City for a More Refined Profile.
+                    Create Elegant, Defined Nasal Contours. Expert Refinement Surgery in Gachibowli, Hyderabad for a More Refined Profile.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#treatment" class="bg-white text-care-blue px-8 py-4 rounded-full font-semibold hover:bg-warm-deep transition text-lg">

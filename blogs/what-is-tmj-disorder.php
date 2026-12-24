@@ -65,7 +65,7 @@ include $path_prefix . 'includes/blog-post-start.php';
 <p><strong>Disc displacement.</strong> When the articular disc slips out of its normal position, the joint mechanically cannot open or close smoothly. This is the classic cause of <a href="/blogs/herniated-tmj-jaw-clicking-locking-or-pain-heres-what-it-really-means/">TMJ clicking, catching, and locking</a>.</p>
 <p><strong>Wisdom-tooth pressure and dental causes.</strong> Impacted third molars, infected teeth, and dental abscesses can refer pain into the joint and cause protective muscle spasm. See our note on <a href="/blogs/can-wisdom-teeth-cause-tmj/">whether wisdom teeth cause TMJ</a>.</p>
 <p><strong>Systemic and connective tissue disease.</strong> Ehlers-Danlos, lupus, fibromyalgia, and sleep apnoea all raise the risk of TMD.</p>
-<p>Often the trigger is a combination: a small anatomical predisposition plus a period of stress plus a habit of clenching. Identifying all three is what allows a <a href="/blogs/how-to-cure-tmj-permanently/">permanent solution</a> rather than a recurring cycle of pain.</p>
+<p>Often the trigger is a combination: a small anatomical predisposition plus a period of stress plus a habit of clenching. Identifying all three is what allows <a href="/blogs/how-to-cure-tmj-permanently/">lasting control of symptoms</a> rather than a recurring cycle of pain.</p>
 <?php gna_inline_cta(); ?>
 
 <h2 id="symptoms">Symptoms</h2>

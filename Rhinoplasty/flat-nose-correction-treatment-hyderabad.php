@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Flat Nose Correction Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Flat nose correction treatment in Hyderabad. Dr. Suresh P.L. performs nasal bridge augmentation at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Low nasal bridge? Compare cartilage grafts, implants and fillers for raising it, with the limits of each. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/flat-nose-correction-treatment-hyderabad';
 $page_about = 'Flat Nose Correction Treatment';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Flat Nose Correction Treatment', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Is flat nose correction permanent?', 'a' => 'Yes. Cartilage graft augmentation is permanent as the graft integrates with your own tissues. Implants, when used, are also permanent. The enhanced bridge maintains its new contour long-term.'],
     ['q' => 'Will augmentation affect breathing?', 'a' => 'Bridge augmentation does not typically affect breathing as it addresses the external structure. If you have breathing concerns, discuss these during consultation so they can be addressed if needed.'],
 ];
-$cta_heading = 'Get a specialist opinion on flat Nose Correction Treatment.';
+$cta_heading = 'Get a specialist opinion on flat nose correction treatment.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,15 +23,13 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Rhinoplasty Excellence in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Flat Nose Correction Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Enhance your nasal profile with expert flat nose correction treatment at CARE Hospitals, HITEC City. Dr. Suresh P.L. provides precise bridge augmentation for natural-looking enhancement and improved facial balance.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Enhance your nasal profile with specialist flat nose correction treatment in Gachibowli, Hyderabad. Dr. Suresh P.L. provides precise bridge augmentation for natural-looking enhancement and improved facial balance.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Flat nose correction treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Flat nose correction treatment</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

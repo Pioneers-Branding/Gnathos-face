@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'Should I be concerned about an intraoral swelling that doesn\'t hurt?', 'a' => 'Yes — a painless intraoral swelling that persists for more than 2–3 weeks requires evaluation. While many intraoral swellings are infections (which eventually become painful), some are cystic or neoplastic lesions that may not cause pain until late stages. Our surgeons perform biopsy on persistent painless intraoral swellings to rule out serious pathology.'],
     ['q' => 'Can a swelling inside the mouth be cancer?', 'a' => 'While many intraoral swellings are benign (mucoceles, fibromas, torus), any persistent swelling, ulcer, or mass in the mouth that lasts more than 3 weeks should be evaluated with a biopsy. Oral squamous cell carcinoma can present as a painless swelling or ulcer on the tongue, floor of mouth, or gums. Early detection dramatically improves outcomes.'],
 ];
-$cta_heading = 'Get a specialist opinion on swelling Inside Mouth.';
+$cta_heading = 'Get a specialist opinion on swelling inside mouth.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Intraoral Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Swelling Inside Mouth: Diagnosis and Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Swelling inside the mouth — on the gums, palate, or under the tongue — can signal anything from a simple gumboil to a serious abscess or tumour. Our oral surgeons at CARE Hospitals, HITEC City provide accurate diagnosis and targeted treatment for all intraoral swellings.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Swelling inside the mouth — on the gums, palate, or under the tongue — can signal anything from a simple gumboil to a serious abscess or tumour. Our oral surgeons in Gachibowli, Hyderabad provide accurate diagnosis and targeted treatment for all intraoral swellings.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Evaluation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

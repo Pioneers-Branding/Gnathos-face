@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Swollen Jaw: Causes & Treatment in Hyderabad | Gnathos';
-$page_description = 'Jaw swelling treatment in Hyderabad at CARE Hospitals. Dr. Suresh P.L. provides diagnosis and treatment for jaw swelling from infections, cysts, and dental.';
+$page_description = 'Swollen jaw? It may be a tooth infection, gland or cyst. See how the cause is found and which treatment follows. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Facial-Swellings/jaw-swelling-treatment-hyderabad';
 $page_about = 'Jaw Swelling Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial swelling', '/facial-swelling-treatment'], ['Jaw Swelling Treatment', null]];
@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'How long does jaw swelling last with antibiotics?', 'a' => 'With appropriate antibiotic treatment, jaw swelling typically begins to subside within 48-72 hours. Complete resolution usually occurs within 7-14 days. The underlying dental problem must also be treated to prevent recurrence.'],
     ['q' => 'Is jaw swelling an emergency?', 'a' => 'Seek immediate care if jaw swelling is rapidly increasing, accompanied by high fever, difficulty breathing or opening mouth, or spreading towards the neck. These could indicate a serious infection requiring urgent treatment.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Swelling Treatment.';
+$cta_heading = 'Get a specialist opinion on jaw swelling treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,8 +21,8 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Expert Jaw Swelling Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Jaw swelling can result from dental infections, cysts, or bone conditions. Our oral and maxillofacial surgeons at CARE Hospitals, HITEC City provide precise diagnosis and effective treatment for lasting relief.</p>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Swollen Jaw: Causes &amp; Treatment in Hyderabad</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Jaw swelling can result from dental infections, cysts, or bone conditions. Our oral and maxillofacial surgeons in Gachibowli, Hyderabad provide precise diagnosis and effective treatment tailored to the cause.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>

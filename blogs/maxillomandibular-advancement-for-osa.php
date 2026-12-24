@@ -37,7 +37,7 @@ $post = [
         ['q' => 'How long does it take to recover from MMA?', 'a' => 'Hospital stay is 1 to 2 nights. Initial swelling subsides within two weeks. Soft diet continues for about six weeks. Most patients feel recovered by three months, with final facial settling complete by twelve months.'],
         ['q' => 'What is the AHI improvement after MMA?', 'a' => 'Most patients see their AHI drop by 60 to 90 percent. A pre-operative AHI of 40 often falls below 10 after surgery. Many patients reach an AHI below 5, which is considered a complete cure.'],
         ['q' => 'Can OSA come back after MMA surgery?', 'a' => 'Significant weight gain or ageing-related soft-tissue changes can cause partial recurrence over years. However, MMA provides durable airway enlargement, and most patients maintain their improvement at ten years and beyond.'],
-        ['q' => 'Is MMA better than CPAP?', 'a' => 'CPAP is the first-line treatment and works whenever it is used. MMA is better for patients who cannot tolerate CPAP, want a one-time permanent solution, or have anatomical jaw retrusion. Both are valuable; the right choice depends on your specific case.'],
+        ['q' => 'Is MMA better than CPAP?', 'a' => 'CPAP is the first-line treatment and works whenever it is used. MMA is better for patients who cannot tolerate CPAP, prefer a one-time surgical option, or have anatomical jaw retrusion. Both are valuable; the right choice depends on your specific case.'],
     ],
     'related' => [
         ['Cosmetic Facial Surgery: Beyond the Basics', '/blogs/cosmetic-facial-surgery-beyond-basics/'],
@@ -141,7 +141,7 @@ Full bony union takes about six to eight weeks. By three months, most patients a
 MMA is the most successful surgical operation for OSA. In the published literature, success rates range from 85 to 95 percent when defined as an AHI below 10 and at least a 50 percent reduction from baseline.
 </p>
 <p>
-Survival rates (AHI below 5) are reported in roughly 40 to 60 percent of patients. AHI reductions of 60 to 90 percent are typical. These results are durable, with studies showing sustained improvement 10 years and beyond.
+Complete resolution rates (AHI below 5) are reported in roughly 40 to 60 percent of patients. AHI reductions of 60 to 90 percent are typical. These results are durable, with studies showing sustained improvement 10 years and beyond.
 </p>
 <p>
 Unlike CPAP, MMA works every night without a machine. Unlike oral appliances, it does not depend on nightly compliance. The airway enlargement is structural, not mechanical, which is why the effect persists over decades.

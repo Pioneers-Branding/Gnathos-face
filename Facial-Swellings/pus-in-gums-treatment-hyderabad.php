@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'Can I drain a gumboil at home?', 'a' => 'No — attempting to pop or drain a gumboil at home is dangerous and ineffective. Without source treatment, the abscess will refill. Additionally, introducing unsterile instruments into an oral infection can cause secondary infection. Gumboil drainage at CARE Hospitals Quality Hospitals is performed under sterile conditions, and the source tooth is treated simultaneously.'],
     ['q' => 'Will my gumboil come back?', 'a' => 'Without treating the source tooth, a gumboil will always come back — sometimes within days of stopping antibiotics. Root canal therapy eliminates the source infection within the tooth and prevents recurrence. Extraction removes the source entirely. Our surgeons always discuss tooth-preservation options (root canal) before recommending extraction.'],
 ];
-$cta_heading = 'Get a specialist opinion on pus in Gums.';
+$cta_heading = 'Get a specialist opinion on pus in gums.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Gum Infection Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Pus in Gums: Drainage and Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Pus in the gums (a gumboil) is a sign of an active bacterial infection that requires drainage and source treatment. Our oral surgeons at CARE Hospitals, HITEC City drain gum abscesses, eliminate the source tooth infection, and provide antibiotics for complete resolution.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Pus in the gums (a gumboil) is a sign of an active bacterial infection that requires drainage and source treatment. Our oral surgeons in Gachibowli, Hyderabad drain gum abscesses, eliminate the source tooth infection, and provide antibiotics for complete resolution.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Evaluation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

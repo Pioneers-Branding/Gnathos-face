@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Soft Tissue Repair in Hyderabad | Gnathos Facial';
-$page_description = 'Facial soft tissue repair in Hyderabad at CARE Hospitals. Our maxillofacial surgeons treat facial lacerations, wounds, and soft tissue injuries with meticulous.';
+$page_description = 'Repair of facial skin, muscle and nerve injuries: why early assessment matters, and what follow-up involves. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/facial-soft-tissue-repair-hyderabad';
 $page_about = 'Facial Soft Tissue Repair';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Facial Soft Tissue Repair', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can I drive home after soft tissue repair?', 'a' => 'For simple laceration repairs with local anesthesia, you can typically drive home after the procedure. If you received sedation or have bandages that impair vision, you should arrange for someone to drive you. Your surgeon will advise based on your specific situation.'],
     ['q' => 'How can I minimize scarring?', 'a' => 'Key strategies for minimizing scarring include: following scar care instructions, protecting the scar from sun with SPF 50+ sunscreen, massaging the scar after suture removal, using silicone gel or sheets as recommended, and avoiding activities that stress the wound during healing. Complete scar maturation takes up to a year.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Soft Tissue Repair.';
+$cta_heading = 'Get a specialist opinion on facial soft tissue repair.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Facial Soft Tissue Repair in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Expert facial soft tissue repair at Gnathos Facial. Our maxillofacial surgeons provide meticulous repair for facial lacerations, wounds, and soft tissue injuries.
+                    Specialist facial soft tissue repair at Gnathos Facial. Our maxillofacial surgeons provide meticulous repair for facial lacerations, wounds, and soft tissue injuries.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Facial soft tissue repair performed by expert maxillofacial surgeons"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Facial soft tissue repair performed by expert maxillofacial surgeons</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

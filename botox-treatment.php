@@ -15,7 +15,7 @@ $page_faqs = [
     ['q' => 'How much does Botox cost in Hyderabad?', 'a' => 'Botox pricing depends on the number of treatment areas and units required. A typical forehead and frown line treatment may require 20-40 units. During your consultation, we provide a detailed cost estimate based on your specific treatment plan. Treatment at CARE Hospitals offers the advantage of medical-grade safety and expertise.'],
     ['q' => 'Can Botox be combined with other treatments?', 'a' => 'Yes, Botox pairs well with other aesthetic treatments. Common combinations include dermal fillers for volume restoration, skin resurfacing for texture improvement, and laser treatments for skin tone. We often recommend a comprehensive approach to address multiple signs of aging for complete facial rejuvenation.'],
 ];
-$cta_heading = 'Get a specialist opinion on botox Treatment.';
+$cta_heading = 'Get a specialist opinion on botox treatment.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -28,7 +28,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Botox Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Smooth away fine lines and wrinkles with expert Botox treatment at CARE Hospitals, HITEC City. Our maxillofacial specialists provide precise, natural-looking results using FDA-approved botulinum toxin for safe facial rejuvenation.
+                        Smooth away fine lines and wrinkles with expert Botox treatment in Gachibowli, Hyderabad. Our maxillofacial specialists provide precise, natural-looking results using FDA-approved botulinum toxin for safe facial rejuvenation.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -36,10 +36,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Botox treatment consultation - anti-aging injections"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Botox treatment consultation - anti-aging injections</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

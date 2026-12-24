@@ -44,9 +44,9 @@ $p = $post;
         <img src="<?= $gna_author['photo'] ?>" alt="<?= gna_e($gna_author['name']) ?>" width="88" height="88" loading="lazy" class="w-[88px] h-[88px] rounded-full object-cover border gna-rule shrink-0" style="object-position:center 20%"/>
         <div>
           <p class="gna-eyebrow text-steel mb-1">About the author</p>
-          <p class="gna-serif text-[24px] text-navy leading-tight"><?= gna_e($gna_author['name']) ?>, MDS</p>
+          <p class="gna-serif text-[24px] text-navy leading-tight"><a href="<?= $gna_author['url'] ?>" class="hover:text-steel"><?= gna_e($gna_author['name']) ?>, MDS</a></p>
           <p class="text-[13px] text-slate mb-3"><?= gna_e($gna_author['role']) ?></p>
-          <p class="text-[14px] leading-[1.65] text-[#3d4652] mb-3"><?= gna_e($gna_author['bio']) ?></p>
+          <p class="text-[14px] leading-[1.65] text-[#3d4652] mb-3"><?= gna_e($gna_author['bio']) ?> <a href="<?= $gna_author['url'] ?>" class="font-semibold text-steel underline underline-offset-2 whitespace-nowrap">Full profile →</a></p>
           <p class="text-[12.5px] text-slate">Medically reviewed by <?= gna_e($gna_reviewer['name']) ?>, MDS · Last reviewed <?= $gna_fmt($p['updated'] ?? $p['published']) ?>. This article is general information, not a diagnosis. <a class="underline" href="/medical-disclaimer">Disclaimer</a>.</p>
         </div>
       </section>

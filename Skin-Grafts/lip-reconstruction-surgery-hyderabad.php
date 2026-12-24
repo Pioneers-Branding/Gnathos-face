@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Lip Reconstruction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Lip reconstruction surgery in Hyderabad at CARE Hospitals. Our maxillofacial surgeons restore lip form and function after tumor removal, trauma, and congenital.';
+$page_description = 'Rebuilding the lip after a tumour, injury or birth condition, with speech, eating and scars all considered. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/lip-reconstruction-surgery-hyderabad';
 $page_about = 'Lip Reconstruction Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Lip Reconstruction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can upper lip and lower lip reconstruction be different?', 'a' => 'Yes, upper and lower lip reconstruction often involve different techniques due to their distinct anatomy and function. Lower lip reconstruction typically focuses on maintaining mouth closure competence, while upper lip reconstruction emphasizes aesthetic restoration and proper lip position. Your surgeon will recommend the best approach for your specific defect.'],
     ['q' => 'Will I have numbness in my reconstructed lip?', 'a' => 'Numbness is common after lip reconstruction because sensory nerves are often affected by the defect or its removal. Some sensation may return over time as nerves regenerate, but complete return is not always possible. The degree of numbness varies based on defect location and reconstruction technique.'],
 ];
-$cta_heading = 'Get a specialist opinion on lip Reconstruction Surgery.';
+$cta_heading = 'Get a specialist opinion on lip reconstruction surgery.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Lip Reconstruction Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Expert lip reconstruction surgery at Gnathos Facial. Our maxillofacial surgeons restore lip function and aesthetics after tumor removal, trauma, and congenital differences.
+                    Specialist lip reconstruction surgery at Gnathos Facial. Our maxillofacial surgeons restore lip function and aesthetics after tumor removal, trauma, and congenital differences.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Lip reconstruction surgery performed by expert maxillofacial surgeons"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Lip reconstruction surgery performed by expert maxillofacial surgeons</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

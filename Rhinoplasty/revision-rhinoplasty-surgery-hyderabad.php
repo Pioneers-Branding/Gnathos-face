@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Revision Rhinoplasty Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Revision rhinoplasty surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer corrective surgery for failed rhinoplasty outcomes.';
+$page_description = 'Unhappy with an earlier nose surgery? Why to wait about a year, why it is more complex, and when grafts are needed. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/revision-rhinoplasty-surgery-hyderabad';
 $page_about = 'Revision Rhinoplasty Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Revision Rhinoplasty Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will revision rhinoplasty fix my breathing problems?', 'a' => 'Many revision patients have breathing difficulties from their previous surgery. We address functional issues simultaneously with aesthetic corrections, often improving breathing through structural repair.'],
     ['q' => 'How successful is revision rhinoplasty?', 'a' => 'While revision rhinoplasty has higher complexity, experienced surgeons achieve significant improvement in most cases. Realistic expectations are essential—we aim for meaningful enhancement rather than perfection.'],
 ];
-$cta_heading = 'Get a specialist opinion on revision Rhinoplasty Surgery.';
+$cta_heading = 'Get a specialist opinion on revision rhinoplasty surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -33,7 +33,7 @@ include $path_prefix . 'header.php';
                     Revision Rhinoplasty Surgery in Hyderabad
                 </h1>
                 <p class="text-xl md:text-2xl text-white/80 mb-8 max-w-3xl mx-auto">
-                    Transform Previous Results. Expert Corrective Surgery for Improved Appearance and Function at CARE Hospitals, HITEC City.
+                    Transform Previous Results. Expert Corrective Surgery for Improved Appearance and Function in Gachibowli, Hyderabad.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#treatment" class="bg-white text-care-blue px-8 py-4 rounded-full font-semibold hover:bg-warm-deep transition text-lg">

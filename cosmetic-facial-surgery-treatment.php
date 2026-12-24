@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'When can I return to work after cosmetic facial surgery?', 'a' => 'This varies by procedure and your job requirements. For office-based work, most patients return within 1-2 weeks once initial swelling subsides. Jobs requiring physical labor or public interaction may require 3-4 weeks. We provide a detailed timeline during your consultation based on your specific procedure and occupation.'],
     ['q' => 'Can cosmetic facial surgery be combined with other procedures?', 'a' => 'Yes, combining procedures is common and often beneficial. Common combinations include chin augmentation with rhinoplasty, jaw contouring with cheek augmentation, or cosmetic procedures with orthognathic surgery. Combining procedures reduces overall recovery time and costs while achieving comprehensive improvement. We carefully evaluate safety considerations when planning combined procedures.'],
 ];
-$cta_heading = 'Get a specialist opinion on cosmetic Facial Surgery for a Balanced, Natural Appearance.';
+$cta_heading = 'Get a specialist opinion on cosmetic facial surgery for a balanced, natural appearance.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,11 +23,9 @@ include $path_prefix . 'header.php';
         <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">
-                    Cosmetic Facial Surgery for a Balanced, Natural Appearance
-                </h1>
+                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Cosmetic Facial Surgery in Hyderabad</h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Enhance your facial harmony and confidence with precision cosmetic procedures performed by Dr. Suresh P.L. at CARE Hospitals, HITEC City. From rhinoplasty to facial contouring, we combine artistry with surgical excellence for natural-looking results.
+                    Enhance your facial harmony and confidence with precision cosmetic procedures performed by Dr. Suresh P.L. in Gachibowli, Hyderabad. From rhinoplasty to facial contouring, we combine artistry with surgical care for natural-looking results.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +33,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient consultation for cosmetic facial surgery - discussing facial aesthetics with maxillofacial surgeon in Hyderabad"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient consultation for cosmetic facial surgery - discussing facial aesthetics with maxillofacial surgeon in Hyderabad</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

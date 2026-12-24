@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '';
 $page_title = 'Soft Tissue Growth Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Soft tissue growth treatment in Hyderabad. Dr. Suresh P.L. provides diagnosis and removal of oral soft tissue growths at CARE Hospitals.';
+$page_description = 'Soft lump on the gum, lip or tongue? Common types, whether it needs removal, and what the procedure is like. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/soft-tissue-growth-treatment-hyderabad';
 $page_about = 'Soft Tissue Growth Treatment';
 $breadcrumbs = [['Home', '/'], ['Cysts & tumours', '/cyst-and-tumors-treatment'], ['Soft Tissue Growth Treatment', null]];
@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'Are soft tissue growths in the mouth cancer?', 'a' => 'Most soft tissue growths in the mouth are benign (non-cancerous). However, any persistent growth should be evaluated by a specialist to rule out malignancy through examination and biopsy.'],
     ['q' => 'Is soft tissue growth removal painful?', 'a' => 'The procedure is performed under local anesthesia, so you won\'t feel pain during removal. Most patients experience only mild discomfort afterward, easily managed with over-the-counter pain relievers.'],
 ];
-$cta_heading = 'Get a specialist opinion on soft Tissue Growth Treatment.';
+$cta_heading = 'Get a specialist opinion on soft tissue growth treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -18,12 +18,12 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Soft Tissue Growth Treatment in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">Soft tissue growths in the mouth can be benign or require treatment. Our specialists at CARE Hospitals, HITEC City provide accurate diagnosis and effective removal of all oral soft tissue growths.</p>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Soft Tissue Growth Treatment in Hyderabad</h1>
+<p class="text-lg text-on-surface-variant mb-8">Soft tissue growths in the mouth can be benign or require treatment. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective removal of all oral soft tissue growths.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Soft tissue growth treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Soft tissue growth treatment</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

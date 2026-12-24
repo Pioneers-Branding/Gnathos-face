@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'What should I expect during an oral cancer screening?', 'a' => 'An oral cancer screening is quick and painless. Your dentist or specialist will visually examine your lips, gums, tongue, cheeks, palate, and throat. They\'ll also feel the tissues in your mouth and check your neck for any lumps. If any suspicious areas are found, a biopsy may be recommended for further evaluation.'],
     ['q' => 'Can oral cancer be cured?', 'a' => 'Yes, oral cancer has excellent survival rates when detected early. Stage I and II oral cancers have survival rates of 80-90% with appropriate treatment. Even advanced cancers can often be treated successfully, though treatment may be more intensive. Early detection remains the most important factor in achieving a cure.'],
 ];
-$cta_heading = 'Get a specialist opinion on understanding Oral Cancer.';
+$cta_heading = 'Get a specialist opinion on understanding oral cancer.';
 $cta_topic = 'Mouth ulcer, patch or lump (oral cancer screening)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -24,7 +24,7 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Condition Awareness</span>
-<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Understanding Oral Cancer</h1>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Oral Cancer: Signs, Screening &amp; Biopsy in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
                     Oral cancer is a serious condition that affects thousands in India each year. Learn about symptoms, risk factors, and why early detection at our Hyderabad clinic can save your life.
                 </p>
@@ -37,10 +37,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Oral cancer awareness - dental examination for early detection"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Oral cancer awareness - dental examination for early detection</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

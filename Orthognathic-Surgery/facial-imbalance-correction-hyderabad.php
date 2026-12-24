@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Surgery for Facial Imbalance in Hyderabad | Gnathos';
-$page_description = 'Facial imbalance correction in Hyderabad. Dr. Suresh P.L. provides surgical correction of facial asymmetry and disproportion at CARE Hospitals.';
+$page_description = 'When facial imbalance comes from the jaws, moving the bone may be needed. Diagnosis, 3D planning and recovery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/facial-imbalance-correction-hyderabad';
 $page_about = 'Facial Imbalance Correction';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Facial Imbalance Correction', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What is the recovery time for facial imbalance correction?', 'a' => 'Initial recovery takes 2-3 weeks for most daily activities, with full recovery over 6-12 months as swelling fully resolves. Hospital stay is typically 1-2 days. Most patients return to work within 3-4 weeks depending on the extent of surgery.'],
     ['q' => 'Is facial imbalance correction covered by insurance?', 'a' => 'Coverage varies by insurance provider. When facial imbalance correction addresses functional issues like breathing, chewing, or speech difficulties, many insurers provide coverage. Purely cosmetic procedures may not be covered. Our team can help verify your benefits during consultation.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Imbalance Correction.';
+$cta_heading = 'Get a specialist opinion on facial imbalance correction.';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,11 +23,9 @@ include $path_prefix . 'header.php';
         <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">
-                    Facial Imbalance Correction in Hyderabad
-                </h1>
+                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Jaw Surgery for Facial Imbalance in Hyderabad</h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Achieve facial harmony and balance with expert facial imbalance correction at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in correcting facial asymmetry using advanced orthognathic and reconstructive techniques.
+                    Achieve facial harmony and balance with specialist facial imbalance correction in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in correcting facial asymmetry using advanced orthognathic and reconstructive techniques.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +33,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient with corrected facial balance after facial imbalance correction - Facial asymmetry correction"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient with corrected facial balance after facial imbalance correction - Facial asymmetry correction</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

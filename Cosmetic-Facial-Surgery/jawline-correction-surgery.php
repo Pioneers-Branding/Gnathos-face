@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jawline Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Jawline correction surgery in Hyderabad. Dr. Suresh P.L. at CARE Hospitals offers advanced jaw correction for improved facial balance, symmetry.';
+$page_description = 'Uneven, wide or poorly defined jawline? Learn the causes, surgical and non-surgical choices, and healing time. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/jawline-correction-surgery';
 $page_about = 'Jawline Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Jawline Correction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long until I see final jawline correction results?', 'a' => 'While significant improvements are visible within weeks as major swelling resolves, complete bone healing and final contours typically emerge between 3-6 months post-surgery. Minor refinements may continue for up to a year as bone remodeling completes. Our Hyderabad team monitors your progress through regular follow-up appointments to ensure optimal correction results.'],
     ['q' => 'What is the cost of jawline correction surgery in Hyderabad?', 'a' => 'Costs depend on the complexity of your case, specific procedures required, and facility charges at CARE Hospitals. During consultation at our Hyderabad center, we provide detailed estimates covering all aspects of care. We also offer financing options and can help determine if insurance applies if the correction is deemed medically necessary for functional improvement.'],
 ];
-$cta_heading = 'Get a specialist opinion on jawline Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on jawline correction surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Jawline Correction Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Achieve a balanced, harmonious jawline with precision correction surgery. Our expert maxillofacial surgeons at CARE Hospitals, HITEC City address jaw irregularities and asymmetry to restore facial proportion and confidence.
+                    Achieve a balanced, harmonious jawline with precision correction surgery. Our maxillofacial surgeons in Gachibowli address jaw irregularities and asymmetry to restore facial proportion and confidence.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Jawline correction surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Jawline correction surgery consultation</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 
@@ -241,7 +239,7 @@ include $path_prefix . 'header.php';
                     <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Precision Planning</span>
                     <h2 class="font-headline-md text-headline-md text-primary mb-6">Advanced Diagnostic Technology</h2>
                     <p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
-                        Our Hyderabad center utilizes advanced imaging to accurately assess jaw structure and plan precise corrections for optimal outcomes.
+                        Our Hyderabad center utilizes advanced imaging to accurately assess jaw structure and plan precise corrections.
                     </p>
                     <ul class="space-y-4 mb-8">
                         <li class="flex items-start gap-3">

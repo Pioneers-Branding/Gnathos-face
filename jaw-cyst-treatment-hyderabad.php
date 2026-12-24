@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '';
 $page_title = 'Jaw Cyst Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Jaw cyst treatment in Hyderabad. Dr. Suresh P.L. provides surgical treatment for jaw cysts at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Jaw cyst found on an X-ray? The main types, whether it needs surgery, and why follow-up scans matter. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/jaw-cyst-treatment-hyderabad';
 $page_about = 'Jaw Cyst Treatment';
 $breadcrumbs = [['Home', '/'], ['Cysts & tumours', '/cyst-and-tumors-treatment'], ['Jaw Cyst Treatment', null]];
@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'Are jaw cysts cancer?', 'a' => 'Most jaw cysts are benign (non-cancerous). However, odontogenic keratocysts are aggressive and have a high recurrence rate. Some ameloblastomas can also appear cyst-like. Proper diagnosis is essential.'],
     ['q' => 'What happens if a jaw cyst is not treated?', 'a' => 'Untreated jaw cysts can grow large, causing jaw bone weakening, tooth displacement, facial asymmetry, and in rare cases, pathological fractures. Early treatment prevents these complications.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Cyst Treatment.';
+$cta_heading = 'Get a specialist opinion on jaw cyst treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -18,12 +18,12 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Jaw Cyst Treatment in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">Jaw cysts are fluid-filled growths in the jawbone that require careful treatment. Our specialists at CARE Hospitals, HITEC City provide expert diagnosis and surgical treatment for all types of jaw cysts.</p>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Jaw Cyst Treatment in Hyderabad</h1>
+<p class="text-lg text-on-surface-variant mb-8">Jaw cysts are fluid-filled growths in the jawbone that require careful treatment. Our maxillofacial surgeons in Gachibowli provide specialist diagnosis and surgical treatment for all types of jaw cysts.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Jaw cyst treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Jaw cyst treatment</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

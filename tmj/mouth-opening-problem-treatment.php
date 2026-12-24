@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Can\'t Open Your Mouth Fully? Treatment in Hyderabad';
-$page_description = 'Trismus and mouth opening problem treatment in Hyderabad by Dr. Suresh P.L. at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Fewer than three fingers fit between your teeth? Possible reasons, simple checks, and treatment for tight opening. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/mouth-opening-problem-treatment';
 $page_about = 'Trismus Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Trismus Treatment', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'How effective is physical therapy for trismus?', 'a' => 'Physical therapy is often highly effective, especially when started early. Treatment includes jaw exercises to stretch and strengthen muscles, manual therapy to mobilize the joint, and thermal modalities. Consistency with home exercises is crucial for achieving and maintaining improved mouth opening. Most patients see significant improvement within 6-8 weeks of dedicated therapy.'],
     ['q' => 'What surgical options are available for severe trismus?', 'a' => 'For severe trismus not responding to conservative treatment, surgical options include TMJ arthroscopy (minimally invasive), arthrocentesis (joint washout), joint manipulation under anesthesia, and in rare cases, open joint surgery or joint replacement. Your surgeon will recommend the most appropriate option based on the underlying pathology and severity of your condition.'],
 ];
-$cta_heading = 'Get a specialist opinion on trismus Treatment.';
+$cta_heading = 'Get a specialist opinion on trismus treatment.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -24,9 +24,9 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Trismus Treatment in Hyderabad</h1>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Can’t Open Your Mouth Fully? Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Regain normal jaw function and eat comfortably again. Our specialists at CARE Hospitals, HITEC City offer advanced treatment for mouth opening problems and trismus using modern surgical and rehabilitation techniques.
+                        Regain normal jaw function and eat comfortably again. Our maxillofacial surgeons in Gachibowli offer advanced treatment for mouth opening problems and trismus using modern surgical and rehabilitation techniques.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Patient consultation for mouth opening problem treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient consultation for mouth opening problem treatment</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Face Shape Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Face shape correction surgery in Hyderabad. Dr. Suresh P.L. provides advanced facial contouring to achieve balanced, harmonious facial proportions at CARE.';
+$page_description = 'Want a slimmer or more balanced face shape? Understand jaw, chin and cheek options, their limits and recovery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/face-shape-correction-surgery';
 $page_about = 'Face Shape Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Face Shape Correction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Are there non-surgical alternatives to face shape correction?', 'a' => 'Yes, we offer several non-surgical options including dermal fillers for volume enhancement, botulinum toxin for masseter slimming, and thread lifts for tissue tightening. While these provide subtle improvements without surgery, they cannot achieve the dramatic, permanent results that surgical correction offers.'],
     ['q' => 'What are the risks associated with face shape correction surgery?', 'a' => 'As with any surgery, there are inherent risks including infection, bleeding, and adverse reactions to anesthesia. Specific risks of facial bone surgery include nerve injury leading to numbness, asymmetry, or need for revision. Our experienced surgeons take extensive precautions to minimize these risks and discuss all considerations during consultation.'],
 ];
-$cta_heading = 'Get a specialist opinion on face Shape Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on face shape correction surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -25,7 +25,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Cosmetic Facial Surgery in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Face Shape Correction Surgery in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Transform your facial proportions with advanced face shape correction surgery. Dr. Suresh P.L. at CARE Hospitals, HITEC City combines surgical precision with aesthetic expertise to achieve balanced, harmonious results that look naturally beautiful.
+                        Transform your facial proportions with advanced face shape correction surgery. Dr. Suresh P.L. in Gachibowli, Hyderabad combines surgical precision with aesthetic expertise to achieve balanced, harmonious results that look naturally beautiful.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -33,10 +33,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Face shape correction surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Face shape correction surgery consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

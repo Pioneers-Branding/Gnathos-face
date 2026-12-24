@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Accident Injury Face Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Accident injury face surgery in Hyderabad at CARE Hospitals. Post-accident facial reconstruction and injury repair by Dr. Suresh P.L. Book a consultation.';
+$page_description = 'Face injured in a road accident? What happens first, which scans are needed, and how fractures and cuts are repaired. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/accident-injury-face-surgery-hyderabad';
 $page_about = 'Accident Injury Face Surgery';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Accident Injury Face Surgery', null]];
@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'How soon after an accident should surgery be done?', 'a' => 'For acute injuries, early treatment within 24-48 hours is ideal for best outcomes. Old injuries can also be treated through planned reconstruction procedures.'],
     ['q' => 'Will accident injury surgery be covered by insurance?', 'a' => 'Yes, accident injury treatment is typically covered by health insurance, motor vehicle insurance, or workman\'s compensation. We can assist with insurance documentation.'],
 ];
-$cta_heading = 'Get a specialist opinion on accident Injury Face Surgery.';
+$cta_heading = 'Get a specialist opinion on accident injury face surgery.';
 $cta_topic = 'Facial injury or fracture';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Accident Injury Face Surgery in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Expert accident injury face surgery at CARE Hospitals, HITEC City. Our maxillofacial surgeons provide comprehensive reconstruction following road accidents and other traumatic injuries.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Specialist accident injury face surgery in Gachibowli, Hyderabad. Our maxillofacial surgeons provide comprehensive reconstruction following road accidents and other traumatic injuries.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>

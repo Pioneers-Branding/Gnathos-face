@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Snoring Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Snoring treatment in Hyderabad at CARE Hospitals. Advanced surgical and non-surgical solutions for chronic snoring by specialist Dr. Suresh P.L.';
+$page_description = 'Snoring treatment starts with finding where the airway narrows. Lifestyle steps, oral appliances and surgery compared. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/OSA/snoring-treatment-hyderabad';
 $page_about = 'Snoring Treatment';
 $breadcrumbs = [['Home', '/'], ['Sleep apnea', '/obstructive-sleep-apnea'], ['Snoring Treatment', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long is recovery from snoring surgery?', 'a' => 'Recovery depends on the procedure performed. Minimally invasive procedures may require only 1-2 weeks of recovery, while more extensive surgeries may need 3-4 weeks. Most patients can return to work within 1-2 weeks with appropriate rest and diet modifications.'],
     ['q' => 'Are oral appliances effective for snoring?', 'a' => 'Yes, custom-fitted oral appliances are often effective for mild to moderate snoring. These devices work by repositioning the jaw and tongue to keep the airway open during sleep. They are non-invasive, portable, and can be a good option for patients who cannot tolerate CPAP therapy.'],
 ];
-$cta_heading = 'Get a specialist opinion on snoring Treatment.';
+$cta_heading = 'Get a specialist opinion on snoring treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,10 +23,10 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">
-                    Advanced Snoring Treatment in Hyderabad
+                    Snoring Treatment in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Restore peaceful sleep for you and your partner with our comprehensive snoring treatment solutions. Our specialists at CARE Hospitals, HITEC City offer personalized care for lasting relief from chronic snoring.
+                    Restore peaceful sleep for you and your partner with our comprehensive snoring treatment solutions. Our maxillofacial surgeons in Gachibowli offer personalized care to relieve chronic snoring.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,11 +34,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Peaceful sleep after snoring treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Peaceful sleep after snoring treatment</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 
@@ -75,7 +73,7 @@ include $path_prefix . 'header.php';
             <div class="text-center mb-16">
                 <h2 class="font-headline-md text-headline-md text-primary mb-4">Our Treatment Approach</h2>
                 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-                    A systematic approach to diagnosing and treating snoring with personalized solutions for lasting relief.
+                    A systematic approach to diagnosing and treating snoring with personalized solutions tailored to the cause.
                 </p>
             </div>
             <div class="grid md:grid-cols-2 gap-16 items-center mb-20">

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Cheek Enhancement Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Cheek enhancement surgery in Hyderabad. Dr. Suresh P.L. at CARE Hospitals offers cheekbone augmentation, reduction, and reshaping for a more.';
+$page_description = 'Flat or over-prominent cheekbones? Compare implants, bone reshaping and fillers, with recovery and risks explained. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/cheek-enhancement-surgery';
 $page_about = 'Cheek Enhancement Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Cheek Enhancement Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What is the recovery time after cheek enhancement surgery?', 'a' => 'Most patients return to light activities within 5-7 days after cheek enhancement surgery. Significant swelling resolves within 2-3 weeks, and the final contours become apparent around 2-3 months post-surgery. The exact timeline varies based on the specific procedure performed and individual healing response. Our team provides detailed recovery guidance throughout your healing journey.'],
     ['q' => 'Can cheek enhancement be combined with other facial procedures?', 'a' => 'Yes, cheek enhancement is often combined with other facial procedures for comprehensive rejuvenation. Common combinations include chin enhancement, jawline contouring, nose reshaping, or facelift procedures. Combining procedures can provide more harmonious overall results while reducing overall recovery time compared to separate surgeries. Your surgeon will discuss options during your consultation.'],
 ];
-$cta_heading = 'Get a specialist opinion on cheek Enhancement Surgery.';
+$cta_heading = 'Get a specialist opinion on cheek enhancement surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Cheek Enhancement Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Sculpt defined, elegant cheekbones with precision surgical enhancement. Our expert maxillofacial surgeons at CARE Hospitals, HITEC City offer tailored cheek procedures to create beautiful facial contours.
+                    Sculpt defined, elegant cheekbones with precision surgical enhancement. Our maxillofacial surgeons in Gachibowli offer tailored cheek procedures to create beautiful facial contours.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Cheek enhancement surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Cheek enhancement surgery consultation</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

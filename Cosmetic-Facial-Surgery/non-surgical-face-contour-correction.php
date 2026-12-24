@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What is the cost of non-surgical contouring in Hyderabad?', 'a' => 'Costs depend on the type and amount of product used, number of areas treated, and specific techniques employed. During consultation at our Hyderabad center, we provide detailed pricing based on your personalized treatment plan. While non-surgical options have ongoing maintenance costs, many patients appreciate the flexibility of adjusting treatment over time.'],
     ['q' => 'Can I switch from non-surgical to surgical contouring later?', 'a' => 'Yes, non-surgical contouring can serve as a "trial" or bridge to surgical options. Many patients begin with injectables to preview potential enhancement and later choose surgical contouring for permanent results when ready. The injectable treatments do not prevent future surgery and may even help optimize surgical planning by demonstrating desired enhancement goals.'],
 ];
-$cta_heading = 'Get a specialist opinion on non-Surgical Face Contour Correction.';
+$cta_heading = 'Get a specialist opinion on non-surgical face contour correction.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Non-Surgical Face Contour Correction in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Enhance your facial contours without surgery using advanced injectable treatments. Our expert team at CARE Hospitals, HITEC City provides non-invasive facial definition with natural-looking results and minimal downtime.
+                    Enhance your facial contours without surgery using advanced injectable treatments. Our team in Gachibowli, Hyderabad provides non-invasive facial definition with natural-looking results and minimal downtime.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Non-surgical face contour correction"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Non-surgical face contour correction</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

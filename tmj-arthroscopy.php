@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'What are the risks associated with TMJ Arthroscopy?', 'a' => 'When performed by an experienced surgeon, TMJ Arthroscopy is very safe. Potential risks include temporary facial nerve weakness (usually resolves), infection (rare), bleeding, and very rarely, damage to surrounding structures. Your surgeon will discuss these risks in detail during your consultation.'],
     ['q' => 'Will I need physical therapy after TMJ Arthroscopy?', 'a' => 'Yes, post-operative physical therapy is an important part of recovery. It helps restore normal jaw movement, strengthen supporting muscles, and prevent scar tissue formation. Your therapist will provide specific exercises tailored to your procedure and recovery progress.'],
 ];
-$cta_heading = 'Get a specialist opinion on TMJ Arthroscopy.';
+$cta_heading = 'Get a specialist opinion on TMJ arthroscopy.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -24,9 +24,9 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Minimally Invasive Procedure in Hyderabad</span>
-<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">TMJ Arthroscopy: Keyhole Surgery for Jaw Joint Disorders</h1>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">TMJ Arthroscopy in Hyderabad: Keyhole Jaw Joint Surgery</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Experience faster recovery and minimal scarring with advanced arthroscopic techniques. Dr. Suresh P.L. leads minimally invasive TMJ surgeries at CARE Hospitals, HITEC City.
+                        Experience faster recovery and minimal scarring with advanced arthroscopic techniques. Dr. Suresh P.L. leads minimally invasive TMJ surgeries in Gachibowli, Hyderabad.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="TMJ Arthroscopy procedure"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">TMJ Arthroscopy procedure</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

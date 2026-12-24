@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Post Trauma Facial Reconstruction in Hyderabad';
-$page_description = 'Post trauma facial reconstruction in Hyderabad at CARE Hospitals. Our maxillofacial surgeons restore form and function after facial injuries with advanced.';
+$page_description = 'Face not the same after an old injury? How late reconstruction is assessed with CT and carried out in stages. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/post-trauma-facial-reconstruction-hyderabad';
 $page_about = 'Post Trauma Facial Reconstruction';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Post Trauma Facial Reconstruction', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Is post trauma reconstruction covered by insurance?', 'a' => 'Trauma-related facial reconstruction is typically covered by insurance, including motor vehicle insurance, workers compensation, or health insurance. Our administrative team will help you navigate the insurance process and maximize your coverage for eligible procedures.'],
     ['q' => 'How long do titanium plates from trauma surgery stay in?', 'a' => 'Titanium plates and screws used for fracture fixation typically remain permanently unless they cause problems. Most patients never need them removed. Modern titanium is biocompatible and rarely causes issues. If removal is desired for any reason, it can usually be performed after complete bone healing (typically 6-12 months).'],
 ];
-$cta_heading = 'Get a specialist opinion on post Trauma Facial Reconstruction.';
+$cta_heading = 'Get a specialist opinion on post trauma facial reconstruction.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Post Trauma Facial Reconstruction in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Expert post trauma facial reconstruction at Gnathos Facial. Our maxillofacial surgeons restore form, function, and confidence after facial injuries at CARE Hospitals, HITEC City.
+                    Expert post trauma facial reconstruction at Gnathos Facial. Our maxillofacial surgeons restore form, function, and confidence after facial injuries in Gachibowli, Hyderabad.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Post trauma facial reconstruction performed by expert maxillofacial surgeons"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Post trauma facial reconstruction performed by expert maxillofacial surgeons</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 
@@ -61,7 +59,7 @@ include $path_prefix . 'header.php';
                 <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-surface-variant hover-lift">
                     <span class="material-symbols-outlined text-4xl text-secondary mb-4 icon-fill-1">content_cut</span>
                     <h3 class="font-headline-sm text-xl text-primary mb-3">Soft Tissue Injuries</h3>
-                    <p class="text-on-surface-variant">Expert repair of facial cuts, lacerations, and avulsions with meticulous technique for minimal scarring.</p>
+                    <p class="text-on-surface-variant">Specialist repair of facial cuts, lacerations, and avulsions with meticulous technique for minimal scarring.</p>
                 </div>
                 <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-surface-variant hover-lift">
                     <span class="material-symbols-outlined text-4xl text-secondary mb-4 icon-fill-1">electrical_services</span>

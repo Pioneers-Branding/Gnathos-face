@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Trismus Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Trismus treatment in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers treatment for locked jaw, jaw spasm, and difficulty opening mouth with.';
+$page_description = 'Trismus (difficulty opening the mouth): causes such as infection, TMJ and radiotherapy, and treatment in Hyderabad. See our surgeons in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/tmj/trismus-treatment-hyderabad';
 $page_about = 'Trismus Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Trismus Treatment', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'What happens if trismus is left untreated?', 'a' => 'Untreated trismus can lead to permanent jaw contracture, difficulty eating and speaking, nutritional deficiencies, weight loss, poor oral hygiene, and worsening muscle atrophy. Early treatment is essential.'],
     ['q' => 'When should I see a doctor for trismus?', 'a' => 'See a specialist if you cannot open your mouth normally, have sudden onset locked jaw, experience severe pain with jaw restriction, have difficulty eating or speaking, or if the condition follows dental treatment or trauma.'],
 ];
-$cta_heading = 'Get a specialist opinion on trismus Treatment.';
+$cta_heading = 'Get a specialist opinion on trismus treatment.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Expert Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Trismus Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Locked jaw affecting your ability to eat and speak? Expert trismus treatment at CARE Hospitals, HITEC City by Dr. Suresh P.L. Restore your jaw function.
+                    Locked jaw affecting your ability to eat and speak? Specialist trismus treatment in Gachibowli, Hyderabad by Dr. Suresh P.L. Restore your jaw function.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Trismus treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Trismus treatment</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -174,7 +172,7 @@ include $path_prefix . 'header.php';
 <div class="text-center mb-16">
 <h2 class="font-headline-md text-headline-md text-primary mb-4">Your TMJ Specialist</h2>
 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-                Expert care from a highly experienced oral and maxillofacial surgeon.
+                Specialist care from a highly experienced oral and maxillofacial surgeon.
             </p>
 </div>
 <div class="bg-surface-container-lowest rounded-xl shadow-sm border border-surface-variant p-8 md:p-12">
@@ -188,7 +186,7 @@ include $path_prefix . 'header.php';
 <h3 class="font-headline-md text-headline-md text-primary mb-2">Dr. Suresh P.L.</h3>
 <p class="text-secondary font-semibold mb-4">Oral and Maxillofacial Surgeon</p>
 <p class="text-on-surface-variant mb-6 leading-relaxed">
-                        Dr. Suresh P.L. specializes in treating trismus and locked jaw conditions. With 20+ years of experience in TMJ disorders, he provides effective solutions for patients experiencing jaw contracture and restricted mouth opening.
+                        Dr. Suresh P.L. specializes in treating trismus and locked jaw conditions. With 20+ years of experience in TMJ disorders, he provides treatment options for patients experiencing jaw contracture and restricted mouth opening.
                     </p>
 <div class="grid md:grid-cols-2 gap-4">
 <div class="flex items-center gap-3">

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '';
 $page_title = 'Mouth Lump Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Mouth lump treatment in Hyderabad. Dr. Suresh P.L. provides diagnosis and removal of mouth lumps at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Found a lump in your mouth? Common harmless causes, the signs that need a biopsy, and how lumps are removed. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/mouth-lump-treatment-hyderabad';
 $page_about = 'Mouth Lump Treatment';
 $breadcrumbs = [['Home', '/'], ['Cysts & tumours', '/cyst-and-tumors-treatment'], ['Mouth Lump Treatment', null]];
@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'Is a mouth lump always cancer?', 'a' => 'No, most mouth lumps are benign (non-cancerous). However, any persistent lump should be evaluated by a specialist to rule out malignancy through examination and biopsy if needed.'],
     ['q' => 'How is a mouth lump treated?', 'a' => 'Treatment depends on the lump type. Many lumps require simple surgical removal, while others may need medication or monitoring. Biopsy helps determine the exact treatment approach.'],
 ];
-$cta_heading = 'Get a specialist opinion on mouth Lump Treatment.';
+$cta_heading = 'Get a specialist opinion on mouth lump treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -18,12 +18,12 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Mouth Lump Treatment in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">A mouth lump requires professional evaluation. Our specialists at CARE Hospitals, HITEC City provide accurate diagnosis and effective treatment for all types of mouth lumps.</p>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Mouth Lump Treatment in Hyderabad</h1>
+<p class="text-lg text-on-surface-variant mb-8">A mouth lump requires professional evaluation. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective treatment for all types of mouth lumps.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Mouth lump treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Mouth lump treatment</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

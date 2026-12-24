@@ -11,9 +11,9 @@ $page_faqs = [
     ['q' => 'Will I need sleep apnea surgery?', 'a' => 'Surgery is considered when conservative treatments like CPAP or oral appliances are ineffective, not tolerated, or not appropriate for your condition. Candidates for surgery typically have specific anatomical contributors to their airway obstruction that can be addressed surgically. Your evaluation will determine if surgery is likely to benefit you based on your sleep study results, airway anatomy, and overall health.'],
     ['q' => 'How long does it take to recover from MMA surgery?', 'a' => 'Initial recovery from maxillomandibular advancement typically takes 2-3 weeks, with most swelling subsiding over 4-6 weeks. Patients usually return to work within 2-3 weeks for desk jobs, and full activities within 6-8 weeks. The final aesthetic and functional results stabilize over 6-12 months as complete bone healing occurs. A follow-up sleep study is typically performed at 3 months to assess treatment efficacy.'],
     ['q' => 'Does insurance cover sleep apnea treatment in India?', 'a' => 'Coverage varies by insurance provider and policy. Many health insurance plans in India cover sleep studies and surgical treatments for diagnosed obstructive sleep apnea, particularly when deemed medically necessary. Conservative treatments like CPAP devices may have partial coverage. We recommend checking with your insurance provider and can assist with documentation for pre-authorization.'],
-    ['q' => 'Can sleep apnea be cured permanently?', 'a' => 'For many patients, surgical treatment like maxillomandibular advancement can provide long-lasting resolution of obstructive sleep apnea by permanently enlarging the airway. Success rates for MMA are among the highest of all OSA treatments. However, results depend on proper patient selection, surgical technique, and individual healing. Non-surgical treatments like CPAP must be continued consistently to be effective.'],
+    ['q' => 'Can sleep apnea be cured permanently?', 'a' => 'For many patients, surgical treatment like maxillomandibular advancement can provide long-lasting resolution of obstructive sleep apnea by enlarging the airway. Success rates for MMA are among the highest of all OSA treatments. However, results depend on proper patient selection, surgical technique, and individual healing. Non-surgical treatments like CPAP must be continued consistently to be effective.'],
 ];
-$cta_heading = 'Get a specialist opinion on obstructive Sleep Apnea Treatment.';
+$cta_heading = 'Get a specialist opinion on obstructive sleep apnea treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -28,7 +28,7 @@ include $path_prefix . 'header.php';
                     Obstructive Sleep Apnea Treatment in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Restore restful sleep and improve your quality of life. Our expert team offers comprehensive diagnosis and advanced surgical solutions for obstructive sleep apnea at CARE Hospitals, HITEC City.
+                    Restore restful sleep and improve your quality of life. Our specialist team offers comprehensive diagnosis and advanced surgical solutions for obstructive sleep apnea in Gachibowli, Hyderabad.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -39,11 +39,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Sleep study diagnostic equipment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Sleep study diagnostic equipment</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 
@@ -259,13 +257,13 @@ include $path_prefix . 'header.php';
                     <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Surgical Excellence</span>
                     <h2 class="font-headline-md text-headline-md text-primary mb-6">Maxillomandibular Advancement: The Gold Standard</h2>
                     <p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
-                        For patients with severe obstructive sleep apnea and underlying jaw deficiency, Maxillomandibular Advancement (MMA) offers the highest surgical success rates, with studies showing survival rates exceeding 85%.
+                        For patients with severe obstructive sleep apnea and underlying jaw deficiency, Maxillomandibular Advancement (MMA) is among the most effective surgical options, although results vary between patients.
                     </p>
                     <p class="text-on-surface-variant mb-6">
                         During this procedure, both the upper jaw (maxilla) and lower jaw (mandible) are carefully repositioned forward. This enlarges the airway by pulling the soft tissues and tongue base forward, eliminating the obstruction.
                     </p>
                     <ul class="space-y-3">
-                        <li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary">check_circle</span> <span class="text-on-surface-variant">Permanent anatomical correction</span></li>
+                        <li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary">check_circle</span> <span class="text-on-surface-variant">Addresses the jaw position itself</span></li>
                         <li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary">check_circle</span> <span class="text-on-surface-variant">Eliminates need for CPAP in most patients</span></li>
                         <li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary">check_circle</span> <span class="text-on-surface-variant">Addresses both skeletal and soft tissue obstruction</span></li>
                         <li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary">check_circle</span> <span class="text-on-surface-variant">Combined aesthetic jaw enhancement</span></li>
@@ -441,7 +439,7 @@ include $path_prefix . 'header.php';
                         <span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span>
                     </summary>
                     <div class="px-6 pb-6 text-on-surface-variant text-sm">
-                        <p>For many patients, surgical treatment like maxillomandibular advancement can provide long-lasting resolution of obstructive sleep apnea by permanently enlarging the airway. Success rates for MMA are among the highest of all OSA treatments. However, results depend on proper patient selection, surgical technique, and individual healing. Non-surgical treatments like CPAP must be continued consistently to be effective.</p>
+                        <p>For many patients, surgical treatment like maxillomandibular advancement can provide long-lasting resolution of obstructive sleep apnea by enlarging the airway. Success rates for MMA are among the highest of all OSA treatments. However, results depend on proper patient selection, surgical technique, and individual healing. Non-surgical treatments like CPAP must be continued consistently to be effective.</p>
                     </div>
                 </details>
             </div>

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Profile Correction Surgery in Hyderabad';
-$page_description = 'Nose profile correction surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer dorsal hump reduction for a smoother profile.';
+$page_description = 'How the bridge, tip and chin affect your side view, and what profile surgery on the nose can realistically do. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nose-profile-correction-surgery-hyderabad';
 $page_about = 'Nose Profile Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nose Profile Correction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can profile correction fix a flat bridge?', 'a' => 'Yes, flat or low bridges can be augmented using cartilage grafts, implants, or dermal fillers for a more defined profile. Each approach is customized to your needs and preferences.'],
     ['q' => 'How long does profile correction surgery take?', 'a' => 'Profile correction typically takes 2-3 hours depending on complexity. Most patients go home the same day or after overnight observation. Recovery follows standard rhinoplasty timeline.'],
 ];
-$cta_heading = 'Get a specialist opinion on nose Profile Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on nose profile correction surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -33,7 +33,7 @@ include $path_prefix . 'header.php';
                     Nose Profile Correction Surgery in Hyderabad
                 </h1>
                 <p class="text-xl md:text-2xl text-white/80 mb-8 max-w-3xl mx-auto">
-                    Create a Smooth, Balanced Profile. Expert Dorsal Correction at CARE Hospitals, HITEC City for Facial Harmony.
+                    Create a Smooth, Balanced Profile. Expert Dorsal Correction in Gachibowli, Hyderabad for Facial Harmony.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#treatment" class="bg-white text-care-blue px-8 py-4 rounded-full font-semibold hover:bg-warm-deep transition text-lg">

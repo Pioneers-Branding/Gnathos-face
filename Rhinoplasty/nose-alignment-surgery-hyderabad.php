@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Alignment Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Nose alignment surgery in Hyderabad. Dr. Suresh P.L. performs nasal realignment procedures at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Surgery to straighten the nose: what makes it crooked, how bone and septum are realigned, and healing time. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nose-alignment-surgery-hyderabad';
 $page_about = 'Nose Alignment Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nose Alignment Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Is nose alignment permanent?', 'a' => 'With proper surgical technique, the realigned nose maintains its new position long-term. Healing time allows tissues to stabilize in the corrected position.'],
     ['q' => 'Can old nasal injuries be treated?', 'a' => 'Yes. Even long-standing misalignments from previous injuries can be corrected. The key is assessing current structure and planning appropriate realignment.'],
 ];
-$cta_heading = 'Get a specialist opinion on nose Alignment Surgery.';
+$cta_heading = 'Get a specialist opinion on nose alignment surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,15 +23,13 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Nasal Surgery Specialists in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Nose Alignment Surgery in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Restore facial harmony with expert nose alignment surgery at CARE Hospitals, HITEC City. Dr. Suresh P.L. provides precise nasal realignment to achieve symmetry and improve both appearance and function.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Restore facial harmony with specialist nose alignment surgery in Gachibowli, Hyderabad. Dr. Suresh P.L. provides precise nasal realignment to achieve symmetry and improve both appearance and function.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Nose alignment surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Nose alignment surgery consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '';
 $page_title = 'Swelling Near Jawline Treatment in Hyderabad';
-$page_description = 'Swelling near jawline treatment in Hyderabad. Dr. Suresh P.L. provides diagnosis and treatment for jawline swelling at CARE Hospitals.';
+$page_description = 'Lump along the jawline? It could be a lymph node, salivary gland or tooth infection. How to tell and what to do. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/swelling-near-jawline-treatment-hyderabad';
 $page_about = 'Swelling Near Jawline Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial swelling', '/facial-swelling-treatment'], ['Swelling Near Jawline Treatment', null]];
@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'When should I worry about swelling near my jawline?', 'a' => 'Seek medical attention if the swelling is rapidly increasing, accompanied by fever, difficulty swallowing or breathing, lasts more than 2 weeks, or is associated with unexplained weight loss.'],
     ['q' => 'Can jawline swelling be cancer?', 'a' => 'While many jawline swellings are benign, persistent swellings should be evaluated to rule out salivary gland tumors or other malignancies. Early diagnosis leads to better outcomes.'],
 ];
-$cta_heading = 'Get a specialist opinion on swelling Near Jawline Treatment.';
+$cta_heading = 'Get a specialist opinion on swelling near jawline treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -18,12 +18,12 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Swelling Near Jawline Treatment in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">Swelling near the jawline can indicate various conditions requiring specialist evaluation. Our experts at CARE Hospitals, HITEC City provide accurate diagnosis and effective treatment.</p>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Swelling Near Jawline Treatment in Hyderabad</h1>
+<p class="text-lg text-on-surface-variant mb-8">Swelling near the jawline can indicate various conditions requiring specialist evaluation. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective treatment.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Swelling near jawline treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Swelling near jawline treatment</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

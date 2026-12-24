@@ -49,9 +49,10 @@ if (empty($hide_footer_cta)) include __DIR__ . '/includes/cta-band.php';
           <li><a class="hover:text-white hover:underline" href="/facial-trauma-emergency-hyderabad">Facial injury? 24/7 trauma line</a></li>
           <li><a class="hover:text-white hover:underline" href="/maxillofacial-surgeon-gachibowli">Our clinic in Gachibowli</a></li>
           <li><a class="hover:text-white hover:underline" href="/blogs/">Patient guides</a></li>
-          <li><a class="hover:text-white hover:underline" href="/#faq">FAQs</a></li>
-          <li><a class="hover:text-white hover:underline" href="/#insurance">Insurance &amp; EMI</a></li>
-          <li><a class="hover:text-white hover:underline" href="/#doctors">Our surgeons</a></li>
+          <li><a class="hover:text-white hover:underline" href="/cost-and-insurance">Cost, insurance &amp; EMI</a></li>
+          <li><a class="hover:text-white hover:underline" href="/travelling-for-treatment">Travelling from another town</a></li>
+          <li><a class="hover:text-white hover:underline" href="/about">About &amp; our surgeons</a></li>
+          <li><a class="hover:text-white hover:underline" href="/dr-suresh-pl">Dr. Suresh P.L.</a> · <a class="hover:text-white hover:underline" href="/dr-navatha-mortha">Dr. Navatha Mortha</a></li>
         </ul>
         <div class="mt-6 pt-5 border-t gna-rule-light text-[13px] text-white/75 leading-[1.6]">
           <p class="gna-eyebrow text-white/50 mb-2">Hours</p>
@@ -62,7 +63,7 @@ if (empty($hide_footer_cta)) include __DIR__ . '/includes/cta-band.php';
 
     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 py-8 border-b gna-rule-light text-[13px] text-white/75 leading-[1.6]">
       <p><span class="gna-eyebrow text-white/50 block mb-2">Operating privileges</span>CARE Hospitals (HITEC City) · KIMS Hospitals · Apollo Spectra · Yashoda Hospitals (NABH-accredited facilities, Hyderabad).</p>
-      <p><span class="gna-eyebrow text-white/50 block mb-2">Payment &amp; insurance</span>Cashless treatment with Star Health, ICICI Lombard and HDFC ERGO, subject to policy terms and pre-authorisation. No-cost EMI through Bajaj Finserv for eligible surgical procedures.</p>
+      <p><span class="gna-eyebrow text-white/50 block mb-2">Payment &amp; insurance</span>Cashless treatment with <?= gna_e(implode(', ', GNA_INSURERS)) ?>, subject to policy terms and pre-authorisation. <?= gna_e(GNA_EMI_TEXT) ?> <a class="underline underline-offset-2" href="/cost-and-insurance">How it works</a>.</p>
     </div>
 
     <p class="pt-6 text-[12.5px] leading-[1.6] text-white/70">
@@ -88,7 +89,8 @@ if (empty($hide_footer_cta)) include __DIR__ . '/includes/cta-band.php';
 
 <div id="gna-actionbar" class="gna-actionbar lg:hidden fixed inset-x-0 bottom-0 z-[54] grid grid-cols-3 border-t gna-rule bg-[#F8F5EF]" style="padding-bottom: env(safe-area-inset-bottom, 0px);" role="navigation" aria-label="Quick actions">
   <a href="tel:<?= GNA_PHONE ?>" class="gna-btn gna-btn-outline !rounded-none !border-0 !border-r !border-[var(--hairline)] !py-3.5 !text-[11px]">Call</a>
-  <a href="<?= gna_e(gna_wa()) ?>" target="_blank" rel="noopener" class="gna-btn gna-btn-whatsapp !rounded-none !border-0 !py-3.5 !text-[11px]">WhatsApp</a>
+  <?php $gna_wa_topic = !empty($post['title']) ? 'I read your guide "' . gna_plain($post['title']) . '" and would like a consultation.' : (!empty($page_about) ? 'I would like to ask about ' . strtolower(gna_plain($page_about)) . '.' : "I'd like to book a consultation."); ?>
+  <a href="<?= gna_e(gna_wa('Hello Gnathos team, ' . $gna_wa_topic)) ?>" target="_blank" rel="noopener" class="gna-btn gna-btn-whatsapp !rounded-none !border-0 !py-3.5 !text-[11px]">WhatsApp</a>
   <a href="/book-appointment" class="gna-btn gna-btn-primary !rounded-none !border-0 !py-3.5 !text-[11px]">Book</a>
 </div>
 

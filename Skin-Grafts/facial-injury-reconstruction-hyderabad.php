@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Injury Reconstruction in Hyderabad | Gnathos Facial';
-$page_description = 'Facial injury reconstruction in Hyderabad at CARE Hospitals. Post trauma facial reconstruction, facial soft tissue repair, and comprehensive.';
+$page_description = 'Rebuilding bone and soft tissue after a serious facial injury: planning, staging, and life during recovery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/facial-injury-reconstruction-hyderabad';
 $page_about = 'Facial Injury Reconstruction';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Facial Injury Reconstruction', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'What if my facial nerve was damaged in the injury?', 'a' => 'Facial nerve injuries require specialized treatment. We perform microsurgical nerve repair when the nerve ends can be identified and brought together. For larger gaps, nerve grafts may be needed. Early nerve repair (within months of injury) generally gives better results. Your surgeon will assess nerve function and recommend the appropriate treatment approach.'],
     ['q' => 'Will facial injury reconstruction be covered by insurance?', 'a' => 'Facial injury reconstruction following accidental trauma is typically covered by health insurance as it addresses medically necessary consequences of injury. This includes both acute treatment and planned reconstruction. If your injury resulted from a motor vehicle accident, work incident, or third-party action, additional coverage may be available. Check with your insurer for specific coverage details.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Injury Reconstruction.';
+$cta_heading = 'Get a specialist opinion on facial injury reconstruction.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Injury Reconstruction in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Expert post-trauma facial reconstruction at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in facial injury repair, soft tissue reconstruction, and comprehensive trauma care to restore both form and function.
+                        Specialist post-trauma facial reconstruction in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in facial injury repair, soft tissue reconstruction, and comprehensive trauma care to restore both form and function.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Facial injury reconstruction consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Facial injury reconstruction consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -273,7 +271,7 @@ include $path_prefix . 'header.php';
 <ul class="space-y-6">
 <li>
 <h4 class="font-semibold text-primary mb-2">Emergency Repair</h4>
-<p class="text-on-surface-variant text-sm">Prompt surgical repair of fresh injuries within 24-48 hours for optimal outcomes.</p>
+<p class="text-on-surface-variant text-sm">Prompt surgical repair of fresh injuries within 24-48 hours.</p>
 </li>
 <li>
 <h4 class="font-semibold text-primary mb-2">Delayed Closure</h4>

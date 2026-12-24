@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Uneven Face Correction Treatment in Hyderabad';
-$page_description = 'Uneven face correction treatment in Hyderabad. Dr. Suresh P.L. provides advanced surgical solutions for facial asymmetry at CARE Hospitals.';
+$page_description = 'Uneven face from teeth, jaw growth, muscle or injury? Find the cause first, then compare the treatment options. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/uneven-face-correction-treatment';
 $page_about = 'Uneven Face Correction Treatment';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Uneven Face Correction Treatment', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will my face look natural after asymmetry correction?', 'a' => 'Yes. Our surgical approach focuses on achieving results that look naturally balanced rather than artificially symmetrical. We aim for improved harmony while preserving your unique facial characteristics. The goal is a naturally balanced appearance, not perfect artificial symmetry.'],
     ['q' => 'Is the correction of facial asymmetry permanent?', 'a' => 'Yes, surgical correction of facial asymmetry provides permanent results. The bone and tissue modifications made during surgery are lasting. While the natural aging process continues over time, the fundamental improvements in facial symmetry remain stable for many years.'],
 ];
-$cta_heading = 'Get a specialist opinion on uneven Face Correction Treatment.';
+$cta_heading = 'Get a specialist opinion on uneven face correction treatment.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -25,7 +25,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Cosmetic Facial Surgery in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Uneven Face Correction Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Restore balance and harmony to your facial features with advanced uneven face correction treatment. Dr. Suresh P.L. at CARE Hospitals, HITEC City provides personalized surgical solutions to address facial asymmetry and create a more balanced appearance.
+                        Restore balance and harmony to your facial features with advanced uneven face correction treatment. Dr. Suresh P.L. in Gachibowli, Hyderabad provides personalized surgical solutions to address facial asymmetry and create a more balanced appearance.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -33,10 +33,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Uneven face correction consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Uneven face correction consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

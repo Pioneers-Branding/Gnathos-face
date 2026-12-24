@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Reconstructive Facial Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Reconstructive facial surgery in Hyderabad at CARE Hospitals. Our maxillofacial surgeons perform comprehensive facial reconstruction for trauma, tumors, and.';
+$page_description = 'Reconstructive facial surgery in Hyderabad after trauma, tumour surgery or burns: how it is planned and staged. See maxillofacial surgeons in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/reconstructive-facial-surgery-hyderabad';
 $page_about = 'Reconstructive Facial Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Reconstructive Facial Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How many surgeries will I need?', 'a' => 'This depends on the complexity of your reconstruction. Some patients achieve their final result with one surgery, while others may require multiple stages. Your surgeon will discuss the expected treatment plan, which may include staged procedures or secondary refinements.'],
     ['q' => 'Will my insurance cover facial reconstruction?', 'a' => 'Coverage depends on the reason for reconstruction. Reconstructive surgery following trauma, tumor removal, or for functional impairment is often covered by insurance. Purely cosmetic procedures typically are not. Our office can help you understand your coverage before proceeding.'],
 ];
-$cta_heading = 'Get a specialist opinion on reconstructive Facial Surgery.';
+$cta_heading = 'Get a specialist opinion on reconstructive facial surgery.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Reconstructive Facial Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Expert reconstructive facial surgery at Gnathos Facial. Our maxillofacial surgeons perform comprehensive facial reconstruction for trauma, tumors, and congenital differences.
+                    Specialist reconstructive facial surgery at Gnathos Facial. Our maxillofacial surgeons perform comprehensive facial reconstruction for trauma, tumors, and congenital differences.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Reconstructive facial surgery performed by expert maxillofacial surgeons"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Reconstructive facial surgery performed by expert maxillofacial surgeons</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

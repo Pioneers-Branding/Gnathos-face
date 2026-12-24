@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Mouth Injury Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Mouth injury treatment in Hyderabad at CARE Hospitals. Lip injuries, tongue injuries, and intraoral trauma care by Dr. Suresh P.L. Call +91 90006 66476 to book.';
+$page_description = 'Cut lip, bitten tongue or knocked-out tooth? What to do straight away and when a mouth injury needs a surgeon. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/mouth-injury-treatment-hyderabad';
 $page_about = 'Mouth Injury Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Mouth Injury Treatment', null]];
@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'How are lip injuries treated?', 'a' => 'Lip injuries are treated with meticulous layered closure to restore function and appearance. Fine sutures are used to minimize scarring, and the vermilion border (lip line) is carefully aligned for natural-looking results.'],
     ['q' => 'What should I do for a tongue injury?', 'a' => 'For tongue injuries, apply gentle pressure with a clean cloth to control bleeding. Seek medical attention promptly as tongue wounds often need proper closure to heal correctly and prevent complications.'],
 ];
-$cta_heading = 'Get a specialist opinion on mouth Injury Treatment.';
+$cta_heading = 'Get a specialist opinion on mouth injury treatment.';
 $cta_topic = 'Facial injury or fracture';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -20,7 +20,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Mouth Injury Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Expert mouth injury treatment at CARE Hospitals, HITEC City. Our maxillofacial surgeons provide comprehensive care for lip injuries, tongue injuries, and intraoral trauma.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Specialist mouth injury treatment in Gachibowli, Hyderabad. Our maxillofacial surgeons provide comprehensive care for lip injuries, tongue injuries, and intraoral trauma.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>

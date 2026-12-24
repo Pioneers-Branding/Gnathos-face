@@ -155,7 +155,7 @@ include $path_prefix . 'includes/blog-post-start.php';
 <p>For patients whose primary concern is appearance, see our post on <a href="/blogs/can-jaw-surgery-improve-facial-appearance/">whether orthognathic surgery changes your face</a>, and for those considering facial surgery more broadly, <a href="/blogs/best-facial-cosmetic-surgery-best-procedures-to-improve-your-appearance/">our overview of facial cosmetic procedures</a> lays out the full landscape.</p>
 <h2 id="cost">Cost &amp; Insurance in India</h2>
 <p>Orthognathic surgery is reconstructive, not cosmetic, when the primary indication is functional — bite correction, breathing, or speech. Most Indian health insurers cover orthognathic surgery when there's documented functional need, including obstructive sleep apnea.</p>
-<p>Approximate out-of-pocket ranges in India, 2026:</p>
+<p>Approximate out-of-pocket ranges in India (indicative only — they change over time, so ask for a written estimate; see our <a href="/cost-and-insurance">cost, insurance and EMI guide</a>):</p>
 <ul>
 <li>Single-jaw surgery: ₹2.5–4.5 lakh</li>
 <li>Double-jaw surgery: ₹4.5–7.5 lakh</li>

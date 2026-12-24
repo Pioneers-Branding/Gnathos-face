@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Sleep Breathing Disorder Treatment in Hyderabad';
-$page_description = 'Sleep breathing disorder treatment in Hyderabad at CARE Hospitals. Comprehensive diagnosis and solutions for sleep-related breathing problems by Dr. Suresh P.L.';
+$page_description = 'Snoring, apnea or shallow breathing? How sleep-related breathing disorders are told apart, tested and treated. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/OSA/sleep-breathing-disorder-hyderabad';
 $page_about = 'Sleep Breathing Disorder Treatment';
 $breadcrumbs = [['Home', '/'], ['Sleep apnea', '/obstructive-sleep-apnea'], ['Sleep Breathing Disorder Treatment', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can children have sleep breathing disorders?', 'a' => 'Yes, children can have sleep breathing disorders, often due to enlarged tonsils or adenoids. This can affect their growth, behavior, and academic performance.'],
     ['q' => 'What happens if sleep breathing disorders go untreated?', 'a' => 'Untreated sleep breathing disorders can lead to cardiovascular problems, daytime fatigue, cognitive impairment, and increased accident risk.'],
 ];
-$cta_heading = 'Get a specialist opinion on sleep Breathing Disorder Treatment.';
+$cta_heading = 'Get a specialist opinion on sleep breathing disorder treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,12 +23,12 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Sleep Breathing Disorder Treatment in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Comprehensive care for sleep-related breathing disorders. Our specialists at CARE Hospitals, HITEC City provide accurate diagnosis and effective treatment options.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Comprehensive care for sleep-related breathing disorders. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective treatment options.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg"><div class="gna-plate w-full h-full" role="img" aria-label="Sleep breathing disorder treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Sleep breathing disorder treatment</p></div></div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
     <section class="py-section-gap bg-surface-container-low">
@@ -62,7 +62,7 @@ include $path_prefix . 'header.php';
             <div class="text-center mb-16"><h2 class="font-headline-md text-headline-md text-primary mb-4">Treatment Options</h2><p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Comprehensive solutions for all types of sleep breathing disorders.</p></div>
             <div class="grid md:grid-cols-2 gap-8">
                 <div class="bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-sm border border-surface-variant"><div class="flex items-center gap-4 mb-6 pb-6 border-b border-surface-variant"><div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary"><span class="material-symbols-outlined">health_and_safety</span></div><h3 class="font-headline-sm text-primary">Non-Surgical Options</h3></div><ul class="space-y-6"><li><h4 class="font-semibold text-primary mb-2">CPAP/BiPAP Therapy</h4><p class="text-on-surface-variant text-sm">Positive airway pressure therapy for obstructive and central sleep apnea.</p></li><li><h4 class="font-semibold text-primary mb-2">Oral Appliances</h4><p class="text-on-surface-variant text-sm">Custom devices for obstructive sleep breathing disorders.</p></li><li><h4 class="font-semibold text-primary mb-2">Positional Therapy</h4><p class="text-on-surface-variant text-sm">Devices and techniques to improve sleeping position.</p></li></ul></div>
-                <div class="bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-sm border border-surface-variant"><div class="flex items-center gap-4 mb-6 pb-6 border-b border-surface-variant"><div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary"><span class="material-symbols-outlined">medical_services</span></div><h3 class="font-headline-sm text-primary">Surgical Options</h3></div><ul class="space-y-6"><li><h4 class="font-semibold text-primary mb-2">Airway Surgery</h4><p class="text-on-surface-variant text-sm">Soft tissue procedures to widen the upper airway.</p></li><li><h4 class="font-semibold text-primary mb-2">Jaw Surgery</h4><p class="text-on-surface-variant text-sm">Maxillomandibular advancement for permanent airway enlargement.</p></li><li><h4 class="font-semibold text-primary mb-2">Nerve Stimulation</h4><p class="text-on-surface-variant text-sm">Hypoglossal nerve stimulation for appropriate candidates.</p></li></ul></div>
+                <div class="bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-sm border border-surface-variant"><div class="flex items-center gap-4 mb-6 pb-6 border-b border-surface-variant"><div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary"><span class="material-symbols-outlined">medical_services</span></div><h3 class="font-headline-sm text-primary">Surgical Options</h3></div><ul class="space-y-6"><li><h4 class="font-semibold text-primary mb-2">Airway Surgery</h4><p class="text-on-surface-variant text-sm">Soft tissue procedures to widen the upper airway.</p></li><li><h4 class="font-semibold text-primary mb-2">Jaw Surgery</h4><p class="text-on-surface-variant text-sm">Maxillomandibular advancement for airway enlargement.</p></li><li><h4 class="font-semibold text-primary mb-2">Nerve Stimulation</h4><p class="text-on-surface-variant text-sm">Hypoglossal nerve stimulation for appropriate candidates.</p></li></ul></div>
             </div>
         </div>
     </section>

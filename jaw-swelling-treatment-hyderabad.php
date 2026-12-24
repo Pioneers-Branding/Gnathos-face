@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '';
 $page_title = 'Jaw Swelling Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Jaw swelling treatment in Hyderabad. Dr. Suresh P.L. provides diagnosis and treatment for jaw swelling at CARE Hospitals.';
+$page_description = 'Hard or soft swelling along the jaw? What an examination and scan can show, and when treatment is urgent. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/jaw-swelling-treatment-hyderabad';
 $page_about = 'Jaw Swelling Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial swelling', '/facial-swelling-treatment'], ['Jaw Swelling Treatment', null]];
@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'What causes jaw swelling?', 'a' => 'Jaw swelling can be caused by dental infections, jaw cysts, osteomyelitis (bone infection), pericoronitis around wisdom teeth, jaw tumors, or trauma. CBCT imaging helps identify the exact cause.'],
     ['q' => 'Is jaw swelling serious?', 'a' => 'Jaw swelling should always be evaluated by a specialist. While some causes like minor infections can be treated easily, conditions like osteomyelitis or tumors require more extensive treatment. Early diagnosis leads to better outcomes.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Swelling Treatment.';
+$cta_heading = 'Get a specialist opinion on jaw swelling treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -18,12 +18,12 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Jaw Swelling Treatment in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">Jaw swelling can result from dental infections, cysts, or bone conditions requiring expert evaluation. Our specialists at CARE Hospitals, HITEC City provide accurate diagnosis and effective treatment for all causes of jaw swelling.</p>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Jaw Swelling Treatment in Hyderabad</h1>
+<p class="text-lg text-on-surface-variant mb-8">Jaw swelling can result from dental infections, cysts, or bone conditions requiring specialist evaluation. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective treatment for all causes of jaw swelling.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Jaw swelling treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Jaw swelling treatment</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

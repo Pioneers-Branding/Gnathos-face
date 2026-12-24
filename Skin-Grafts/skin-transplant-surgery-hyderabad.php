@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Skin Transplant Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Skin transplant surgery in Hyderabad at CARE Hospitals. Our maxillofacial surgeons perform skin grafting procedures for burn wounds, traumatic injuries, and.';
+$page_description = 'Skin grafts for burns, injuries and surgical wounds of the face in Hyderabad: types, healing and scar care. Consult maxillofacial surgeons in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/skin-transplant-surgery-hyderabad';
 $page_about = 'Skin Transplant Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Skin Transplant Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'How long does it take for the graft to take fully?', 'a' => 'Initial graft take occurs within the first 1-2 weeks as the graft establishes connection with the wound bed. However, full integration and maturation takes several months. During this time, the graft continues to develop blood supply and heal. Complete graft maturation can take 6-12 months or longer.'],
     ['q' => 'Can a failed graft be repeated?', 'a' => 'Yes, skin grafting can be repeated if the initial graft fails. Before repeat grafting, the wound is reassessed to identify and address factors that may have contributed to the failure. Alternative techniques such as flap surgery may also be considered for wounds that are difficult to graft.'],
 ];
-$cta_heading = 'Get a specialist opinion on skin Transplant Surgery.';
+$cta_heading = 'Get a specialist opinion on skin transplant surgery.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Skin Transplant Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Expert skin transplant surgery at Gnathos Facial. Our maxillofacial surgeons perform skin grafting for burn wounds, traumatic injuries, and surgical defects.
+                    Specialist skin transplant surgery at Gnathos Facial. Our maxillofacial surgeons perform skin grafting for burn wounds, traumatic injuries, and surgical defects.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Skin transplant surgery performed by expert maxillofacial surgeons"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Skin transplant surgery performed by expert maxillofacial surgeons</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

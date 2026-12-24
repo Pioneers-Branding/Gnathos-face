@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Clicking Jaw Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Clicking jaw treatment in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers advanced TMJ treatment for jaw clicking, popping sounds, and.';
+$page_description = 'Jaw clicking or popping? When it matters, what causes it and treatment from splints to arthroscopy in Hyderabad. See TMJ surgeons in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/tmj/clicking-jaw-treatment-hyderabad';
 $page_about = 'Clicking Jaw Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Clicking Jaw Treatment', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'How long does treatment take?', 'a' => 'Conservative treatment typically shows improvement within 4-12 weeks. Surgical options like arthroscopy have a longer recovery but provide more definitive results for appropriate cases.'],
     ['q' => 'Can I prevent jaw clicking from getting worse?', 'a' => 'Yes. Avoid hard foods, reduce stress, practice good jaw posture, and follow your treatment plan. Regular follow-up with your specialist helps monitor progress and adjust treatment as needed.'],
 ];
-$cta_heading = 'Get a specialist opinion on clicking Jaw Treatment.';
+$cta_heading = 'Get a specialist opinion on clicking jaw treatment.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Clicking Jaw Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Find relief from clicking jaw sounds with expert TMJ treatment at CARE Hospitals, HITEC City. Dr. Suresh P.L. offers comprehensive solutions for jaw clicking and associated symptoms.
+                    Find relief from clicking jaw sounds with expert TMJ treatment in Gachibowli, Hyderabad. Dr. Suresh P.L. offers comprehensive solutions for jaw clicking and associated symptoms.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="TMJ specialist treating clicking jaw"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">TMJ specialist treating clicking jaw</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -174,7 +172,7 @@ include $path_prefix . 'header.php';
 <div class="text-center mb-16">
 <h2 class="font-headline-md text-headline-md text-primary mb-4">Your TMJ Specialist</h2>
 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-                Expert care from a highly experienced oral and maxillofacial surgeon.
+                Specialist care from a highly experienced oral and maxillofacial surgeon.
             </p>
 </div>
 <div class="bg-surface-container-lowest rounded-xl shadow-sm border border-surface-variant p-8 md:p-12">
@@ -188,7 +186,7 @@ include $path_prefix . 'header.php';
 <h3 class="font-headline-md text-headline-md text-primary mb-2">Dr. Suresh P.L.</h3>
 <p class="text-secondary font-semibold mb-4">Oral and Maxillofacial Surgeon</p>
 <p class="text-on-surface-variant mb-6 leading-relaxed">
-                        Dr. Suresh P.L. specializes in the diagnosis and treatment of TMJ disorders, including jaw clicking sounds. With extensive training in advanced arthroscopic techniques, he provides personalized treatment plans for lasting relief from TMJ-related symptoms.
+                        Dr. Suresh P.L. specializes in the diagnosis and treatment of TMJ disorders, including jaw clicking sounds. With extensive training in advanced arthroscopic techniques, he provides personalized treatment plans to relieve TMJ-related symptoms.
                     </p>
 <div class="grid md:grid-cols-2 gap-4">
 <div class="flex items-center gap-3">

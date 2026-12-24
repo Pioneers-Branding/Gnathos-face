@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jawline Enhancement Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Jawline enhancement surgery in Hyderabad. Dr. Suresh P.L. offers V-line surgery, jaw reduction, and jawline contouring at CARE Hospitals for a.';
+$page_description = 'Jawline enhancement in Hyderabad: V-line surgery, jaw reduction and contouring options, risks and recovery. Consult maxillofacial surgeons in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/jawline-enhancement-surgery';
 $page_about = 'Jawline Enhancement Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Jawline Enhancement Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can jawline enhancement be combined with other procedures?', 'a' => 'Yes, jawline enhancement is often combined with other facial procedures for comprehensive results. Common combinations include chin augmentation or reduction, cheek enhancement, or orthognathic surgery for overall facial harmony. Your surgeon will discuss the best approach based on your goals and facial anatomy.'],
     ['q' => 'Are the results of jawline enhancement permanent?', 'a' => 'Yes, surgical jawline enhancement provides permanent results. The bone reshaping performed during surgery creates lasting changes to your jawline structure. While the natural aging process continues over time, the fundamental improvements to your jawline definition remain stable for many years.'],
 ];
-$cta_heading = 'Get a specialist opinion on jawline Enhancement Surgery.';
+$cta_heading = 'Get a specialist opinion on jawline enhancement surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -25,7 +25,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Cosmetic Facial Surgery in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Jawline Enhancement Surgery in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Achieve a beautifully defined, sculpted jawline with advanced surgical enhancement. Dr. Suresh P.L. at CARE Hospitals, HITEC City combines precision techniques with aesthetic expertise to create harmonious facial contours that enhance your overall appearance.
+                        Achieve a beautifully defined, sculpted jawline with advanced surgical enhancement. Dr. Suresh P.L. in Gachibowli, Hyderabad combines precision techniques with aesthetic expertise to create harmonious facial contours that enhance your overall appearance.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -33,10 +33,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Jawline enhancement surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Jawline enhancement surgery consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

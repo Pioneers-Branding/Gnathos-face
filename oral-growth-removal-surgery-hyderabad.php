@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '';
 $page_title = 'Oral Growth Removal Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Oral growth removal surgery in Hyderabad. Dr. Suresh P.L. provides safe surgical removal of oral growths at CARE Hospitals.';
+$page_description = 'Growth on the gum, tongue or cheek? How it is removed, why it goes for lab testing, and how you recover. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/oral-growth-removal-surgery-hyderabad';
 $page_about = 'Oral Growth Removal Surgery';
 $breadcrumbs = [['Home', '/'], ['Cysts & tumours', '/cyst-and-tumors-treatment'], ['Oral Growth Removal Surgery', null]];
@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'Is oral growth removal painful?', 'a' => 'The procedure is performed under local anesthesia, so you won\'t feel pain during the surgery. Mild discomfort after the procedure can be managed with prescribed pain medication.'],
     ['q' => 'Will the growth come back after removal?', 'a' => 'Most benign growths don\'t recur after complete removal. However, some conditions like mucoceles may recur if the underlying cause (like salivary gland blockage) isn\'t addressed. Regular follow-up helps monitor for any recurrence.'],
 ];
-$cta_heading = 'Get a specialist opinion on oral Growth Removal Surgery.';
+$cta_heading = 'Get a specialist opinion on oral growth removal surgery.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -18,12 +18,12 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Oral Growth Removal Surgery in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">Oral growths require careful surgical removal for both treatment and diagnosis. Our specialists at CARE Hospitals, HITEC City provide safe and effective surgical removal of all types of oral growths.</p>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Oral Growth Removal Surgery in Hyderabad</h1>
+<p class="text-lg text-on-surface-variant mb-8">Oral growths require careful surgical removal for both treatment and diagnosis. Our maxillofacial surgeons in Gachibowli provide safe and effective surgical removal of all types of oral growths.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Oral growth removal surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Oral growth removal surgery</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

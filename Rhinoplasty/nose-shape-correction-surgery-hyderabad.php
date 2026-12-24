@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Shape Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Nose shape correction surgery in Hyderabad. Dr. Suresh P.L. performs advanced rhinoplasty at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Which parts of the nose can be changed, how breathing is protected, and what to ask before shape surgery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nose-shape-correction-surgery-hyderabad';
 $page_about = 'Nose Shape Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nose Shape Correction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can nose shape correction improve my breathing?', 'a' => 'Yes. One of the key advantages of choosing our Hyderabad specialists for nose shape correction is the dual approach to aesthetics and function. Deviated septum, nasal valve collapse, and turbinate issues can be addressed during the same procedure, often improving breathing significantly alongside the cosmetic enhancements.'],
     ['q' => 'How long do nose shape correction results last?', 'a' => 'The results of nose shape correction surgery are permanent. Once the healing process is complete (typically 6-12 months), the new nasal contour is stable for life. The aging process continues, but changes to the surgical result are minimal. Some subtle changes may occur over decades due to natural tissue evolution.'],
 ];
-$cta_heading = 'Get a specialist opinion on nose Shape Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on nose shape correction surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -25,7 +25,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Rhinoplasty Experts in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Nose Shape Correction Surgery in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Achieve facial harmony with advanced nose shape correction surgery at CARE Hospitals, HITEC City. Dr. Suresh P.L. brings 20+ years of expertise in rhinoplasty, helping patients transform their nasal appearance and boost confidence.
+                        Achieve facial harmony with advanced nose shape correction surgery in Gachibowli, Hyderabad. Dr. Suresh P.L. brings 20+ years of expertise in rhinoplasty, helping patients transform their nasal appearance and boost confidence.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -33,10 +33,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Nose shape correction surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Nose shape correction surgery consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

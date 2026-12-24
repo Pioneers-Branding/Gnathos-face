@@ -95,8 +95,9 @@ $gna_page = [
     'publisher' => ['@id' => GNA_SITE_URL . '/#clinic'],
 ];
 if (!empty($page_about)) $gna_page['about'] = ['@type' => 'MedicalEntity', 'name' => $page_about];
+if (!empty($page_main_entity)) $gna_page['mainEntity'] = ['@id' => $page_main_entity];
 if ($page_type === 'MedicalWebPage') {
-    $gna_page['lastReviewed'] = $page_reviewed ?? '2026-11-23';
+    $gna_page['lastReviewed'] = $page_reviewed ?? GNA_PAGES_REVIEWED;
     $gna_page['reviewedBy'] = ['@type' => 'Physician', '@id' => $GNA_DOCTORS['suresh']['id'], 'name' => $GNA_DOCTORS['suresh']['name']];
     $gna_page['audience'] = ['@type' => 'PeopleAudience', 'audienceType' => 'Patient'];
 }

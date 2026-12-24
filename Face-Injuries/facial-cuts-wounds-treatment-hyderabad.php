@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Cuts and Wounds Treatment in Hyderabad';
-$page_description = 'Facial cuts and wounds treatment in Hyderabad at CARE Hospitals. Laceration repair, wound care, and scar management by Dr. Suresh P.L. Book a consultation.';
+$page_description = 'Deep cut on the face? When it needs stitches, how nerves are checked, and how to care for the scar as it heals. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/facial-cuts-wounds-treatment-hyderabad';
 $page_about = 'Facial Cuts and Wounds Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Facial Cuts and Wounds Treatment', null]];
@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'Will facial cuts leave permanent scars?', 'a' => 'All wounds create some scarring, but our surgeons use techniques to minimize visibility: placing closures along natural skin creases, using fine sutures, and performing layered closures. With proper scar management, most scars become fairly inconspicuous.'],
     ['q' => 'Can old facial cuts still be improved?', 'a' => 'Yes, old facial wounds and scars can often be improved through scar revision surgery. Whether your wound is weeks or years old, we can assess whether treatment can help improve the appearance.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Cuts and Wounds Treatment.';
+$cta_heading = 'Get a specialist opinion on facial cuts and wounds treatment.';
 $cta_topic = 'Facial injury or fracture';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Cuts and Wounds Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Expert facial cuts and wounds treatment at CARE Hospitals, HITEC City. Our maxillofacial surgeons provide meticulous wound repair and scar management for optimal cosmetic results.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Specialist facial cuts and wounds treatment in Gachibowli, Hyderabad. Our maxillofacial surgeons provide meticulous wound repair and scar management for optimal cosmetic results.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>

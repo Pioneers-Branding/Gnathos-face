@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Skin Loss Treatment on Face in Hyderabad | Gnathos Facial';
-$page_description = 'Skin loss treatment on face in Hyderabad at CARE Hospitals. Advanced skin transplant surgery, skin graft, and tissue reconstruction by Dr.';
+$page_description = 'Skin missing after injury, infection or surgery? How the wound is prepared and which repair method is chosen. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/skin-loss-treatment-face-hyderabad';
 $page_about = 'Skin Loss Treatment on Face';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Skin Loss Treatment on Face', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'Can skin loss on the face be treated without surgery?', 'a' => 'Very small areas of skin loss may heal on their own through a process called secondary intention, where the wound heals from the edges inward. This works best in areas with good blood supply and minimal tension. However, larger defects or those in cosmetically sensitive areas typically require surgical reconstruction for optimal functional and aesthetic outcomes. Your surgeon will recommend the best approach for your specific situation.'],
     ['q' => 'How do I care for the skin graft after surgery?', 'a' => 'After skin transplant surgery, you\'ll receive detailed instructions including keeping the graft site clean and protected, avoiding pressure or movement on the graft, and watching for signs of infection. The graft will be covered with a dressing that you\'ll keep in place until your follow-up visit. After healing, silicone gel or sheets and sun protection are important for scar management. Regular follow-up ensures proper healing and allows early intervention if issues arise.'],
 ];
-$cta_heading = 'Get a specialist opinion on skin Loss Treatment on Face.';
+$cta_heading = 'Get a specialist opinion on skin loss treatment on face.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Skin Loss Treatment on Face in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Expert skin loss treatment and skin transplant surgery at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in facial tissue reconstruction, skin graft surgery, and comprehensive treatment for all types of facial skin loss.
+                        Specialist skin loss treatment and skin transplant surgery in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in facial tissue reconstruction, skin graft surgery, and comprehensive treatment for all types of facial skin loss.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Skin loss treatment consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Skin loss treatment consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -158,7 +156,7 @@ include $path_prefix . 'header.php';
 <div class="text-center mb-12">
 <h2 class="font-headline-md text-headline-md text-primary mb-4">Skin Loss Treatment Options</h2>
 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-                We offer various reconstruction techniques tailored to the size, depth, and location of facial skin loss for optimal outcomes.
+                We offer various reconstruction techniques tailored to the size, depth, and location of facial skin loss.
             </p>
 </div>
 <div class="max-w-4xl mx-auto bg-surface-container-lowest rounded-xl shadow-sm border border-surface-variant overflow-hidden">

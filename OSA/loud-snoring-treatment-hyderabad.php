@@ -1,18 +1,18 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Loud Snoring Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Loud snoring treatment in Hyderabad at CARE Hospitals. Advanced solutions for chronic, loud snoring by specialist Dr. Suresh P.L. Call +91 90006 66476 to book.';
+$page_description = 'Is loud snoring harmless or sleep apnea? The warning signs, how the cause is found, and the treatment options. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/OSA/loud-snoring-treatment-hyderabad';
 $page_about = 'Loud Snoring Treatment';
 $breadcrumbs = [['Home', '/'], ['Sleep apnea', '/obstructive-sleep-apnea'], ['Loud Snoring Treatment', null]];
 $page_faqs = [
     ['q' => 'What causes extremely loud snoring?', 'a' => 'Loud snoring is caused by significant airway narrowing, often due to enlarged tonsils, excess soft tissue, nasal obstruction, or anatomical factors. The louder the snoring, the more severe the obstruction tends to be.'],
     ['q' => 'Is loud snoring a sign of sleep apnea?', 'a' => 'Very loud snoring, especially with gasping sounds and daytime fatigue, is often associated with sleep apnea. A sleep study can determine if sleep apnea is present.'],
-    ['q' => 'Can loud snoring be cured permanently?', 'a' => 'Surgical treatment can permanently reduce or eliminate snoring by addressing the anatomical cause. However, some patients may need lifestyle changes or ongoing use of oral appliances.'],
+    ['q' => 'Can loud snoring be cured permanently?', 'a' => 'Surgery can reduce snoring by addressing the anatomical cause, although it may not stop it completely. However, some patients may need lifestyle changes or ongoing use of oral appliances.'],
     ['q' => 'How long does recovery from snoring surgery take?', 'a' => 'Minimally invasive procedures like radiofrequency ablation require 1-2 weeks recovery. Traditional soft palate surgery requires 2-3 weeks with diet restrictions.'],
     ['q' => 'Do snoring mouthpieces really work?', 'a' => 'Custom-fitted oral appliances are effective for many patients with mild to moderate snoring. They work by advancing the jaw to keep airways more open during sleep.'],
 ];
-$cta_heading = 'Get a specialist opinion on loud Snoring Treatment.';
+$cta_heading = 'Get a specialist opinion on loud snoring treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,12 +23,12 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Loud Snoring Treatment in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Find relief from disruptive loud snoring. Our specialists at CARE Hospitals, HITEC City offer effective treatments to restore peaceful sleep for you and your partner.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Find relief from disruptive loud snoring. Our maxillofacial surgeons in Gachibowli offer effective treatments to restore peaceful sleep for you and your partner.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg"><div class="gna-plate w-full h-full" role="img" aria-label="Loud snoring treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Loud snoring treatment</p></div></div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
     <section class="py-section-gap bg-surface-container-low">
@@ -73,7 +73,7 @@ include $path_prefix . 'header.php';
             <div class="space-y-4">
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">What causes extremely loud snoring?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Loud snoring is caused by significant airway narrowing, often due to enlarged tonsils, excess soft tissue, nasal obstruction, or anatomical factors. The louder the snoring, the more severe the obstruction tends to be.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Is loud snoring a sign of sleep apnea?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Very loud snoring, especially with gasping sounds and daytime fatigue, is often associated with sleep apnea. A sleep study can determine if sleep apnea is present.</div></details>
-                <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Can loud snoring be cured permanently?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Surgical treatment can permanently reduce or eliminate snoring by addressing the anatomical cause. However, some patients may need lifestyle changes or ongoing use of oral appliances.</div></details>
+                <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Can loud snoring be cured permanently?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Surgery can reduce snoring by addressing the anatomical cause, although it may not stop it completely. However, some patients may need lifestyle changes or ongoing use of oral appliances.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">How long does recovery from snoring surgery take?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Minimally invasive procedures like radiofrequency ablation require 1-2 weeks recovery. Traditional soft palate surgery requires 2-3 weeks with diet restrictions.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Do snoring mouthpieces really work?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Custom-fitted oral appliances are effective for many patients with mild to moderate snoring. They work by advancing the jaw to keep airways more open during sleep.</div></details>
             </div>

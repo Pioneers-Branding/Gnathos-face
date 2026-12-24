@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Is surgery always needed for jaw cysts causing facial swelling?', 'a' => 'Not always. Small, asymptomatic cysts may be monitored with regular imaging. However, most jaw cysts causing facial swelling or other symptoms require surgical treatment. Cyst enucleation (complete removal) is the standard approach, which also allows for biopsy to confirm the diagnosis. Early treatment prevents cyst expansion, bone weakening, and potential infection. Our surgeons at CARE Hospitals, Hyderabad, specialize in minimally invasive techniques for cyst removal.'],
     ['q' => 'How much does facial swelling treatment cost in Hyderabad?', 'a' => 'Treatment costs vary widely based on the cause and required treatment. Initial consultation and imaging (CBCT) may cost between INR 1,000-5,000. Conservative treatment with antibiotics may be relatively inexpensive. Surgical procedures like cyst removal or tumor resection range from INR 30,000 to several lakhs depending on complexity. Many health insurance plans cover medically necessary facial swelling treatment. Our billing team provides detailed estimates and assists with insurance processing.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Swelling Diagnosis & Treatment.';
+$cta_heading = 'Get a specialist opinion on facial swelling diagnosis & treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,9 +23,9 @@ include $path_prefix . 'header.php';
         <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Swelling Diagnosis & Treatment</h1>
+                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Swelling: Causes &amp; Treatment in Hyderabad</h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Identify the root cause of facial swelling with precision diagnostics. From dental infections to cysts, our oral and maxillofacial surgeons at CARE Hospitals, HITEC City provide targeted treatment for lasting relief.
+                    Identify the root cause of facial swelling with precision diagnostics. From dental infections to cysts, our oral and maxillofacial surgeons in Gachibowli, Hyderabad provide treatment tailored to the cause.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">

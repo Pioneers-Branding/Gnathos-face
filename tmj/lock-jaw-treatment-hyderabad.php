@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Lock Jaw Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Lock jaw treatment in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers advanced surgical and non-surgical treatment for jaw locking, trismus.';
+$page_description = 'Lock jaw explained: when it is an emergency, common causes such as TMJ and infection, and how it is released. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/lock-jaw-treatment-hyderabad';
 $page_about = 'Lock Jaw Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Lock Jaw Treatment', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'Can lock jaw come back after treatment?', 'a' => 'Lock jaw can recur, especially if the underlying disc displacement is not addressed. After initial treatment, dedicated physiotherapy and appliance therapy help prevent recurrence. Long-term management with jaw exercises and avoidance of triggers significantly reduces the risk of re-locking.'],
     ['q' => 'How long does recovery take after lock jaw treatment?', 'a' => 'Following arthrocentesis or joint mobilization, most patients see immediate improvement in mouth opening. Initial recovery takes about 1-2 weeks with soft diet restrictions. Complete rehabilitation and return to normal function typically occurs within 4-6 weeks with consistent physiotherapy.'],
 ];
-$cta_heading = 'Get a specialist opinion on lock Jaw Treatment.';
+$cta_heading = 'Get a specialist opinion on lock jaw treatment.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Lock Jaw Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Regain normal jaw function with expert lock jaw treatment at CARE Hospitals, HITEC City. Dr. Suresh P.L. and our team offer advanced surgical and rehabilitation solutions for jaw locking and trismus.
+                    Regain normal jaw function with specialist lock jaw treatment in Gachibowli, Hyderabad. Dr. Suresh P.L. and our team offer advanced surgical and rehabilitation solutions for jaw locking and trismus.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Patient consultation for lock jaw treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient consultation for lock jaw treatment</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

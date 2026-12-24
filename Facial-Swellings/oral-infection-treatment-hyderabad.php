@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'How are oral infections treated?', 'a' => 'Treatment depends on the type — bacterial infections require antibiotics (oral or IV), fungal infections need antifungals, and viral infections are managed with antivirals and symptom control. Abscesses always require drainage.'],
     ['q' => 'When should an oral infection be treated as an emergency?', 'a' => 'Seek emergency care for oral infections causing difficulty swallowing, breathing changes, rapidly spreading swelling under the jaw or tongue, high fever, or neck stiffness — these can signal deep neck involvement or airway compromise.'],
 ];
-$cta_heading = 'Get a specialist opinion on oral Infection Treatment.';
+$cta_heading = 'Get a specialist opinion on oral infection treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Oral Infection Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Oral infections affect the mouth's soft tissues, palate, tongue, and salivary glands. Our oral and maxillofacial surgeons at CARE Hospitals, HITEC City provide expert diagnosis and treatment for all oral cavity infections.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Oral infections affect the mouth's soft tissues, palate, tongue, and salivary glands. Our oral and maxillofacial surgeons in Gachibowli, Hyderabad provide specialist diagnosis and treatment for all oral cavity infections.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

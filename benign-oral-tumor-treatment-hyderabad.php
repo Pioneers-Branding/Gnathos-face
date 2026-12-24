@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '';
 $page_title = 'Benign Oral Tumor Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Benign oral tumor treatment in Hyderabad. Dr. Suresh P.L. provides surgical removal of benign mouth tumors at CARE Hospitals.';
+$page_description = 'Told you have a benign growth in the mouth? What that means, why it is still tested, and how it is removed. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/benign-oral-tumor-treatment-hyderabad';
 $page_about = 'Benign Oral Tumor Treatment';
 $breadcrumbs = [['Home', '/'], ['Cysts & tumours', '/cyst-and-tumors-treatment'], ['Benign Oral Tumor Treatment', null]];
@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'Are benign oral tumors dangerous?', 'a' => 'Benign oral tumors are non-cancerous and don\'t spread to other parts of the body. However, they can grow large, cause discomfort, displace teeth, or weaken bone. Some benign tumors like ameloblastomas can be locally aggressive and may recur after removal.'],
     ['q' => 'Will benign oral tumors come back?', 'a' => 'Recurrence depends on the tumor type and completeness of removal. Some tumors like ameloblastomas have higher recurrence rates and require long-term monitoring. Complete surgical removal with clear margins reduces recurrence risk.'],
 ];
-$cta_heading = 'Get a specialist opinion on benign Oral Tumor Treatment.';
+$cta_heading = 'Get a specialist opinion on benign oral tumor treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -18,12 +18,12 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Benign Oral Tumor Treatment in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">Benign oral tumors are non-cancerous growths that can still cause problems. Our specialists at CARE Hospitals, HITEC City provide accurate diagnosis and effective surgical removal of all benign oral tumors.</p>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Benign Oral Tumor Treatment in Hyderabad</h1>
+<p class="text-lg text-on-surface-variant mb-8">Benign oral tumors are non-cancerous growths that can still cause problems. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective surgical removal of all benign oral tumors.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Benign oral tumor treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Benign oral tumor treatment</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -31,7 +31,7 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12">
 <div class="text-center mb-16">
 <h2 class="text-3xl text-primary font-semibold mb-4">Types of Benign Oral Tumors We Treat</h2>
-<p class="text-lg text-on-surface-variant max-w-2xl mx-auto">We surgically remove various types of benign oral tumors with excellent outcomes.</p>
+<p class="text-lg text-on-surface-variant max-w-2xl mx-auto">We surgically remove various types of benign oral tumors.</p>
 </div>
 <div class="grid md:grid-cols-3 gap-8">
 <div class="bg-white p-8 rounded-xl shadow-sm border border-surface-variant">

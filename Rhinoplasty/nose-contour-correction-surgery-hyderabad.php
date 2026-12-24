@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Contour Correction Surgery in Hyderabad';
-$page_description = 'Nose contour correction surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer precise dorsal contouring for smooth, defined nasal.';
+$page_description = 'Dips, bumps or irregular edges along the nose? How contour is smoothed with reshaping or small grafts. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nose-contour-correction-surgery-hyderabad';
 $page_about = 'Nose Contour Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nose Contour Correction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What\'s the difference between contour correction and full rhinoplasty?', 'a' => 'Contour correction focuses specifically on smoothing the nasal bridge. Full rhinoplasty addresses all aspects—bridge, tip, width, and function. We recommend the approach that addresses your concerns.'],
     ['q' => 'How long do contour correction results last?', 'a' => 'Surgical contour correction provides permanent results. Once bone and cartilage are reshaped, they maintain their new contour. Final smooth results emerge over 12-18 months.'],
 ];
-$cta_heading = 'Get a specialist opinion on nose Contour Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on nose contour correction surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -33,7 +33,7 @@ include $path_prefix . 'header.php';
                     Nose Contour Correction Surgery in Hyderabad
                 </h1>
                 <p class="text-xl md:text-2xl text-white/80 mb-8 max-w-3xl mx-auto">
-                    Create Smooth, Defined Nasal Contours. Expert Dorsal Contouring at CARE Hospitals, HITEC City for a Refined Profile.
+                    Create Smooth, Defined Nasal Contours. Expert Dorsal Contouring in Gachibowli, Hyderabad for a Refined Profile.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#treatment" class="bg-white text-care-blue px-8 py-4 rounded-full font-semibold hover:bg-warm-deep transition text-lg">

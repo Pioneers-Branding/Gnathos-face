@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Chin and Jaw Correction Surgery in Hyderabad';
-$page_description = 'Chin and jaw correction surgery in Hyderabad. Dr. Suresh P.L. provides combined chin and jaw surgery at CARE Hospitals. Book a consultation.';
+$page_description = 'Why some patients need the chin and jaw corrected together, how both are planned, and what recovery is like. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/chin-jaw-correction-surgery-hyderabad';
 $page_about = 'Chin and Jaw Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Chin and Jaw Correction Surgery', null]];
@@ -11,7 +11,7 @@ $page_faqs = [
     ['q' => 'How long is the recovery for chin and jaw surgery?', 'a' => 'Initial recovery takes 2-3 weeks, with full recovery over 3-6 months. Hospital stay is typically 1-2 days for combined procedures.'],
     ['q' => 'Will there be visible scarring?', 'a' => 'Chin and jaw surgery is typically performed through incisions inside the mouth, leaving no visible external scarring. The surgical approach is designed for optimal aesthetic outcomes.'],
 ];
-$cta_heading = 'Get a specialist opinion on chin and Jaw Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on chin and jaw correction surgery.';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
                     Chin and Jaw Correction Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Achieve balanced facial harmony with expert chin and jaw correction surgery at CARE Hospitals, HITEC City. Our maxillofacial surgeons combine genioplasty with jaw surgery for comprehensive facial contouring.
+                    Achieve balanced facial harmony with specialist chin and jaw correction surgery in Gachibowli, Hyderabad. Our maxillofacial surgeons combine genioplasty with jaw surgery for comprehensive facial contouring.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,11 +34,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient with corrected chin and jaw after surgery - Chin and jaw correction"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient with corrected chin and jaw after surgery - Chin and jaw correction</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

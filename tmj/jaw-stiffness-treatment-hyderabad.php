@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Stiffness Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Jaw stiffness treatment in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers advanced treatment for tight jaw muscles, jaw stiffness, and.';
+$page_description = 'Stiff or tight jaw? Causes from clenching to joint problems, plus physiotherapy, splints and procedures in Hyderabad. See TMJ surgeons in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/tmj/jaw-stiffness-treatment-hyderabad';
 $page_about = 'Jaw Stiffness Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Jaw Stiffness Treatment', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'How effective is physical therapy for jaw stiffness?', 'a' => 'Physical therapy is often highly effective for jaw stiffness. Treatment includes jaw exercises, manual therapy to release muscle tension, heat therapy, posture correction, and relaxation techniques. Most patients experience significant improvement within 4-8 weeks.'],
     ['q' => 'How can I prevent jaw stiffness?', 'a' => 'Prevention strategies include managing stress through relaxation techniques, avoiding chewy foods that strain the jaw, practicing good posture, using a night guard if you grind your teeth, and performing regular jaw stretching exercises.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Stiffness Treatment.';
+$cta_heading = 'Get a specialist opinion on jaw stiffness treatment.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Jaw Stiffness Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Find relief from jaw stiffness and tight jaw muscles with expert treatment at CARE Hospitals, HITEC City. Dr. Suresh P.L. and our team offer comprehensive solutions for jaw tension and facial pain.
+                    Find relief from jaw stiffness and tight jaw muscles with specialist treatment in Gachibowli, Hyderabad. Dr. Suresh P.L. and our team offer comprehensive solutions for jaw tension and facial pain.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Patient consultation for jaw stiffness treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient consultation for jaw stiffness treatment</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

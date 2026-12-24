@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Appearance Improvement Surgery in Hyderabad';
-$page_description = 'Facial appearance improvement surgery in Hyderabad. Dr. Suresh P.L. at CARE Hospitals offers comprehensive facial enhancement for boosted.';
+$page_description = 'Unsure which facial procedure you need? Compare surgical and non-surgical options, realistic results and risks. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/facial-appearance-improvement-surgery';
 $page_about = 'Facial Appearance Improvement Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Facial Appearance Improvement Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will improved facial appearance look natural?', 'a' => 'Natural-looking results are a primary goal of our comprehensive approach. Our surgeons focus on creating harmonious improvements that complement your existing features rather than dramatic, artificial changes. During consultation at our Hyderabad center, we use digital simulation so you can preview expected improvements and ensure your goals align with naturally achievable outcomes.'],
     ['q' => 'What is the cost of facial appearance improvement surgery in Hyderabad?', 'a' => 'Costs depend on the specific procedures and scope of improvement planned. During consultation at our Hyderabad center, we provide detailed estimates covering all aspects of your coordinated treatment plan. We can also discuss financing options and help determine if any insurance coverage applies for functionally necessary components of your improvement procedures.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Appearance Improvement Surgery.';
+$cta_heading = 'Get a specialist opinion on facial appearance improvement surgery.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -27,7 +27,7 @@ include $path_prefix . 'header.php';
                     Facial Appearance Improvement Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Transform your overall facial appearance with comprehensive enhancement surgery. Our expert maxillofacial surgeons at CARE Hospitals, HITEC City address multiple features to create harmonious, naturally beautiful results that boost your confidence.
+                    Transform your overall facial appearance with comprehensive enhancement surgery. Our maxillofacial surgeons in Gachibowli address multiple features to create harmonious, naturally beautiful results that boost your confidence.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Facial appearance improvement surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Facial appearance improvement surgery</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

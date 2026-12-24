@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Alignment Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Jaw alignment surgery in Hyderabad at CARE Hospitals. Correct misaligned jaws and restore proper bite function with advanced orthognathic surgical techniques.';
+$page_description = 'How misaligned jaws are moved and fixed in a new position, why braces come first, and how long healing takes. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/jaw-alignment-surgery-hyderabad';
 $page_about = 'Jaw Alignment Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Jaw Alignment Surgery', null]];
@@ -15,7 +15,7 @@ $page_faqs = [
     ['q' => 'Is jaw alignment surgery covered by insurance?', 'a' => 'Coverage depends on medical necessity. Functional problems like difficulty chewing, jaw pain, or speech issues often qualify. Purely cosmetic concerns may not be covered. Our team can help determine your coverage.'],
     ['q' => 'How long do the results of jaw alignment surgery last?', 'a' => 'The results are permanent. Once the jaws heal in proper alignment, the correction is stable for life. Following post-surgical orthodontic treatment ensures long-term stability.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Alignment Surgery.';
+$cta_heading = 'Get a specialist opinion on jaw alignment surgery.';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -30,7 +30,7 @@ include $path_prefix . 'header.php';
                     Jaw Alignment Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Achieve proper jaw alignment and balanced bite function with expert jaw alignment surgery at CARE Hospitals, HITEC City. Our maxillofacial surgeons correct misaligned jaws using advanced orthognathic surgical techniques for lasting results.
+                    Achieve proper jaw alignment and balanced bite function with specialist jaw alignment surgery in Gachibowli, Hyderabad. Our maxillofacial surgeons correct misaligned jaws using advanced orthognathic surgical techniques for lasting results.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -38,11 +38,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Patient with properly aligned jaws after alignment surgery - Jaw alignment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient with properly aligned jaws after alignment surgery - Jaw alignment</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

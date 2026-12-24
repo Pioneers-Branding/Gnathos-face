@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'Can gum infection spread to other parts of the body?', 'a' => 'Yes — chronic gum (periodontal) disease is associated with systemic health effects. Oral bacteria from infected gums can enter the bloodstream and have been linked to cardiovascular disease, diabetes complications, respiratory infections, and adverse pregnancy outcomes. Treating gum infection is not just about saving teeth — it has broader health implications.'],
     ['q' => 'How do I prevent gum infection from recurring?', 'a' => 'Prevention combines professional care with daily oral hygiene. Professional care: regular dental cleanings every 6 months (more frequently for periodontal patients). Daily hygiene: brushing twice daily with fluoride toothpaste, flossing once daily, and using an antiseptic mouthwash if recommended. Quitting smoking is the single most impactful lifestyle change — smoking is a major risk factor for gum disease.'],
 ];
-$cta_heading = 'Get a specialist opinion on gum Infection Treatment.';
+$cta_heading = 'Get a specialist opinion on gum infection treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Periodontal Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Gum Infection Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Gum infections range from inflamed gingiva to destructive periodontal abscesses and necrotizing diseases. Our oral surgeons at CARE Hospitals, HITEC City provide comprehensive gum infection treatment — from conservative periodontal therapy to surgical care.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Gum infections range from inflamed gingiva to destructive periodontal abscesses and necrotizing diseases. Our oral surgeons in Gachibowli, Hyderabad provide comprehensive gum infection treatment — from conservative periodontal therapy to surgical care.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Evaluation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

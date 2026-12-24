@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '';
 $page_title = 'Swelling Inside Mouth Treatment in Hyderabad';
-$page_description = 'Swelling inside mouth treatment in Hyderabad. Dr. Suresh P.L. provides diagnosis and treatment for oral swelling at CARE Hospitals.';
+$page_description = 'Swelling on the palate, gum or floor of the mouth? What the position suggests, and when to have it checked. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/swelling-inside-mouth-treatment-hyderabad';
 $page_about = 'Swelling Inside Mouth Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial swelling', '/facial-swelling-treatment'], ['Swelling Inside Mouth Treatment', null]];
@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'What causes swelling inside the mouth?', 'a' => 'Common causes include dental infections, gum disease, blocked salivary glands (mucoceles), trauma, allergic reactions, cysts, and tumors. A proper diagnosis is essential for effective treatment.'],
     ['q' => 'When should I see a doctor for mouth swelling?', 'a' => 'Seek immediate care if swelling is rapidly increasing, accompanied by fever, difficulty breathing or swallowing, severe pain, or if it lasts more than a few days without improvement.'],
 ];
-$cta_heading = 'Get a specialist opinion on swelling Inside Mouth Treatment.';
+$cta_heading = 'Get a specialist opinion on swelling inside mouth treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -18,12 +18,12 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Swelling Inside Mouth Treatment in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">Swelling inside the mouth can indicate various conditions. Our specialists at CARE Hospitals, HITEC City provide accurate diagnosis and effective treatment for all types of oral swelling.</p>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Swelling Inside the Mouth: Treatment in Hyderabad</h1>
+<p class="text-lg text-on-surface-variant mb-8">Swelling inside the mouth can indicate various conditions. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective treatment for all types of oral swelling.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Swelling inside mouth treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Swelling inside mouth treatment</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

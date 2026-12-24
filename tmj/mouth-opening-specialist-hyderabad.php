@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Mouth Opening Specialist in Hyderabad | Gnathos Facial';
-$page_description = 'Mouth opening specialist in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers treatment for limited mouth opening, trismus, and jaw movement.';
+$page_description = 'Limited mouth opening from TMJ, fibrosis or past treatment? How a specialist finds the cause and plans care. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/mouth-opening-specialist-hyderabad';
 $page_about = 'Mouth Opening Specialist';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Mouth Opening Specialist', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'Is limited mouth opening an emergency?', 'a' => 'Sudden complete inability to open the mouth can be distressing but is rarely a medical emergency. However, persistent or worsening limitation should be evaluated promptly to prevent further joint damage.'],
     ['q' => 'When should I see a specialist for mouth opening problems?', 'a' => 'See a specialist if you can\'t open your mouth more than 30mm, have complete inability to open, the restriction is worsening, or if it\'s accompanied by severe pain, clicking, or joint swelling.'],
 ];
-$cta_heading = 'Get a specialist opinion on mouth Opening Specialist.';
+$cta_heading = 'Get a specialist opinion on mouth opening specialist.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Expert Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Mouth Opening Specialist in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Can't open your mouth fully? Expert evaluation and treatment at CARE Hospitals, HITEC City. Dr. Suresh P.L. specializes in restoring normal jaw opening and function.
+                    Can't open your mouth fully? Specialist evaluation and treatment in Gachibowli, Hyderabad. Dr. Suresh P.L. specializes in restoring normal jaw opening and function.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Mouth opening specialist"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Mouth opening specialist</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -174,7 +172,7 @@ include $path_prefix . 'header.php';
 <div class="text-center mb-16">
 <h2 class="font-headline-md text-headline-md text-primary mb-4">Your TMJ Specialist</h2>
 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-                Expert care from a highly experienced oral and maxillofacial surgeon.
+                Specialist care from a highly experienced oral and maxillofacial surgeon.
             </p>
 </div>
 <div class="bg-surface-container-lowest rounded-xl shadow-sm border border-surface-variant p-8 md:p-12">
@@ -188,7 +186,7 @@ include $path_prefix . 'header.php';
 <h3 class="font-headline-md text-headline-md text-primary mb-2">Dr. Suresh P.L.</h3>
 <p class="text-secondary font-semibold mb-4">Oral and Maxillofacial Surgeon</p>
 <p class="text-on-surface-variant mb-6 leading-relaxed">
-                        Dr. Suresh P.L. specializes in treating limited mouth opening conditions. With 20+ years of experience in TMJ disorders, he provides effective solutions for patients experiencing difficulty opening their mouth fully.
+                        Dr. Suresh P.L. specializes in treating limited mouth opening conditions. With 20+ years of experience in TMJ disorders, he provides treatment options for patients experiencing difficulty opening their mouth fully.
                     </p>
 <div class="grid md:grid-cols-2 gap-4">
 <div class="flex items-center gap-3">

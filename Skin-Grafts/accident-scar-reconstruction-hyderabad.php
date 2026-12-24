@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Accident Scar Reconstruction in Hyderabad | Gnathos Facial';
-$page_description = 'Accident scar reconstruction in Hyderabad at CARE Hospitals. Post-trauma facial reconstruction, scar revision surgery, and tissue repair by Dr.';
+$page_description = 'Scar on the face after an accident? When to start treatment, and how revision, grafts and scar care compare. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/accident-scar-reconstruction-hyderabad';
 $page_about = 'Accident Scar Reconstruction';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Accident Scar Reconstruction', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'Will insurance cover accident scar reconstruction?', 'a' => 'Accident scar reconstruction following a documented accidental injury is typically covered by health insurance as it addresses the aftermath of trauma. However, purely cosmetic procedures may not be covered. If your accident involved a motor vehicle insurance claim or third-party claim, coverage may be available through those channels. Check with your insurer for specific coverage details.'],
     ['q' => 'Can you improve old accident scars that have already healed?', 'a' => 'Yes, old mature scars can often be improved through scar revision surgery. Whether your scar is from last year or decades ago, if it\'s widened, elevated, discolored, or causing functional problems, revision surgery can help. The key is assessing whether you\'re a good candidate for improvement, which your surgeon will determine during consultation.'],
 ];
-$cta_heading = 'Get a specialist opinion on accident Scar Reconstruction.';
+$cta_heading = 'Get a specialist opinion on accident scar reconstruction.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Accident Scar Reconstruction in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Expert post-trauma facial reconstruction at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in accident scar reconstruction, facial injury repair, and scar revision surgery to help restore both appearance and confidence.
+                        Specialist post-trauma facial reconstruction in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in accident scar reconstruction, facial injury repair, and scar revision surgery to help restore both appearance and confidence.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Accident scar reconstruction consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Accident scar reconstruction consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -304,7 +302,7 @@ include $path_prefix . 'header.php';
 </li>
 <li>
 <h4 class="font-semibold text-primary mb-2">Tissue Reconstruction</h4>
-<p class="text-on-surface-variant text-sm">For extensive scars, skin graft surgery or flap reconstruction for optimal functional and cosmetic outcomes.</p>
+<p class="text-on-surface-variant text-sm">For extensive scars, skin graft surgery or flap reconstruction.</p>
 </li>
 </ul>
 </div>

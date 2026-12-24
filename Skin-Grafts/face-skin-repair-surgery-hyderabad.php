@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Face Skin Repair Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Face skin repair surgery in Hyderabad at CARE Hospitals. Advanced wound repair, tissue reconstruction, and scar management by Dr. Suresh P.L.';
+$page_description = 'Damaged or missing facial skin? When direct closure, a graft or a flap is used, and how each one heals. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/face-skin-repair-surgery-hyderabad';
 $page_about = 'Face Skin Repair Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Face Skin Repair Surgery', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'How do I care for my wound after surgery?', 'a' => 'After wound repair surgery, you\'ll receive detailed instructions including how to keep the area clean, when to change dressings, and signs of infection to watch for. Key points include: keeping the wound dry initially, applying prescribed ointments, avoiding sun exposure to the scar, and attending all follow-up appointments for suture removal and monitoring.'],
     ['q' => 'Will face skin repair be covered by insurance?', 'a' => 'Facial wound repair following accidental injury is typically covered by health insurance as it is considered medically necessary. Cosmetic procedures to improve the appearance of old scars may not be covered. We recommend checking with your insurance provider about coverage for your specific situation. Our administrative team can help you understand your benefits.'],
 ];
-$cta_heading = 'Get a specialist opinion on face Skin Repair Surgery.';
+$cta_heading = 'Get a specialist opinion on face skin repair surgery.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Face Skin Repair Surgery in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Expert facial wound repair surgery at CARE Hospitals, HITEC City. Our maxillofacial surgeons specialize in skin loss treatment on face, wound closure surgery, and tissue reconstruction for optimal functional and aesthetic outcomes.
+                        Specialist facial wound repair surgery in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in skin loss treatment on face, wound closure surgery, and tissue reconstruction for optimal functional and aesthetic outcomes.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Face skin repair surgery consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Face skin repair surgery consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -137,7 +135,7 @@ include $path_prefix . 'header.php';
 <div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline-sm mb-6">3</div>
 <h3 class="font-headline-sm text-2xl text-primary mb-4">Recovery & Scar Management</h3>
 <p class="text-on-surface-variant mb-6">
-                    Post-operative care is essential for optimal outcomes. We provide comprehensive wound care instructions, suture removal scheduling, and scar management therapy. Regular follow-up ensures proper healing and allows us to address any complications early. Long-term scar care may include silicone therapy, massage, or revision if needed.
+                    Post-operative care is essential to support healing. We provide comprehensive wound care instructions, suture removal scheduling, and scar management therapy. Regular follow-up ensures proper healing and allows us to address any complications early. Long-term scar care may include silicone therapy, massage, or revision if needed.
                 </p>
 <ul class="space-y-3">
 <li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary">check_circle</span> <span class="text-on-surface-variant">Structured wound care protocols</span></li>

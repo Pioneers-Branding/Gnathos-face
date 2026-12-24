@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '';
 $page_title = 'Oral Lesion Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Oral lesion treatment in Hyderabad. Dr. Suresh P.L. provides diagnosis and treatment for mouth lesions at CARE Hospitals.';
+$page_description = 'White patch, red patch or sore in the mouth? Which lesions need a biopsy, and how each type is treated. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/oral-lesion-treatment-hyderabad';
 $page_about = 'Oral Lesion Treatment';
 $breadcrumbs = [['Home', '/'], ['Cysts & tumours', '/cyst-and-tumors-treatment'], ['Oral Lesion Treatment', null]];
@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'Are all oral lesions cancerous?', 'a' => 'No, many oral lesions are benign. However, some lesions like leukoplakia and erythroplakia may be precancerous and require monitoring or treatment. Any persistent lesion should be evaluated by a specialist.'],
     ['q' => 'How is an oral lesion diagnosed?', 'a' => 'Diagnosis typically involves clinical examination and biopsy for histopathological analysis. The biopsy may be incisional (partial removal) or excisional (complete removal with diagnosis).'],
 ];
-$cta_heading = 'Get a specialist opinion on oral Lesion Treatment.';
+$cta_heading = 'Get a specialist opinion on oral lesion treatment.';
 $cta_topic = 'Mouth ulcer, patch or lump (oral cancer screening)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -18,12 +18,12 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Oral Lesion Treatment in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">Oral lesions can range from benign to precancerous. Our specialists at CARE Hospitals, HITEC City provide accurate diagnosis and effective treatment for all types of oral lesions.</p>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Oral Lesion Treatment in Hyderabad</h1>
+<p class="text-lg text-on-surface-variant mb-8">Oral lesions can range from benign to precancerous. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective treatment for all types of oral lesions.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Oral lesion examination"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Oral lesion examination</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

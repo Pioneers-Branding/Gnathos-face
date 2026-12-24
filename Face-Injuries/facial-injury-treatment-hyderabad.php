@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Injury Doctor in Hyderabad | Gnathos Facial';
-$page_description = 'Facial injury treatment in Hyderabad at CARE Hospitals. Treatment for facial cuts, soft tissue injuries, and trauma care by Dr. Suresh P.L.';
+$page_description = 'First aid, warning signs and treatment for facial injuries, from simple cuts to fractures that need surgery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/facial-injury-treatment-hyderabad';
 $page_about = 'Facial Injury Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Facial Injury Treatment', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What if a facial nerve was damaged in the injury?', 'a' => 'Facial nerve injuries require specialized treatment. We perform microsurgical nerve repair when the nerve ends can be identified. Early nerve repair generally gives better results. Your surgeon will assess and recommend the appropriate approach.'],
     ['q' => 'Will facial injury treatment be covered by insurance?', 'a' => 'Facial injury treatment following accidental trauma is typically covered by health insurance as it addresses medically necessary consequences of injury. Check with your insurer for specific coverage details.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Injury Treatment.';
+$cta_heading = 'Get a specialist opinion on facial injury treatment.';
 $cta_topic = 'Facial injury or fracture';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -25,7 +25,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Injury Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Expert facial injury treatment at CARE Hospitals, HITEC City. Our maxillofacial surgeons provide comprehensive care for facial cuts, soft tissue injuries, and trauma to restore both form and function.
+                        Specialist facial injury treatment in Gachibowli, Hyderabad. Our maxillofacial surgeons provide comprehensive care for facial cuts, soft tissue injuries, and trauma to restore both form and function.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">

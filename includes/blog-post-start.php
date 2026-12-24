@@ -33,7 +33,7 @@ $page_schema      = [[
     'inLanguage' => 'en-IN',
     'articleSection' => $p['category'],
     'image' => GNA_SITE_URL . '/asset/og-gnathos-facial.jpg',
-    'author' => ['@type' => 'Physician', '@id' => $gna_author['id'], 'name' => $gna_author['name'], 'url' => GNA_SITE_URL . '/#doctors'],
+    'author' => ['@type' => 'Physician', '@id' => $gna_author['id'], 'name' => $gna_author['name'], 'url' => GNA_SITE_URL . $gna_author['url']],
     'reviewedBy' => ['@type' => 'Physician', '@id' => $gna_reviewer['id'], 'name' => $gna_reviewer['name']],
     'publisher' => ['@id' => GNA_SITE_URL . '/#clinic'],
 ]];
@@ -54,12 +54,12 @@ $gna_fmt = fn($d) => date('j M Y', strtotime($d));
           <img src="<?= $gna_author['photo'] ?>" alt="" width="44" height="44" class="w-11 h-11 rounded-full object-cover border gna-rule" style="object-position:center 20%"/>
           <div class="leading-tight">
             <span class="block text-slate">Written by</span>
-            <a href="/#doctors" class="font-semibold text-navy hover:text-steel"><?= gna_e($gna_author['name']) ?></a>
+            <a href="<?= $gna_author['url'] ?>" class="font-semibold text-navy hover:text-steel"><?= gna_e($gna_author['name']) ?></a>
           </div>
         </div>
         <div class="leading-tight">
           <span class="block text-slate">Medically reviewed by</span>
-          <span class="font-semibold text-navy"><?= gna_e($gna_reviewer['name']) ?>, MDS</span>
+          <a href="<?= $gna_reviewer['url'] ?>" class="font-semibold text-navy hover:text-steel"><?= gna_e($gna_reviewer['name']) ?>, MDS</a>
         </div>
         <div class="leading-tight">
           <span class="block text-slate">Updated</span>

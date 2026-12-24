@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Are TMJ treatments covered by insurance?', 'a' => 'Coverage varies widely among insurance providers. Diagnostic imaging and surgical interventions are often covered under medical insurance if deemed medically necessary. Our billing team will work closely with you and your insurance provider to determine your coverage and out-of-pocket costs before proceeding with treatment.'],
     ['q' => 'Can stress cause TMJ disorders?', 'a' => 'Yes, stress is a significant contributing factor. It often leads to subconscious jaw clenching and teeth grinding (bruxism), particularly during sleep. This constant muscle tension can overload the TMJ and surrounding musculature, leading to pain and dysfunction. Stress management is often a key component of conservative therapy.'],
 ];
-$cta_heading = 'Get a specialist opinion on TMJ Disorder Treatment.';
+$cta_heading = 'Get a specialist opinion on TMJ disorder treatment.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,9 +23,9 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Advanced TMJ Disorder Treatment</h1>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">TMJ Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Relieve chronic jaw pain and restore functional harmony with precision diagnostics and specialized surgical expertise led by Dr. Suresh P.L. at CARE Hospitals, HITEC City.
+                        Relieve chronic jaw pain and restore functional harmony with precision diagnostics and specialized surgical expertise led by Dr. Suresh P.L. in Gachibowli, Hyderabad.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -33,10 +33,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Clinical consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Clinical consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

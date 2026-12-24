@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Deviated Nose Correction Surgery in Hyderabad';
-$page_description = 'Deviated nose correction surgery in Hyderabad. Dr. Suresh P.L. performs septorhinoplasty at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Deviated nose or deviated septum? How they differ, how each is corrected, and what recovery involves. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/deviated-nose-correction-surgery-hyderabad';
 $page_about = 'Deviated Nose Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Deviated Nose Correction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will my nose stay straight permanently?', 'a' => 'With proper surgical technique and adequate healing time, the corrected nose maintains its new alignment long-term. Cartilage reinforcement helps prevent recurrence of deviation.'],
     ['q' => 'Can old nasal injuries be corrected?', 'a' => 'Yes. Even old traumatic deviations can be effectively corrected with septorhinoplasty. The key is assessing current structure and planning appropriate corrections regardless of when the injury occurred.'],
 ];
-$cta_heading = 'Get a specialist opinion on deviated Nose Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on deviated nose correction surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,15 +23,13 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Septorhinoplasty Experts in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Deviated Nose Correction Surgery in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Restore facial symmetry and breathing function with expert deviated nose correction surgery at CARE Hospitals, HITEC City. Dr. Suresh P.L. combines cosmetic refinement with functional improvement for comprehensive nasal correction.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Restore facial symmetry and breathing function with specialist deviated nose correction surgery in Gachibowli, Hyderabad. Dr. Suresh P.L. combines cosmetic refinement with functional improvement for comprehensive nasal correction.</p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Deviated nose correction surgery"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Deviated nose correction surgery</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

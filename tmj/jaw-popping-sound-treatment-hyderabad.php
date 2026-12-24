@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Popping Sound Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Treatment for jaw popping sounds in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers diagnosis and treatment for popping, clicking, and.';
+$page_description = 'Jaw popping when you chew or yawn? What the sound means, when to treat it and how in Hyderabad. Book a TMJ assessment at our Gachibowli clinic.';
 $canonical_url = 'https://gnathosface.com/tmj/jaw-popping-sound-treatment-hyderabad';
 $page_about = 'Jaw Popping Sound Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Jaw Popping Sound Treatment', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'How can I stop my jaw from popping?', 'a' => 'Avoid hard and chewy foods, practice good jaw posture, reduce stress, use a night guard if you grind your teeth, and apply warm compresses. If popping persists or worsens, consult a TMJ specialist for proper diagnosis and treatment.'],
     ['q' => 'When should I see a doctor for jaw popping?', 'a' => 'See a specialist if jaw popping is accompanied by pain, locking, limited opening, or if the sounds are worsening over time. Also seek evaluation if popping significantly affects your ability to eat or speak comfortably.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Popping Sound Treatment.';
+$cta_heading = 'Get a specialist opinion on jaw popping sound treatment.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Expert Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Jaw Popping Sound Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Find relief from jaw popping, clicking, and cracking sounds. Expert diagnosis and treatment at CARE Hospitals, HITEC City by Dr. Suresh P.L.
+                    Find relief from jaw popping, clicking, and cracking sounds. Specialist diagnosis and treatment in Gachibowli, Hyderabad by Dr. Suresh P.L.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Treatment for jaw popping sounds"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Treatment for jaw popping sounds</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -174,7 +172,7 @@ include $path_prefix . 'header.php';
 <div class="text-center mb-16">
 <h2 class="font-headline-md text-headline-md text-primary mb-4">Your TMJ Specialist</h2>
 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-                Expert care from a highly experienced oral and maxillofacial surgeon.
+                Specialist care from a highly experienced oral and maxillofacial surgeon.
             </p>
 </div>
 <div class="bg-surface-container-lowest rounded-xl shadow-sm border border-surface-variant p-8 md:p-12">
@@ -188,7 +186,7 @@ include $path_prefix . 'header.php';
 <h3 class="font-headline-md text-headline-md text-primary mb-2">Dr. Suresh P.L.</h3>
 <p class="text-secondary font-semibold mb-4">Oral and Maxillofacial Surgeon</p>
 <p class="text-on-surface-variant mb-6 leading-relaxed">
-                        Dr. Suresh P.L. specializes in treating jaw popping and clicking sounds. With 20+ years of experience in TMJ disorders, he provides effective solutions for patients experiencing popping, cracking, and other joint sounds.
+                        Dr. Suresh P.L. specializes in treating jaw popping and clicking sounds. With 20+ years of experience in TMJ disorders, he provides treatment options for patients experiencing popping, cracking, and other joint sounds.
                     </p>
 <div class="grid md:grid-cols-2 gap-4">
 <div class="flex items-center gap-3">

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Breathing Problem During Sleep Treatment in Hyderabad';
-$page_description = 'Treatment for breathing problems during sleep in Hyderabad at CARE Hospitals. Comprehensive diagnosis and solutions for nighttime breathing difficulties by.';
+$page_description = 'Snoring, gasping or pauses in breathing at night? Sleep studies, oral appliances and airway surgery in Hyderabad. Assessment at our Gachibowli clinic.';
 $canonical_url = 'https://gnathosface.com/OSA/breathing-problem-during-sleep-hyderabad';
 $page_about = 'Breathing Problem During Sleep Treatment';
 $breadcrumbs = [['Home', '/'], ['Sleep apnea', '/obstructive-sleep-apnea'], ['Breathing Problem During Sleep Treatment', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What is the recovery time for breathing surgery?', 'a' => 'Recovery varies by procedure. Soft tissue surgeries typically require 2-3 weeks of recovery with diet modifications. Most patients return to normal activities within 1-2 weeks.'],
     ['q' => 'Will insurance cover my treatment?', 'a' => 'Coverage depends on your insurance provider and the specific treatment. If the condition is diagnosed as medically necessary, many treatments are covered. Our billing team can assist with verification.'],
 ];
-$cta_heading = 'Get a specialist opinion on breathing Problem During Sleep Treatment.';
+$cta_heading = 'Get a specialist opinion on breathing problem during sleep treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,12 +23,12 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Breathing Problem During Sleep Treatment in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Find relief from nighttime breathing difficulties with our specialized treatment solutions. Our experts at CARE Hospitals, HITEC City provide comprehensive care for breathing problems during sleep.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Find relief from nighttime breathing difficulties with our specialized treatment solutions. Our maxillofacial surgeons in Gachibowli provide comprehensive care for breathing problems during sleep.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg"><div class="gna-plate w-full h-full" role="img" aria-label="Treatment for breathing problems during sleep"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Treatment for breathing problems during sleep</p></div></div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
     <section class="py-section-gap bg-surface-container-low">

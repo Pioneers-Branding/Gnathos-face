@@ -1,6 +1,6 @@
 <?php
 $path_prefix = '';
-$page_title = 'Book an Appointment | Maxillofacial Surgeon in Gachibowli, Hyderabad';
+$page_title = 'Book a Maxillofacial Surgeon in Gachibowli | Gnathos Facial';
 $page_description = 'Book a consultation with Dr. Suresh P.L. or Dr. Navatha Mortha at Gnathos Facial, Gachibowli, Hyderabad. Call +91 90006 66476, WhatsApp, or request a call back.';
 $canonical_url = 'https://gnathosface.com/book-appointment';
 $page_type = 'ContactPage';

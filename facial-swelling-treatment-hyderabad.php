@@ -9,7 +9,7 @@ $page_faqs = [
     ['q' => 'What causes facial swelling?', 'a' => 'Facial swelling can be caused by dental infections, salivary gland problems, cysts, tumors, cellulitis, trauma, allergic reactions, or post-surgical complications. Proper diagnosis is essential for effective treatment.'],
     ['q' => 'When should I seek urgent care for facial swelling?', 'a' => 'Seek immediate care if facial swelling is rapidly increasing, accompanied by fever, difficulty breathing or swallowing, severe pain, or if it occurs after dental treatment or trauma.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Swelling Treatment.';
+$cta_heading = 'Get a specialist opinion on facial swelling treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -18,12 +18,12 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Facial Swelling Treatment in Hyderabad</h1>
-<p class="text-lg text-on-surface-variant mb-8">Facial swelling can result from various conditions and requires expert evaluation. Our specialists at CARE Hospitals, HITEC City provide accurate diagnosis and effective treatment for all causes of facial swelling.</p>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Face Swelling Doctor in Hyderabad</h1>
+<p class="text-lg text-on-surface-variant mb-8">Facial swelling can result from various conditions and requires specialist evaluation. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective treatment for all causes of facial swelling.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>
-<div>
-<div class="gna-plate w-full rounded-xl aspect-[4/3]" role="img" aria-label="Facial swelling treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Facial swelling treatment</p></div>
+<div class="hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

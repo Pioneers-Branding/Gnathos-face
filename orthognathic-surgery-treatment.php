@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'What are the risks and complications of orthognathic surgery?', 'a' => 'Like any major surgery, orthognathic procedures carry some risks. These include temporary or permanent numbness of the lips and chin (particularly with mandibular surgery), bleeding, infection, jaw joint issues, and the possibility of requiring revision surgery. However, serious complications are rare when performed by experienced surgeons. Our practice uses advanced techniques and thorough pre-operative planning to minimize risks. We discuss all potential complications during your consultation and provide detailed post-operative instructions.'],
     ['q' => 'How long before I can return to work or normal activities?', 'a' => 'Initial recovery varies by individual and the type of surgery. Most patients can return to desk work or light activities within 3-4 weeks. Full return to strenuous exercise and normal diet typically takes 2-3 months. The final aesthetic and functional results continue to improve over 6-12 months as swelling resolves and orthodontic treatment completes. We provide detailed return-to-activity guidelines based on your specific procedure and healing progress.'],
 ];
-$cta_heading = 'Get a specialist opinion on orthognathic Surgery for a Balanced, Functional Smile.';
+$cta_heading = 'Get a specialist opinion on orthognathic surgery for a balanced, functional smile.';
 $cta_topic = 'Jaw misalignment (orthognathic surgery)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -24,11 +24,9 @@ include $path_prefix . 'header.php';
         <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Advanced Jaw Surgery in Hyderabad</span>
-                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">
-                    Orthognathic Surgery for a Balanced, Functional Smile
-                </h1>
+                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Orthognathic Treatment in Hyderabad: Steps &amp; Recovery</h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Transform your bite, facial symmetry, and quality of life with precision orthognathic surgery. Our expert maxillofacial surgeons at CARE Hospitals, HITEC City, deliver life-changing results using advanced 3D planning technology.
+                    Transform your bite, facial symmetry, and quality of life with precision orthognathic surgery. Our maxillofacial surgeons in Gachibowli, deliver life-changing results using advanced 3D planning technology.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">

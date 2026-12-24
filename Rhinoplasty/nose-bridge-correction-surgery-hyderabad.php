@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Bridge Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Nose bridge correction surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer bridge augmentation and reduction for facial harmony.';
+$page_description = 'Bridge too high, low or uneven? How reduction and grafting work, and how to judge what suits your face. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nose-bridge-correction-surgery-hyderabad';
 $page_about = 'Nose Bridge Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nose Bridge Correction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will bridge correction change how my nose looks from the front?', 'a' => 'Yes, bridge correction affects both profile and front view. Augmentation makes the bridge more visible and defined from the front. Good surgical planning ensures the front view appears natural and harmonious with your other features.'],
     ['q' => 'How long do bridge correction results last?', 'a' => 'Surgical bridge correction provides permanent results. Cartilage grafts integrate with your tissues and last a lifetime. Recovery follows the standard rhinoplasty timeline with final results visible after 12-18 months.'],
 ];
-$cta_heading = 'Get a specialist opinion on nose Bridge Correction Surgery.';
+$cta_heading = 'Get a specialist opinion on nose bridge correction surgery.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -33,7 +33,7 @@ include $path_prefix . 'header.php';
                     Nose Bridge Correction Surgery in Hyderabad
                 </h1>
                 <p class="text-xl md:text-2xl text-white/80 mb-8 max-w-3xl mx-auto">
-                    Achieve Balanced Facial Harmony. Expert Bridge Correction at CARE Hospitals, HITEC City for a Defined, Natural Profile.
+                    Achieve Balanced Facial Harmony. Expert Bridge Correction in Gachibowli, Hyderabad for a Defined, Natural Profile.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#treatment" class="bg-white text-care-blue px-8 py-4 rounded-full font-semibold hover:bg-warm-deep transition text-lg">

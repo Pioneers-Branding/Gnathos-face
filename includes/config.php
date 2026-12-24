@@ -16,6 +16,10 @@ const GNA_EMAIL      = 'gnathosface@gmail.com';
 const GNA_ADDRESS    = 'Cabin No. 214, Regency Prime, Jayabheri Pine Valley, Gachibowli, Hyderabad 500032, Telangana';
 const GNA_FORM_ENDPOINT = 'https://app.formester.com/forms/O0tc1x4O7/submissions';
 const GNA_CONSENT_VERSION = '2026-11-23';
+// Date the surgeons last medically reviewed the treatment / condition pages ("Medically reviewed by … · <month year>"
+// and schema lastReviewed). Change it ONLY after an actual review — never just because the year changed.
+// Next annual review due: November 2027. Blog posts carry their own 'updated' date in each post file.
+const GNA_PAGES_REVIEWED = '2026-11-23';
 // Grievance Officer under the DPDP Act, 2023 (confirmed by the practice, Nov 2026).
 const GNA_GRIEVANCE_NAME  = 'Dr. Suresh P.L., Grievance Officer, Gnathos Facial';
 const GNA_GRIEVANCE_EMAIL = 'gnathosface@gmail.com';
@@ -27,10 +31,17 @@ const GNA_GEO_LAT    = 17.4304;
 const GNA_GEO_LNG    = 78.3722;
 // Neighbourhoods within easy reach of the Gachibowli clinic (used on location pages and in schema areaServed)
 const GNA_NEARBY = ['Gachibowli', 'HITEC City', 'Kondapur', 'Madhapur', 'Financial District', 'Nanakramguda', 'Manikonda', 'Kokapet', 'Narsingi', 'Raidurg', 'Serilingampally', 'Miyapur', 'Kukatpally', 'Jubilee Hills', 'Banjara Hills'];
+// Referral towns patients regularly travel from (used on the out-of-town patients page)
+const GNA_REGIONAL = ['Warangal', 'Karimnagar', 'Nizamabad', 'Mahbubnagar', 'Vijayawada', 'Guntur', 'Visakhapatnam'];
+
+// ── Payment & insurance: ONE source for every page (homepage, footer, cost page) ──
+const GNA_INSURERS = ['Star Health', 'ICICI Lombard', 'HDFC ERGO', 'New India Assurance'];
+const GNA_EMI_TEXT = 'No-cost EMI through Bajaj Finserv and HDFC for procedures above ₹50,000, subject to eligibility.';
 
 $GNA_DOCTORS = [
     'suresh' => [
         'id'    => GNA_SITE_URL . '/#dr-suresh',
+        'url'   => '/dr-suresh-pl',
         'name'  => 'Dr. Suresh P.L.',
         'short' => 'Dr. Suresh',
         'creds' => 'MDS, Oral & Maxillofacial Surgery',
@@ -42,6 +53,7 @@ $GNA_DOCTORS = [
     ],
     'navatha' => [
         'id'    => GNA_SITE_URL . '/#dr-navatha',
+        'url'   => '/dr-navatha-mortha',
         'name'  => 'Dr. Navatha Mortha',
         'short' => 'Dr. Navatha',
         'creds' => 'MDS, Oral & Maxillofacial Surgery',
@@ -110,8 +122,45 @@ function gna_physician_schema() {
         'memberOf' => array_map(fn($m) => ['@type' => 'Organization', 'name' => $m], $d['memberOf']),
         'hospitalAffiliation' => ['@type' => 'Hospital', 'name' => 'CARE Hospitals, HITEC City, Hyderabad'],
         'sameAs' => $d['sameAs'],
-        'url' => GNA_SITE_URL . '/#doctors',
+        'url' => GNA_SITE_URL . $d['url'],
     ], array_values($GNA_DOCTORS));
+}
+
+/**
+ * Hero side panel for treatment / symptom pages (replaces the old decorative "plate"):
+ * who you will see, where, when — and three ways to get in touch. Hidden on phones,
+ * where the sticky action bar already offers Call / WhatsApp / Book.
+ */
+function gna_hero_panel() {
+    global $GNA_DOCTORS, $page_about;
+    $topic = trim(gna_plain($page_about ?? ''));
+    $wa = gna_wa('Hello Gnathos team, I would like to ask about ' . ($topic !== '' ? strtolower($topic) : 'a consultation') . '.');
+    ?>
+    <aside class="gna-hero-panel w-full max-w-[440px] lg:ml-auto bg-white border gna-rule rounded-md p-6 md:p-7 shadow-[0_18px_40px_-28px_rgba(14,42,71,.45)]" aria-label="Speak to a surgeon">
+      <p class="gna-eyebrow text-steel mb-4">Speak to a maxillofacial surgeon</p>
+      <ul class="space-y-3 mb-5">
+        <?php foreach ($GNA_DOCTORS as $d): ?>
+        <li class="flex items-center gap-3">
+          <img src="<?= $d['photo'] ?>" alt="" width="44" height="44" loading="lazy" decoding="async" class="w-11 h-11 rounded-full object-cover border gna-rule shrink-0" style="object-position:center 20%"/>
+          <span class="leading-tight"><a href="<?= $d['url'] ?>" class="font-semibold text-navy text-[15px] hover:text-steel"><?= gna_e($d['name']) ?></a><span class="block text-[12.5px] text-slate"><?= gna_e($d['creds']) ?></span></span>
+        </li>
+        <?php endforeach; ?>
+      </ul>
+      <dl class="text-[13px] leading-[1.55] text-navy border-t gna-rule pt-4 mb-5 space-y-1.5">
+        <div class="flex gap-3"><dt class="text-slate w-20 shrink-0">Clinic</dt><dd>Regency Prime, Gachibowli</dd></div>
+        <div class="flex gap-3"><dt class="text-slate w-20 shrink-0">Hours</dt><dd>Mon–Thu 8–5 · Fri 8–1</dd></div>
+        <div class="flex gap-3"><dt class="text-slate w-20 shrink-0">Surgery</dt><dd>NABH-accredited partner hospitals</dd></div>
+      </dl>
+      <div class="grid grid-cols-1 gap-2">
+        <a href="/book-appointment" class="gna-btn gna-btn-primary w-full" data-gna-track="book">Book consultation</a>
+        <div class="grid grid-cols-2 gap-2">
+          <a href="<?= gna_e($wa) ?>" target="_blank" rel="noopener" class="gna-btn gna-btn-whatsapp w-full !px-3">WhatsApp</a>
+          <a href="tel:<?= GNA_PHONE ?>" class="gna-btn gna-btn-outline w-full !px-3" data-gna-track="call">Call</a>
+        </div>
+      </div>
+      <p class="text-[12px] text-slate mt-4 leading-[1.5]">Cashless insurance and EMI options available. <a href="/cost-and-insurance" class="underline underline-offset-2">Cost &amp; insurance</a></p>
+    </aside>
+    <?php
 }
 
 /** HTML-escape. */
@@ -183,7 +232,7 @@ function gna_article_schema(array $p) {
         'datePublished' => $p['published'], 'dateModified' => $p['updated'] ?? $p['published'],
         'inLanguage' => 'en-IN', 'articleSection' => $p['category'] ?? 'Patient guide',
         'image' => GNA_SITE_URL . '/asset/og-gnathos-facial.jpg',
-        'author' => ['@type' => 'Physician', '@id' => $a['id'], 'name' => $a['name'], 'url' => GNA_SITE_URL . '/#doctors'],
+        'author' => ['@type' => 'Physician', '@id' => $a['id'], 'name' => $a['name'], 'url' => GNA_SITE_URL . $a['url']],
         'reviewedBy' => ['@type' => 'Physician', '@id' => $r['id'], 'name' => $r['name']],
         'publisher' => ['@id' => GNA_SITE_URL . '/#clinic'],
     ];

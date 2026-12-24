@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Crooked Nose Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Crooked nose treatment in Hyderabad. Dr. Suresh P.L. offers septorhinoplasty and nasal alignment surgery at CARE Hospitals.';
+$page_description = 'Nose bent since birth or after an injury? How septorhinoplasty addresses both the shape and the breathing. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/crooked-nose-treatment-hyderabad';
 $page_about = 'Crooked Nose Treatment';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Crooked Nose Treatment', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can old traumatic nose injuries still be treated?', 'a' => 'Yes. Even old nasal injuries that caused deviation can be effectively treated with septorhinoplasty. The key is assessing the current structure and planning corrections to achieve proper alignment. Years of breathing difficulty or cosmetic concerns can be addressed.'],
     ['q' => 'Will my nose stay straight permanently after treatment?', 'a' => 'With proper surgical technique and adequate healing time, the corrected nose maintains its new position long-term. Cartilage reinforcement during surgery helps prevent recurrence of deviation. Your surgeon will discuss techniques used to ensure lasting results.'],
 ];
-$cta_heading = 'Get a specialist opinion on crooked Nose Treatment.';
+$cta_heading = 'Get a specialist opinion on crooked nose treatment.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -24,16 +24,14 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Rhinoplasty Specialists in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Crooked Nose Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Restore facial balance and improve breathing with expert crooked nose treatment at CARE Hospitals, HITEC City. Dr. Suresh P.L. combines cosmetic correction with functional improvement for comprehensive nasal treatment.
+                        Restore facial balance and improve breathing with specialist crooked nose treatment in Gachibowli, Hyderabad. Dr. Suresh P.L. combines cosmetic correction with functional improvement for comprehensive nasal treatment.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Crooked nose treatment consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Crooked nose treatment consultation</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Difficulty Breathing Through Nose Treatment in Hyderabad';
-$page_description = 'Difficulty breathing through nose treatment in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer septoplasty and turbinate reduction for.';
+$page_description = 'Blocked nose or trouble breathing through it? Causes, septoplasty and turbinate reduction in Hyderabad. See maxillofacial surgeons in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/difficulty-breathing-through-nose-treatment-hyderabad';
 $page_about = 'Difficulty Breathing Through Nose Treatment';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Difficulty Breathing Through Nose Treatment', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will septoplasty change my nose appearance?', 'a' => 'Septoplasty alone focuses on internal structures and typically doesn\'t change external appearance. If you also want cosmetic changes, septoplasty can be combined with rhinoplasty in a septorhinoplasty.'],
     ['q' => 'How do I know if I need turbinate reduction?', 'a' => 'Enlarged turbinates often cause persistent congestion despite allergy treatment. Diagnosis via nasal endoscopy and CT scan determines if turbinate reduction would benefit your breathing.'],
 ];
-$cta_heading = 'Get a specialist opinion on difficulty Breathing Through Nose Treatment.';
+$cta_heading = 'Get a specialist opinion on difficulty breathing through nose treatment.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -33,7 +33,7 @@ include $path_prefix . 'header.php';
                     Difficulty Breathing Through Nose Treatment in Hyderabad
                 </h1>
                 <p class="text-xl md:text-2xl text-white/80 mb-8 max-w-3xl mx-auto">
-                    Expert Treatment for Nasal Obstruction. Restore Clear Breathing at CARE Hospitals, HITEC City with Advanced Surgical Techniques.
+                    Expert Treatment for Nasal Obstruction. Restore Clear Breathing in Gachibowli, Hyderabad with Advanced Surgical Techniques.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#treatment" class="bg-white text-care-blue px-8 py-4 rounded-full font-semibold hover:bg-warm-deep transition text-lg">

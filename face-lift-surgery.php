@@ -14,7 +14,7 @@ $page_faqs = [
     ['q' => 'When can I return to work and normal activities after face lift surgery?', 'a' => 'Most patients return to desk work within 2-3 weeks after face lift surgery. Light activities can resume after the first week, and more strenuous exercise after 4-6 weeks. The final results develop over 3-6 months, with full recovery typically complete by 6 months. We\'ll provide detailed guidance throughout your recovery journey.'],
     ['q' => 'Can face lift surgery be combined with other procedures?', 'a' => 'Yes, face lift surgery is often combined with complementary procedures for comprehensive rejuvenation. Common combinations include neck lift, eyelid surgery (blepharoplasty), brow lift, rhinoplasty, or facial fat grafting. Combining procedures can be more cost-effective and requires only one recovery period. We\'ll discuss all options during your consultation.'],
 ];
-$cta_heading = 'Get a specialist opinion on face Lift Surgery in Hyderabad for Natural-Looking Rejuvenation.';
+$cta_heading = 'Get a specialist opinion on face lift surgery in Hyderabad for natural-looking rejuvenation.';
 $cta_topic = 'Cosmetic facial procedure';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';

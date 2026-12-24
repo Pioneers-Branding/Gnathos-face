@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Defect Reconstruction Surgery in Hyderabad';
-$page_description = 'Facial defect reconstruction surgery in Hyderabad at CARE Hospitals. Our maxillofacial surgeons restore form and function for tumor resection, trauma, and.';
+$page_description = 'Repair of facial defects after tumour removal, trauma or birth anomalies in Hyderabad, using grafts and flaps. Consult our surgeons in Gachibowli.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/facial-defect-reconstruction-surgery-hyderabad';
 $page_about = 'Facial Defect Reconstruction Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Facial Defect Reconstruction Surgery', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will I have numbness after the surgery?', 'a' => 'Numbness in the reconstructed area is common because nerves are often affected by the original defect or its removal. Some nerve function may return over time, but complete return of sensation is not always possible. The degree of numbness varies based on the extent of the defect and reconstruction.'],
     ['q' => 'Is facial defect reconstruction covered by insurance?', 'a' => 'Reconstruction performed in conjunction with tumor removal (oncologic reconstruction) is typically covered by health insurance. Purely cosmetic procedures may not be covered. Our administrative team will help you understand your coverage and navigate the insurance process.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Defect Reconstruction Surgery.';
+$cta_heading = 'Get a specialist opinion on facial defect reconstruction surgery.';
 $cta_topic = 'Reconstruction / skin grafts';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -35,11 +35,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Facial defect reconstruction surgery performed by expert maxillofacial surgeons"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Facial defect reconstruction surgery performed by expert maxillofacial surgeons</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

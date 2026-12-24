@@ -365,9 +365,10 @@ require_once __DIR__ . '/includes/blog-registry.php';
         </div>
         <div class="p-7 md:p-8">
           <div class="gna-eyebrow text-[var(--steel)] mb-2">Consultant · Surgeon I</div>
-          <h3 class="gna-serif text-[32px] leading-[1.1] text-[var(--navy)] mb-3">Dr. Suresh P.L.</h3>
+          <h3 class="gna-serif text-[32px] leading-[1.1] text-[var(--navy)] mb-3"><a href="/dr-suresh-pl" class="hover:text-[var(--steel)]">Dr. Suresh P.L.</a></h3>
           <p class="text-[12px] gna-eyebrow text-[var(--slate)] mb-4">MDS · Oral &amp; Maxillofacial Surgery · 20+ years</p>
           <p class="text-[14px] leading-[1.65] text-[var(--slate)] mb-6">Founder of Gnathos. Hyderabad-based maxillofacial surgeon specialising in TMJ disorders, orthognathic surgery, and complex facial trauma. Operates at CARE Hospitals, HITEC City.</p>
+          <a href="/dr-suresh-pl" class="inline-block mb-5 text-[12.5px] font-semibold text-[var(--steel)] underline underline-offset-2">View Dr. Suresh's profile →</a>
           <div class="flex flex-wrap gap-2 text-[11px]">
             <span class="px-2.5 py-1 border gna-rule rounded-full text-[var(--slate)]">TMJ</span>
             <span class="px-2.5 py-1 border gna-rule rounded-full text-[var(--slate)]">Orthognathics</span>
@@ -384,9 +385,10 @@ require_once __DIR__ . '/includes/blog-registry.php';
         </div>
         <div class="p-7 md:p-8">
           <div class="gna-eyebrow text-[var(--steel)] mb-2">Consultant · Surgeon II</div>
-          <h3 class="gna-serif text-[32px] leading-[1.1] text-[var(--navy)] mb-3">Dr. Navatha Mortha</h3>
+          <h3 class="gna-serif text-[32px] leading-[1.1] text-[var(--navy)] mb-3"><a href="/dr-navatha-mortha" class="hover:text-[var(--steel)]">Dr. Navatha Mortha</a></h3>
           <p class="text-[12px] gna-eyebrow text-[var(--slate)] mb-4">MDS · Oral &amp; Maxillofacial Surgery · 15+ years</p>
           <p class="text-[14px] leading-[1.65] text-[var(--slate)] mb-6">Hyderabad-based senior consultant in orthognathic surgery and TMJ arthroscopy. Leads the practice's minimally-invasive joint work and reconstructive rhinoplasty at CARE Hospitals, HITEC City.</p>
+          <a href="/dr-navatha-mortha" class="inline-block mb-5 text-[12.5px] font-semibold text-[var(--steel)] underline underline-offset-2">View Dr. Navatha's profile →</a>
           <div class="flex flex-wrap gap-2 text-[11px]">
             <span class="px-2.5 py-1 border gna-rule rounded-full text-[var(--slate)]">TMJ Arthroscopy</span>
             <span class="px-2.5 py-1 border gna-rule rounded-full text-[var(--slate)]">Orthognathics</span>
@@ -411,12 +413,13 @@ require_once __DIR__ . '/includes/blog-registry.php';
       <div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-6 text-[14px]">
         <div class="border-l-2 border-[var(--steel)] pl-4">
           <p class="font-semibold text-white mb-1">Cashless Insurance</p>
-          <p class="text-white/70 leading-[1.55]">Star Health · ICICI Lombard · HDFC ERGO · New India Assurance</p>
+          <p class="text-white/70 leading-[1.55]"><?= gna_e(implode(' · ', GNA_INSURERS)) ?></p>
         </div>
         <div class="border-l-2 border-[var(--steel)] pl-4">
           <p class="font-semibold text-white mb-1">No-Cost EMI</p>
           <p class="text-white/70 leading-[1.55]">Bajaj Finserv · HDFC — for procedures above ₹50,000</p>
         </div>
+        <p class="sm:col-span-2 text-[13px] text-white/70"><a href="/cost-and-insurance" class="underline underline-offset-2 text-white">What affects cost, what insurance covers and how to get a written estimate →</a></p>
       </div>
     </div>
   </div>

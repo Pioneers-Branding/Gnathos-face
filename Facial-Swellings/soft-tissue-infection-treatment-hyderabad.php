@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'How is a deep space infection different from cellulitis?', 'a' => 'Cellulitis affects the superficial skin layers and is treated with antibiotics alone. A deep space infection involves the anatomical spaces between facial muscles and fascia — it can trap pus in locations unreachable by oral antibiotics alone. Space infections often require surgical drainage and carry higher risk of airway compromise. CT imaging is typically needed to assess their full extent.'],
     ['q' => 'Can facial cellulitis become life-threatening?', 'a' => 'Yes — while mild cellulitis is manageable as an outpatient, untreated or inadequately treated facial cellulitis can spread to involve deep spaces (causing airway obstruction), spread to the orbit (causing vision loss), or enter the bloodstream causing sepsis. Our surgeons at CARE Hospitals admit moderate-severe cases for IV antibiotics and monitoring.'],
 ];
-$cta_heading = 'Get a specialist opinion on soft Tissue Infection of the Face.';
+$cta_heading = 'Get a specialist opinion on soft tissue infection of the face.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -21,7 +21,7 @@ include $path_prefix . 'header.php';
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Emergency Facial Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Soft Tissue Infection of the Face: Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Facial soft tissue infections — from simple cellulitis to rapidly destructive necrotizing infections — require prompt diagnosis and aggressive treatment. Our oral and maxillofacial surgeons at CARE Hospitals, HITEC City provide emergency-level care for all severity levels.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Facial soft tissue infections — from simple cellulitis to rapidly destructive necrotizing infections — require prompt diagnosis and aggressive treatment. Our oral and maxillofacial surgeons in Gachibowli, Hyderabad provide emergency-level care for all severity levels.</p>
 <a href="tel:+919000666476" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Get Emergency Treatment</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

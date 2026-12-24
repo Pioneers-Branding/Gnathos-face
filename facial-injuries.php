@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Can old facial injuries that healed poorly be corrected?', 'a' => 'Yes, many post-traumatic deformities can be improved with secondary reconstruction. Options include re-osteotomy for malunited fractures, bone grafting for contour defects, and scar revision. Your surgeon will assess the specific deformities and discuss realistic expectations for functional and cosmetic improvement.'],
     ['q' => 'Does insurance cover facial trauma surgery?', 'a' => 'Most facial trauma treatment is covered under health insurance when the injury is documented and treatment is deemed medically necessary. Our billing team works closely with patients and insurers to maximize coverage. We can provide documentation and assistance with insurance communications as needed.'],
 ];
-$cta_heading = 'Get a specialist opinion on facial Injury & Trauma Treatment.';
+$cta_heading = 'Get a specialist opinion on facial injury & trauma treatment.';
 $cta_topic = 'Facial injury or fracture';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,9 +23,9 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Emergency & Specialized Care in Hyderabad</span>
-<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Injury & Trauma Treatment</h1>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Injury &amp; Fracture Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                        Expert management of facial fractures, soft tissue injuries, and traumatic conditions with precision reconstruction from Dr. Suresh P.L. at CARE Hospitals, HITEC City, Hyderabad.
+                        Specialist management of facial fractures, soft tissue injuries, and traumatic conditions with precision reconstruction from Dr. Suresh P.L. in Gachibowli, Hyderabad, Hyderabad.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">

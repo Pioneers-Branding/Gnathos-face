@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nasal Deformity Correction in Hyderabad | Gnathos Facial';
-$page_description = 'Nasal deformity correction in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer advanced reconstruction for congenital and acquired.';
+$page_description = 'Nasal deformity from birth, injury or past surgery: how structure and breathing are assessed and rebuilt. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nasal-deformity-correction-hyderabad';
 $page_about = 'Nasal Deformity Correction';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nasal Deformity Correction', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'Will nasal deformity correction improve breathing?', 'a' => 'Yes, deformity correction addresses both aesthetic concerns and functional issues. We simultaneously correct structural problems that affect breathing while improving appearance.'],
     ['q' => 'How long does recovery take for deformity correction?', 'a' => 'Initial recovery takes 2-3 weeks with splint and bandaging. Full healing and final results may take 12-18 months as tissues remodel. Complex cases may require staged procedures.'],
 ];
-$cta_heading = 'Get a specialist opinion on nasal Deformity Correction.';
+$cta_heading = 'Get a specialist opinion on nasal deformity correction.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -33,7 +33,7 @@ include $path_prefix . 'header.php';
                     Nasal Deformity Correction in Hyderabad
                 </h1>
                 <p class="text-xl md:text-2xl text-white/80 mb-8 max-w-3xl mx-auto">
-                    Restore Form and Function. Expert Correction of Congenital and Acquired Nasal Deformities at CARE Hospitals, HITEC City.
+                    Restore Form and Function. Expert Correction of Congenital and Acquired Nasal Deformities in Gachibowli, Hyderabad.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#treatment" class="bg-white text-care-blue px-8 py-4 rounded-full font-semibold hover:bg-warm-deep transition text-lg">

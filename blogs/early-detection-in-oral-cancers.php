@@ -56,7 +56,7 @@ India carries one of the heaviest burdens of oral cancer in the world. It accoun
 The disease is most often diagnosed between the ages of 40 and 65, but younger adults are increasingly affected. Most cases are linked to tobacco use, which makes the disease, in a very real sense, preventable.
 </p>
 <p>
-The tragedy is that most patients still present at an advanced stage, when surgery is extensive and survival is poor. Early detection offers a way out of this pattern. A lesion caught at stage I can be treated with a small operation and excellent outcomes.
+The tragedy is that most patients still present at an advanced stage, when surgery is extensive and survival is poor. Early detection offers a way out of this pattern. A lesion caught at stage I can be treated with a smaller operation, with a much better outlook than advanced disease.
 </p>
 <h2 id="risk-factors">Risk Factors You Should Know</h2>
 <p>

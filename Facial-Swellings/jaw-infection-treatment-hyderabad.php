@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Infection Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Jaw infection treatment in Hyderabad at CARE Hospitals. Our oral surgeons treat jaw osteomyelitis, spreading dental infections, and bone infections with IV.';
+$page_description = 'Jaw pain with swelling, pus or fever? How tooth-related and bone infections are diagnosed, drained and treated. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Facial-Swellings/jaw-infection-treatment-hyderabad';
 $page_about = 'Jaw Infection Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial swelling', '/facial-swelling-treatment'], ['Jaw Infection Treatment', null]];
@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'How long does jaw infection treatment take?', 'a' => 'Jaw infections, especially osteomyelitis, require prolonged treatment — typically 6-8 weeks of IV antibiotics followed by several months of oral antibiotics. Surgical treatment may be needed for dead bone removal.'],
     ['q' => 'What are the signs my jaw infection is spreading?', 'a' => 'Signs of spreading include increasing pain despite antibiotics, fever and chills, spreading swelling toward the eye or neck, numbness of the lip or chin, and difficulty opening the mouth. Seek immediate care if these occur.'],
 ];
-$cta_heading = 'Get a specialist opinion on jaw Infection Treatment.';
+$cta_heading = 'Get a specialist opinion on jaw infection treatment.';
 $cta_topic = 'Cyst, tumour or facial swelling';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -20,8 +20,8 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Expert Jaw Infection Treatment in Hyderabad</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Jaw infections — including osteomyelitis and spreading dental bone infections — require aggressive treatment. Our oral and maxillofacial surgeons at CARE Hospitals, HITEC City provide expert care for all jaw bone infections.</p>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Jaw Infection Treatment in Hyderabad</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Jaw infections — including osteomyelitis and spreading dental bone infections — require aggressive treatment. Our oral and maxillofacial surgeons in Gachibowli, Hyderabad provide specialist care for all jaw bone infections.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>
 <div class="md:col-span-6 relative mt-12 md:mt-0">

@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'How much does rhinoplasty cost in Hyderabad?', 'a' => 'Rhinoplasty costs vary based on the complexity of the procedure, surgeon experience, and facility used. During your consultation, we provide a detailed breakdown of all costs including surgeon fees, anesthesia, facility charges, and any preparatory imaging. We believe in complete transparency regarding pricing so there are no surprises.'],
     ['q' => 'Is rhinoplasty painful?', 'a' => 'Most patients report minimal discomfort after rhinoplasty, describing it more as pressure or congestion rather than pain. Any discomfort is effectively managed with prescribed pain medications during the first few days. The splint and packing (if used) are removed before significant discomfort develops, making the recovery quite tolerable for most patients.'],
 ];
-$cta_heading = 'Get a specialist opinion on rhinoplasty Surgery for Facial Harmony & Function.';
+$cta_heading = 'Get a specialist opinion on rhinoplasty surgery for facial harmony & function.';
 $cta_topic = 'Nose shape or breathing (rhinoplasty)';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -24,9 +24,7 @@ include $path_prefix . 'header.php';
         <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Facial Plastic Surgery in Hyderabad</span>
-                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">
-                    Rhinoplasty Surgery for Facial Harmony & Function
-                </h1>
+                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Nasal Deformity &amp; Breathing Surgery in Hyderabad</h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
                     Transform your appearance and breathing with expert rhinoplasty at Gnathos Facial. Our maxillofacial surgeons combine aesthetic precision with functional expertise to deliver natural-looking results that complement your facial features.
                 </p>
@@ -39,11 +37,9 @@ include $path_prefix . 'header.php';
                     </a>
                 </div>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                    <div class="gna-plate w-full h-full" role="img" aria-label="Rhinoplasty consultation"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Rhinoplasty consultation</p></div>
-                </div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
 

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Difficulty Breathing During Sleep Treatment in Hyderabad';
-$page_description = 'Difficulty breathing during sleep treatment in Hyderabad at CARE Hospitals. Solutions for nighttime breathing difficulties by specialist Dr. Suresh P.L.';
+$page_description = 'Trouble breathing at night has many causes. Learn when to suspect sleep apnea and which tests and treatments follow. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/OSA/difficulty-breathing-during-sleep-hyderabad';
 $page_about = 'Difficulty Breathing During Sleep Treatment';
 $breadcrumbs = [['Home', '/'], ['Sleep apnea', '/obstructive-sleep-apnea'], ['Difficulty Breathing During Sleep Treatment', null]];
@@ -12,7 +12,7 @@ $page_faqs = [
     ['q' => 'What treatments are available?', 'a' => 'Treatments range from CPAP therapy, oral appliances, and nasal treatments to surgical procedures like tonsillectomy or airway reconstruction.'],
     ['q' => 'Will insurance cover treatment?', 'a' => 'Coverage varies by insurance. If diagnosed as medically necessary, many treatments are covered. Our billing team can help verify coverage.'],
 ];
-$cta_heading = 'Get a specialist opinion on difficulty Breathing During Sleep Treatment.';
+$cta_heading = 'Get a specialist opinion on difficulty breathing during sleep treatment.';
 $cta_topic = 'Snoring / sleep apnea';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -23,12 +23,12 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Difficulty Breathing During Sleep Treatment in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Find relief from nighttime breathing difficulties. Our specialists at CARE Hospitals, HITEC City offer comprehensive diagnosis and effective treatment for breathing problems during sleep.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Find relief from nighttime breathing difficulties. Our maxillofacial surgeons in Gachibowli offer comprehensive diagnosis and effective treatment for breathing problems during sleep.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
-            <div class="md:col-span-6 relative mt-12 md:mt-0">
-                <div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg"><div class="gna-plate w-full h-full" role="img" aria-label="Treatment for difficulty breathing during sleep"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Treatment for difficulty breathing during sleep</p></div></div>
-            </div>
+            <div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
+</div>
         </div>
     </section>
     <section class="py-section-gap bg-surface-container-low">

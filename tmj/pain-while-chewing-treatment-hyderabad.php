@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Pain While Chewing Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Pain while chewing treatment in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers advanced treatment for jaw pain when eating, TMJ pain, and.';
+$page_description = 'Pain while chewing or eating? Joint, muscle and dental causes and how they are treated in Hyderabad. Book a TMJ assessment at our Gachibowli clinic.';
 $canonical_url = 'https://gnathosface.com/tmj/pain-while-chewing-treatment-hyderabad';
 $page_about = 'Pain While Chewing Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Pain While Chewing Treatment', null]];
@@ -13,7 +13,7 @@ $page_faqs = [
     ['q' => 'How effective is physical therapy for chewing pain?', 'a' => 'Physical therapy is often highly effective for chewing pain. Treatment includes jaw exercises to improve mobility and strength, manual therapy to reduce muscle tension, and relaxation techniques. Most patients experience significant pain reduction within 4-8 weeks.'],
     ['q' => 'How long does it take to recover from chewing pain?', 'a' => 'Recovery varies depending on the cause and treatment. With conservative management, most patients see improvement within 2-4 weeks. Following surgical intervention like arthroscopy, initial recovery takes 1-2 weeks with full benefits appearing over 3-6 months.'],
 ];
-$cta_heading = 'Get a specialist opinion on pain While Chewing Treatment.';
+$cta_heading = 'Get a specialist opinion on pain while chewing treatment.';
 $cta_topic = 'TMJ disorder / jaw pain or clicking';
 include $path_prefix . 'header-include.php';
 include $path_prefix . 'header.php';
@@ -26,7 +26,7 @@ include $path_prefix . 'header.php';
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Pain While Chewing Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
-                    Eat comfortably again with expert treatment for jaw pain while chewing at CARE Hospitals, HITEC City. Dr. Suresh P.L. and our team offer comprehensive solutions for chewing difficulties and TMJ-related pain.
+                    Eat comfortably again with specialist treatment for jaw pain while chewing in Gachibowli, Hyderabad. Dr. Suresh P.L. and our team offer comprehensive solutions for chewing difficulties and TMJ-related pain.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4">
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">
@@ -34,10 +34,8 @@ include $path_prefix . 'header.php';
                         </a>
 </div>
 </div>
-<div class="md:col-span-6 relative mt-12 md:mt-0">
-<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-<div class="gna-plate w-full h-full" role="img" aria-label="Patient consultation for pain while chewing treatment"><p class="gna-plate-eyebrow">Gnathos Facial · Hyderabad</p><p class="gna-plate-title">Patient consultation for pain while chewing treatment</p></div>
-</div>
+<div class="md:col-span-6 hidden md:flex md:justify-end">
+<?php gna_hero_panel(); ?>
 </div>
 </div>
 </section>
@@ -247,7 +245,7 @@ include $path_prefix . 'header.php';
 </li>
 <li>
 <h4 class="font-semibold text-primary mb-2">Open Joint Surgery</h4>
-<p class="text-on-surface-variant text-sm">For severe cases where joint repair or replacement is needed for lasting relief.</p>
+<p class="text-on-surface-variant text-sm">For severe cases where joint repair or replacement is needed.</p>
 </li>
 </ul>
 </div>
