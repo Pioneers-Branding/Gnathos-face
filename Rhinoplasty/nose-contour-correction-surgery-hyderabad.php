@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Contour Correction Surgery in Hyderabad';
-$page_description = 'Nose contour correction surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer precise dorsal contouring for smooth, defined nasal.';
+$page_description = 'Dips, bumps or irregular edges along the nose? How contour is smoothed with reshaping or small grafts. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nose-contour-correction-surgery-hyderabad';
 $page_about = 'Nose Contour Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nose Contour Correction Surgery', null]];

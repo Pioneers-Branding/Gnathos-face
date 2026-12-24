@@ -25,7 +25,7 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">
-                    Expert Orthognathic Surgery in Hyderabad
+                    Orthognathic Surgery in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
                     Transform your bite, facial harmony, and quality of life with precision corrective jaw surgery. Our maxillofacial surgeons in Gachibowli combine surgical expertise with advanced 3D planning for predictable outcomes.

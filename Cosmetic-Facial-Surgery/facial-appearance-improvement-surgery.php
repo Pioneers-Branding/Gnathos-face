@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Appearance Improvement Surgery in Hyderabad';
-$page_description = 'Facial appearance improvement surgery in Hyderabad. Dr. Suresh P.L. at CARE Hospitals offers comprehensive facial enhancement for boosted.';
+$page_description = 'Unsure which facial procedure you need? Compare surgical and non-surgical options, realistic results and risks. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/facial-appearance-improvement-surgery';
 $page_about = 'Facial Appearance Improvement Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Facial Appearance Improvement Surgery', null]];

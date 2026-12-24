@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Revision Rhinoplasty Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Revision rhinoplasty surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer corrective surgery for failed rhinoplasty outcomes.';
+$page_description = 'Unhappy with an earlier nose surgery? Why to wait about a year, why it is more complex, and when grafts are needed. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/revision-rhinoplasty-surgery-hyderabad';
 $page_about = 'Revision Rhinoplasty Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Revision Rhinoplasty Surgery', null]];

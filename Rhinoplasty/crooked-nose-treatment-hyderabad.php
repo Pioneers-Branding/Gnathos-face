@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Crooked Nose Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Crooked nose treatment in Hyderabad. Dr. Suresh P.L. offers septorhinoplasty and nasal alignment surgery at CARE Hospitals.';
+$page_description = 'Nose bent since birth or after an injury? How septorhinoplasty addresses both the shape and the breathing. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/crooked-nose-treatment-hyderabad';
 $page_about = 'Crooked Nose Treatment';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Crooked Nose Treatment', null]];

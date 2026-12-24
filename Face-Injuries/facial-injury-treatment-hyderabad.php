@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Injury Doctor in Hyderabad | Gnathos Facial';
-$page_description = 'Facial injury treatment in Hyderabad at CARE Hospitals. Treatment for facial cuts, soft tissue injuries, and trauma care by Dr. Suresh P.L.';
+$page_description = 'First aid, warning signs and treatment for facial injuries, from simple cuts to fractures that need surgery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/facial-injury-treatment-hyderabad';
 $page_about = 'Facial Injury Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Facial Injury Treatment', null]];

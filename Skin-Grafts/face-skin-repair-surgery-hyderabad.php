@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Face Skin Repair Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Face skin repair surgery in Hyderabad at CARE Hospitals. Advanced wound repair, tissue reconstruction, and scar management by Dr. Suresh P.L.';
+$page_description = 'Damaged or missing facial skin? When direct closure, a graft or a flap is used, and how each one heals. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/face-skin-repair-surgery-hyderabad';
 $page_about = 'Face Skin Repair Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Face Skin Repair Surgery', null]];

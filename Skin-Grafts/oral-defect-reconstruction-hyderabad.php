@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Oral Defect Reconstruction in Hyderabad | Gnathos Facial';
-$page_description = 'Oral defect reconstruction in Hyderabad at CARE Hospitals. Our maxillofacial surgeons restore oral structures after tumor removal, trauma, and congenital.';
+$page_description = 'After mouth tumour surgery or injury, grafts and flaps can help restore eating and speech. How it is planned. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/oral-defect-reconstruction-hyderabad';
 $page_about = 'Oral Defect Reconstruction';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Oral Defect Reconstruction', null]];

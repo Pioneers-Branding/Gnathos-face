@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Swollen Cheek Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Swollen cheek diagnosis and treatment in Hyderabad at CARE Hospitals. Our oral surgeons treat cheek swelling from dental infections, salivary gland disorders.';
+$page_description = 'Woken up with a swollen cheek? What it could be, what to avoid at home, and when you need to be seen the same day. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Facial-Swellings/swollen-cheek-treatment-hyderabad';
 $page_about = 'Swollen Cheek';
 $breadcrumbs = [['Home', '/'], ['Facial swelling', '/facial-swelling-treatment'], ['Swollen Cheek', null]];

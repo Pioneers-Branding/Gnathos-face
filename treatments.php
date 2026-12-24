@@ -40,7 +40,7 @@ $gna_treatments = [
 <section class="border-b gna-rule">
   <div class="max-w-[1280px] mx-auto px-4 md:px-8 pt-8 md:pt-12 pb-12 md:pb-16 max-w-4xl">
     <p class="gna-eyebrow text-steel mb-4">Treatments</p>
-    <h1 class="gna-serif gna-h2-lg text-navy mb-5">Maxillofacial treatments, explained clearly.</h1>
+    <h1 class="gna-serif gna-h2-lg text-navy mb-5">Maxillofacial treatments in Hyderabad</h1>
     <p class="text-[16px] leading-[1.7] text-slate">Every treatment page covers who it's for, how it's done, recovery and risks. Surgery is always one option among several — your surgeon will explain the alternatives, including not operating. Looking for a symptom instead? <a href="/conditions" class="text-steel underline underline-offset-2">Browse conditions</a>.</p>
   </div>
 </section>

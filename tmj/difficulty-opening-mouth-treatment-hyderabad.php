@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Difficulty Opening Mouth Treatment in Hyderabad';
-$page_description = 'Treatment for difficulty opening mouth in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers advanced treatment for limited mouth opening.';
+$page_description = 'Hard to open your mouth wide? Muscle, joint and infection causes, how opening is measured, and what helps. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/difficulty-opening-mouth-treatment-hyderabad';
 $page_about = 'Difficulty Opening Mouth Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Difficulty Opening Mouth Treatment', null]];

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Uneven Face Correction Treatment in Hyderabad';
-$page_description = 'Uneven face correction treatment in Hyderabad. Dr. Suresh P.L. provides advanced surgical solutions for facial asymmetry at CARE Hospitals.';
+$page_description = 'Uneven face from teeth, jaw growth, muscle or injury? Find the cause first, then compare the treatment options. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/uneven-face-correction-treatment';
 $page_about = 'Uneven Face Correction Treatment';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Uneven Face Correction Treatment', null]];

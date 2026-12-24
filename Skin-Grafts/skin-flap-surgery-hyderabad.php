@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Skin Flap Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Skin flap surgery in Hyderabad at CARE Hospitals. Our maxillofacial surgeons specialize in local, regional, and free flap reconstruction techniques.';
+$page_description = 'Local, regional and free flaps explained: why a flap may be chosen over a graft, risks, and aftercare. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/skin-flap-surgery-hyderabad';
 $page_about = 'Skin Flap Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Skin Flap Surgery', null]];

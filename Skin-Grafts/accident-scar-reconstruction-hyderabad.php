@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Accident Scar Reconstruction in Hyderabad | Gnathos Facial';
-$page_description = 'Accident scar reconstruction in Hyderabad at CARE Hospitals. Post-trauma facial reconstruction, scar revision surgery, and tissue repair by Dr.';
+$page_description = 'Scar on the face after an accident? When to start treatment, and how revision, grafts and scar care compare. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/accident-scar-reconstruction-hyderabad';
 $page_about = 'Accident Scar Reconstruction';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Accident Scar Reconstruction', null]];

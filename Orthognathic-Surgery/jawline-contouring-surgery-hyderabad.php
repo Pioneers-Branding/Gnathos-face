@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jawline Contouring Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Jawline contouring surgery in Hyderabad. Dr. Suresh P.L. provides facial jawline reshaping at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Contouring the jaw angle and lower border: who is suitable, how it differs from bite surgery, and the risks. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/jawline-contouring-surgery-hyderabad';
 $page_about = 'Jawline Contouring Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Jawline Contouring Surgery', null]];

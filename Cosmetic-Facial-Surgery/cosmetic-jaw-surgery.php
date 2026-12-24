@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Cosmetic Jaw Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Cosmetic jaw surgery in Hyderabad. Dr. Suresh P.L. at CARE Hospitals offers aesthetic jaw enhancement for improved facial harmony, definition.';
+$page_description = 'How cosmetic jaw surgery changes the lower face, who it suits, how the bite is protected, and what recovery is like. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/cosmetic-jaw-surgery';
 $page_about = 'Cosmetic Jaw Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Cosmetic Jaw Surgery', null]];

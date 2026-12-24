@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'TMJ Jaw Pain Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'TMJ jaw pain treatment in Hyderabad. Dr. Suresh P.L. provides TMJ surgery at CARE Hospitals. Book a consultation in Gachibowli: +91 90006 66476.';
+$page_description = 'Jaw joint pain with a bite problem? How the two are assessed together, and why non-surgical care comes first. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/tmj-jaw-pain-treatment-hyderabad';
 $page_about = 'TMJ Jaw Pain Treatment';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['TMJ Jaw Pain Treatment', null]];

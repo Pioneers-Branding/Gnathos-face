@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Injury Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Nose injury treatment in Hyderabad at CARE Hospitals. Treatment for nasal fractures, nose trauma, and septal injuries by Dr. Suresh P.L.';
+$page_description = 'Swollen, bleeding or crooked nose after a knock? When to be seen, the warning signs, and when it needs resetting. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/nose-injury-treatment-hyderabad';
 $page_about = 'Nose Injury Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Nose Injury Treatment', null]];

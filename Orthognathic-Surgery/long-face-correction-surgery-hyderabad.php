@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Long Face Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Long face correction surgery in Hyderabad. Dr. Suresh P.L. provides facial height reduction at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Gummy smile, lips that do not meet or a long lower face? How upper jaw surgery can reduce facial height. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/long-face-correction-surgery-hyderabad';
 $page_about = 'Long Face Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Long Face Correction Surgery', null]];

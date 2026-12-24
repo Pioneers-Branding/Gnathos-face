@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Discomfort Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Treatment for jaw discomfort in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers diagnosis and treatment for mild to severe jaw discomfort.';
+$page_description = 'Aching or tired jaw by the end of the day? Clenching and joint causes, self-care steps, and treatment options. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/jaw-discomfort-treatment-hyderabad';
 $page_about = 'Jaw Discomfort Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Jaw Discomfort Treatment', null]];

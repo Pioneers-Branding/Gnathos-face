@@ -1,6 +1,6 @@
 <?php
 $path_prefix = '';
-$page_title = 'Dr. Navatha Mortha – Maxillofacial Surgeon, Hyderabad | Gnathos';
+$page_title = 'Dr. Navatha Mortha: Maxillofacial Surgeon in Hyderabad';
 $page_description = 'Dr. Navatha Mortha, MDS: consultant oral and maxillofacial surgeon in Gachibowli, Hyderabad, for TMJ arthroscopy, jaw surgery and nasal reconstruction.';
 $page_about = 'Oral and maxillofacial surgery';
 $gna_doc_key = 'navatha';

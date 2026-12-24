@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Burn Scar Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Burn scar treatment in Hyderabad at CARE Hospitals. Advanced burn reconstruction surgery, scar revision, and therapy by Dr. Suresh P.L.';
+$page_description = 'Burn scar options from silicone and injections to surgery, and what can realistically improve over time. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/burn-scar-treatment-hyderabad';
 $page_about = 'Burn Scar Treatment';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Burn Scar Treatment', null]];

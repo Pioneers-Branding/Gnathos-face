@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '';
 $page_title = 'Cheek Swelling Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Cheek swelling treatment in Hyderabad. Dr. Suresh P.L. provides diagnosis and treatment for swollen cheeks at CARE Hospitals.';
+$page_description = 'See a maxillofacial surgeon for a swollen cheek: how the cause is confirmed, and when drainage or surgery helps. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/cheek-swelling-treatment-hyderabad';
 $page_about = 'Cheek Swelling Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial swelling', '/facial-swelling-treatment'], ['Cheek Swelling Treatment', null]];
@@ -18,7 +18,7 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Cheek Swelling Treatment in Hyderabad</h1>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Cheek Swelling Treatment in Hyderabad</h1>
 <p class="text-lg text-on-surface-variant mb-8">Cheek swelling can result from dental issues, infections, or salivary gland problems. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective treatment for all causes of cheek swelling.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>

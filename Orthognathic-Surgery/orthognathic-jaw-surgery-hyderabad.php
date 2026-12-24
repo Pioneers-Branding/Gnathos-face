@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Orthognathic Jaw Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Orthognathic jaw surgery in Hyderabad. Dr. Suresh P.L. provides corrective jaw surgery at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'What orthognathic surgery corrects, how long the whole process takes, and what to ask before you decide. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/orthognathic-jaw-surgery-hyderabad';
 $page_about = 'Orthognathic Jaw Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Orthognathic Jaw Surgery', null]];

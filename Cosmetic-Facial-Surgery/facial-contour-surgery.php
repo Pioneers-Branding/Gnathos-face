@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Contour Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Facial contour surgery in Hyderabad. Dr. Suresh P.L. offers advanced jawline, cheek, and chin contouring at CARE Hospitals for naturally.';
+$page_description = 'Jawline, cheek and chin contouring explained: what each procedure changes, hidden incisions, swelling and healing. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/facial-contour-surgery';
 $page_about = 'Facial Contour Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Facial Contour Surgery', null]];

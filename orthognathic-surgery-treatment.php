@@ -24,9 +24,7 @@ include $path_prefix . 'header.php';
         <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Advanced Jaw Surgery in Hyderabad</span>
-                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">
-                    Orthognathic Surgery for a Balanced, Functional Smile
-                </h1>
+                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Orthognathic Treatment in Hyderabad: Steps &amp; Recovery</h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
                     Transform your bite, facial symmetry, and quality of life with precision orthognathic surgery. Our maxillofacial surgeons in Gachibowli, deliver life-changing results using advanced 3D planning technology.
                 </p>

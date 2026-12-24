@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Swollen Cheek Causes & Treatment in Hyderabad | Gnathos';
-$page_description = 'Cheek swelling treatment in Hyderabad at CARE Hospitals. Dr. Suresh P.L. provides diagnosis and treatment for swollen cheek from infections, dental problems.';
+$page_description = 'Swollen cheek from a tooth, salivary gland or injury? Learn the common causes, warning signs and treatment. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Facial-Swellings/cheek-swelling-treatment-hyderabad';
 $page_about = 'Cheek Swelling Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial swelling', '/facial-swelling-treatment'], ['Cheek Swelling Treatment', null]];
@@ -19,7 +19,7 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Expert Cheek Swelling Treatment in Hyderabad</h1>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Cheek Swelling: Causes &amp; Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Cheek swelling can result from dental infections, trauma, or salivary gland disorders. Our oral and maxillofacial surgeons in Gachibowli, Hyderabad provide precise diagnosis and effective treatment.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Evaluation</a>
 </div>

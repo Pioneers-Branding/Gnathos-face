@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Profile Correction in Hyderabad | Gnathos Facial';
-$page_description = 'Facial profile correction in Hyderabad. Dr. Suresh P.L. provides genioplasty and profile balancing surgery at CARE Hospitals for harmonious.';
+$page_description = 'Weak chin or prominent nose in profile? See how genioplasty and profile planning work, with risks and recovery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/facial-profile-correction';
 $page_about = 'Facial Profile Correction';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Facial Profile Correction', null]];

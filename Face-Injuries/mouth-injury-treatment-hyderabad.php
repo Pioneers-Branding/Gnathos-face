@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Mouth Injury Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Mouth injury treatment in Hyderabad at CARE Hospitals. Lip injuries, tongue injuries, and intraoral trauma care by Dr. Suresh P.L. Call +91 90006 66476 to book.';
+$page_description = 'Cut lip, bitten tongue or knocked-out tooth? What to do straight away and when a mouth injury needs a surgeon. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/mouth-injury-treatment-hyderabad';
 $page_about = 'Mouth Injury Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Mouth Injury Treatment', null]];

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Face Fracture Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Face fracture treatment in Hyderabad at CARE Hospitals. Treatment for facial bone fractures, cheek fractures, and orbital fractures by Dr. Suresh P.L.';
+$page_description = 'Signs of a fracture in the cheek, eye socket, nose or jaw, when surgery is needed, and how recovery usually goes. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/face-fracture-treatment-hyderabad';
 $page_about = 'Face Fracture Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Face Fracture Treatment', null]];

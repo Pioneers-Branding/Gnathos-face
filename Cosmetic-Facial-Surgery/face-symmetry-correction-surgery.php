@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Face Symmetry Correction Surgery in Hyderabad';
-$page_description = 'Face symmetry correction surgery in Hyderabad. Dr. Suresh P.L. provides advanced surgical solutions for facial asymmetry at CARE Hospitals.';
+$page_description = 'One side of the face looks different? See how 3D scans find the cause and which surgical options can help. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/face-symmetry-correction-surgery';
 $page_about = 'Face Symmetry Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Face Symmetry Correction Surgery', null]];

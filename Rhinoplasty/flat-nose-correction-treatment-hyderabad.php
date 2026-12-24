@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Flat Nose Correction Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Flat nose correction treatment in Hyderabad. Dr. Suresh P.L. performs nasal bridge augmentation at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Low nasal bridge? Compare cartilage grafts, implants and fillers for raising it, with the limits of each. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/flat-nose-correction-treatment-hyderabad';
 $page_about = 'Flat Nose Correction Treatment';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Flat Nose Correction Treatment', null]];

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Chin and Jaw Correction Surgery in Hyderabad';
-$page_description = 'Chin and jaw correction surgery in Hyderabad. Dr. Suresh P.L. provides combined chin and jaw surgery at CARE Hospitals. Book a consultation.';
+$page_description = 'Why some patients need the chin and jaw corrected together, how both are planned, and what recovery is like. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/chin-jaw-correction-surgery-hyderabad';
 $page_about = 'Chin and Jaw Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Chin and Jaw Correction Surgery', null]];

@@ -13,7 +13,7 @@ require_once __DIR__ . '/includes/catalog.php';
   <div class="max-w-[1280px] mx-auto px-4 md:px-8 pt-8 md:pt-12 pb-12 md:pb-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
     <div class="lg:col-span-8">
       <p class="gna-eyebrow text-steel mb-4">Conditions we treat</p>
-      <h1 class="gna-serif gna-h2-lg text-navy mb-5">Start with the problem you're experiencing.</h1>
+      <h1 class="gna-serif gna-h2-lg text-navy mb-5">Oral &amp; maxillofacial conditions we treat in Hyderabad</h1>
       <p class="text-[16px] leading-[1.7] text-slate max-w-2xl">Each condition below links to a detailed guide and to specific symptoms. If you're not sure which applies to you, book a consultation — that's what it's for.</p>
     </div>
     <nav class="lg:col-span-4 flex flex-wrap gap-2" aria-label="Jump to a condition">

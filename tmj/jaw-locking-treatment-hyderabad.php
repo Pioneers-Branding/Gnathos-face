@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Locking Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Treatment for jaw locking in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers treatment for locked jaw, jaw getting stuck, and TMJ locking.';
+$page_description = 'Jaw stuck open or closed? What to do now, why the disc or joint catches, and how repeat locking is treated. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/jaw-locking-treatment-hyderabad';
 $page_about = 'Jaw Locking Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Jaw Locking Treatment', null]];

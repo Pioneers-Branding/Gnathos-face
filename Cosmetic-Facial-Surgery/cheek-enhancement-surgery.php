@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Cheek Enhancement Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Cheek enhancement surgery in Hyderabad. Dr. Suresh P.L. at CARE Hospitals offers cheekbone augmentation, reduction, and reshaping for a more.';
+$page_description = 'Flat or over-prominent cheekbones? Compare implants, bone reshaping and fillers, with recovery and risks explained. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/cheek-enhancement-surgery';
 $page_about = 'Cheek Enhancement Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Cheek Enhancement Surgery', null]];

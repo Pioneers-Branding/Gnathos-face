@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Can\'t Open Your Mouth Fully? Treatment in Hyderabad';
-$page_description = 'Trismus and mouth opening problem treatment in Hyderabad by Dr. Suresh P.L. at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Fewer than three fingers fit between your teeth? Possible reasons, simple checks, and treatment for tight opening. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/mouth-opening-problem-treatment';
 $page_about = 'Trismus Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Trismus Treatment', null]];
@@ -24,7 +24,7 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Trismus Treatment in Hyderabad</h1>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Can’t Open Your Mouth Fully? Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
                         Regain normal jaw function and eat comfortably again. Our maxillofacial surgeons in Gachibowli offer advanced treatment for mouth opening problems and trismus using modern surgical and rehabilitation techniques.
                     </p>

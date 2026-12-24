@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Abscess Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Facial abscess treatment in Hyderabad at CARE Hospitals. Our oral surgeons surgically drain facial abscesses and treat abscess-related infections with IV.';
+$page_description = 'A painful, hot facial swelling may be an abscess. Why it often needs draining, and when to go to emergency. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Facial-Swellings/facial-abscess-treatment-hyderabad';
 $page_about = 'Facial Abscess Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial swelling', '/facial-swelling-treatment'], ['Facial Abscess Treatment', null]];
@@ -20,7 +20,7 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Expert Facial Abscess Treatment in Hyderabad</h1>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Facial Abscess Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">A facial abscess is a collection of pus under the facial skin or within facial tissues. Our oral and maxillofacial surgeons in Gachibowli, Hyderabad provide surgical drainage and treatment for all types of facial abscesses.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
 </div>

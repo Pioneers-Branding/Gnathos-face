@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '';
 $page_title = 'Lump Inside Cheek Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Lump inside cheek treatment in Hyderabad. Dr. Suresh P.L. provides diagnosis and surgical treatment for cheek lumps at CARE Hospitals.';
+$page_description = 'Lump inside your cheek? It may be a bite fibroma, mucocele or something else. When it should be tested. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/lump-inside-cheek-treatment-hyderabad';
 $page_about = 'Lump Inside Cheek Treatment';
 $breadcrumbs = [['Home', '/'], ['Cysts & tumours', '/cyst-and-tumors-treatment'], ['Lump Inside Cheek Treatment', null]];
@@ -18,7 +18,7 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Lump Inside Cheek Treatment in Hyderabad</h1>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Lump Inside Cheek Treatment in Hyderabad</h1>
 <p class="text-lg text-on-surface-variant mb-8">A lump inside the cheek can result from various conditions and requires specialist evaluation. Our maxillofacial surgeons in Gachibowli provide accurate diagnosis and effective treatment for all types of cheek lumps.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Sleep Apnea Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Sleep apnea treatment in Hyderabad at CARE Hospitals. Comprehensive surgical and non-surgical solutions for obstructive sleep apnea by Dr. Suresh P.L.';
+$page_description = 'From weight and sleep position to CPAP, oral appliances and surgery: compare the treatments for sleep apnea. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/OSA/sleep-apnea-treatment-hyderabad';
 $page_about = 'Sleep Apnea Treatment';
 $breadcrumbs = [['Home', '/'], ['Sleep apnea', '/obstructive-sleep-apnea'], ['Sleep Apnea Treatment', null]];
@@ -173,7 +173,7 @@ include $path_prefix . 'header.php';
                     </div>
                     <ul class="space-y-6">
                         <li><h4 class="font-semibold text-primary mb-2">Uvulopalatopharyngoplasty (UPPP)</h4><p class="text-on-surface-variant text-sm">Removal of excess throat tissue to widen the airway.</p></li>
-                        <li><h4 class="font-semibold text-primary mb-2">Maxillomandibular Advancement (MMA)</h4><p class="text-on-surface-variant text-sm">Bony advancement of jaws to enlarge the airway for permanent resolution.</p></li>
+                        <li><h4 class="font-semibold text-primary mb-2">Maxillomandibular Advancement (MMA)</h4><p class="text-on-surface-variant text-sm">Bony advancement of jaws to enlarge the airway in selected patients.</p></li>
                         <li><h4 class="font-semibold text-primary mb-2">Hypoglossal Nerve Stimulation</h4><p class="text-on-surface-variant text-sm">Implantable device that stimulates tongue muscles to keep airway open.</p></li>
                     </ul>
                 </div>

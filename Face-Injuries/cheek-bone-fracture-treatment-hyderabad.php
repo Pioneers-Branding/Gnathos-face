@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Cheek Bone Fracture Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Cheek bone fracture treatment in Hyderabad at CARE Hospitals. Zygomatic fracture repair surgery by Dr. Suresh P.L. Call +91 90006 66476 to book.';
+$page_description = 'Flattened cheek, numbness or double vision after an injury? How cheekbone fractures are diagnosed and repaired. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/cheek-bone-fracture-treatment-hyderabad';
 $page_about = 'Cheek Bone Fracture Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Cheek Bone Fracture Treatment', null]];

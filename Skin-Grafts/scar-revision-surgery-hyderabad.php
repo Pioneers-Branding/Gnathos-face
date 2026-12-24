@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Scar Revision Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Scar revision surgery in Hyderabad at CARE Hospitals. Our maxillofacial surgeons improve the appearance of facial scars through advanced surgical techniques.';
+$page_description = 'Can a facial scar be made less visible? When revision is worthwhile, how long to wait, and what it cannot do. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/scar-revision-surgery-hyderabad';
 $page_about = 'Scar Revision Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Scar Revision Surgery', null]];

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Pain While Talking Jaw Treatment in Hyderabad';
-$page_description = 'Treatment for pain while talking jaw in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers diagnosis and treatment for jaw pain during speaking.';
+$page_description = 'Jaw hurts after long calls or meetings? Muscle strain and joint causes, what to rest, and treatment options. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/pain-while-talking-jaw-treatment-hyderabad';
 $page_about = 'Pain While Talking Jaw Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Pain While Talking Jaw Treatment', null]];
@@ -24,7 +24,7 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Expert Care in Hyderabad</span>
-<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Pain While Talking Jaw Treatment in Hyderabad</h1>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Jaw Pain While Talking: Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
                     Jaw pain when talking? Specialist diagnosis and treatment in Gachibowli, Hyderabad. Dr. Suresh P.L. offers treatment options for jaw discomfort during speaking.
                 </p>

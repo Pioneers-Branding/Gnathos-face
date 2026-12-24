@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Deformity Correction Surgery in Hyderabad';
-$page_description = 'Facial deformity correction surgery in Hyderabad. Dr. Suresh P.L. at CARE Hospitals offers advanced reconstruction for congenital and acquired.';
+$page_description = 'Surgery for facial differences present from birth or after injury: assessment, staged planning and recovery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/facial-deformity-correction-surgery';
 $page_about = 'Facial Deformity Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Facial Deformity Correction Surgery', null]];

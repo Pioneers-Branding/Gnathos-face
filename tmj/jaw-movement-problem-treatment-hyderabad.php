@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Movement Problem Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Treatment for jaw movement problems in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers diagnosis and treatment for restricted jaw movement.';
+$page_description = 'Jaw moves to one side, catches or feels restricted? How movement is assessed, and which treatments may help. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/jaw-movement-problem-treatment-hyderabad';
 $page_about = 'Jaw Movement Problem Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Jaw Movement Problem Treatment', null]];

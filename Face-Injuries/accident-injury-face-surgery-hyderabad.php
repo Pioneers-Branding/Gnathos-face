@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Accident Injury Face Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Accident injury face surgery in Hyderabad at CARE Hospitals. Post-accident facial reconstruction and injury repair by Dr. Suresh P.L. Book a consultation.';
+$page_description = 'Face injured in a road accident? What happens first, which scans are needed, and how fractures and cuts are repaired. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/accident-injury-face-surgery-hyderabad';
 $page_about = 'Accident Injury Face Surgery';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Accident Injury Face Surgery', null]];

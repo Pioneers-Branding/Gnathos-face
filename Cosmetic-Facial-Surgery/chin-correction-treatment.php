@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Chin Correction Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Chin correction treatment in Hyderabad. Dr. Suresh P.L. at CARE Hospitals offers advanced chin reshaping for improved facial balance.';
+$page_description = 'Small, long or off-centre chin? See when fillers, an implant or a sliding genioplasty is suitable and how each heals. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/chin-correction-treatment';
 $page_about = 'Chin Correction Treatment';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Chin Correction Treatment', null]];

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Trauma Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Facial trauma treatment in Hyderabad at CARE Hospitals. Comprehensive care for facial injuries, fractures, and soft tissue damage by Dr. Suresh P.L.';
+$page_description = 'How facial trauma is treated step by step: airway and bleeding first, then scans, fracture repair and follow-up. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/facial-trauma-treatment-hyderabad';
 $page_about = 'Facial Trauma Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Facial Trauma Treatment', null]];

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Alignment Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Jaw alignment surgery in Hyderabad at CARE Hospitals. Correct misaligned jaws and restore proper bite function with advanced orthognathic surgical techniques.';
+$page_description = 'How misaligned jaws are moved and fixed in a new position, why braces come first, and how long healing takes. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/jaw-alignment-surgery-hyderabad';
 $page_about = 'Jaw Alignment Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Jaw Alignment Surgery', null]];

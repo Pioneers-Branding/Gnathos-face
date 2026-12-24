@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Misaligned Jaw Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Misaligned jaw treatment in Hyderabad. Dr. Suresh P.L. provides surgical correction of jaw alignment issues at CARE Hospitals.';
+$page_description = 'Signs of a misaligned jaw, problems it can cause, and how braces, splints and surgery are chosen. Consult a maxillofacial surgeon in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/misaligned-jaw-treatment-hyderabad';
 $page_about = 'Misaligned Jaw Treatment';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Misaligned Jaw Treatment', null]];

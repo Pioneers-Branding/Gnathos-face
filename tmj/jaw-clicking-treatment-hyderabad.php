@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Clicking Sound Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Jaw clicking sound treatment in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers advanced diagnosis and treatment for clicking jaw, popping.';
+$page_description = 'Does your jaw click when you eat or yawn? When it is harmless, when it needs care, and how it is treated. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/jaw-clicking-treatment-hyderabad';
 $page_about = 'Jaw Clicking Sound Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Jaw Clicking Sound Treatment', null]];

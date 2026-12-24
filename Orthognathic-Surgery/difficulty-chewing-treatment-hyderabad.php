@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Difficulty Chewing Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Treatment for difficulty chewing due to jaw problems in Hyderabad. Dr. Suresh P.L. provides surgical correction at CARE Hospitals.';
+$page_description = 'Hard to bite or chew because your teeth do not meet? How jaw position is assessed and what can be done about it. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/difficulty-chewing-treatment-hyderabad';
 $page_about = 'Difficulty Chewing Treatment';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Difficulty Chewing Treatment', null]];

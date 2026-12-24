@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Overbite Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Overbite treatment in Hyderabad. Dr. Suresh P.L. provides surgical and orthodontic correction of severe overbite at CARE Hospitals.';
+$page_description = 'Deep or protruding bite? When aligners or braces can fix an overbite, and when the lower jaw needs surgery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/overbite-treatment-hyderabad';
 $page_about = 'Overbite Treatment';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Overbite Treatment', null]];

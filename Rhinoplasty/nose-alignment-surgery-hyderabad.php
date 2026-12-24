@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Alignment Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Nose alignment surgery in Hyderabad. Dr. Suresh P.L. performs nasal realignment procedures at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Surgery to straighten the nose: what makes it crooked, how bone and septum are realigned, and healing time. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nose-alignment-surgery-hyderabad';
 $page_about = 'Nose Alignment Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nose Alignment Surgery', null]];

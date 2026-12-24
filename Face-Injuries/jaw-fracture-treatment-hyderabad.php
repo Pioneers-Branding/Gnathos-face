@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Fracture Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Jaw fracture treatment in Hyderabad at CARE Hospitals. Treatment for mandibular fractures, jaw surgery, and trauma care by Dr. Suresh P.L.';
+$page_description = 'Jaw fracture care explained: X-ray or CT, fixing the bone with plates, protecting your bite, and eating safely after. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/jaw-fracture-treatment-hyderabad';
 $page_about = 'Jaw Fracture Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Jaw Fracture Treatment', null]];

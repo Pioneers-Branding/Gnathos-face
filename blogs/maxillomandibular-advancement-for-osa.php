@@ -141,7 +141,7 @@ Full bony union takes about six to eight weeks. By three months, most patients a
 MMA is the most successful surgical operation for OSA. In the published literature, success rates range from 85 to 95 percent when defined as an AHI below 10 and at least a 50 percent reduction from baseline.
 </p>
 <p>
-Survival rates (AHI below 5) are reported in roughly 40 to 60 percent of patients. AHI reductions of 60 to 90 percent are typical. These results are durable, with studies showing sustained improvement 10 years and beyond.
+Complete resolution rates (AHI below 5) are reported in roughly 40 to 60 percent of patients. AHI reductions of 60 to 90 percent are typical. These results are durable, with studies showing sustained improvement 10 years and beyond.
 </p>
 <p>
 Unlike CPAP, MMA works every night without a machine. Unlike oral appliances, it does not depend on nightly compliance. The airway enlargement is structural, not mechanical, which is why the effect persists over decades.

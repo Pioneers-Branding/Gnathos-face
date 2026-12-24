@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Growth Problem Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Jaw growth problem treatment in Hyderabad. Dr. Suresh P.L. provides surgical treatment at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Jaw growing too much, too little or unevenly? When to monitor, when to treat, and why timing matters. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/jaw-growth-problem-treatment-hyderabad';
 $page_about = 'Jaw Growth Problem Treatment';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Jaw Growth Problem Treatment', null]];

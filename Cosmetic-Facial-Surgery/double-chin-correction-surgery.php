@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Double Chin Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Double chin correction surgery in Hyderabad. Dr. Suresh P.L. offers chin liposuction and submental contouring at CARE Hospitals for a defined.';
+$page_description = 'Fullness under the chin can come from fat, loose skin or a small jaw. Learn which treatment suits each cause. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/double-chin-correction-surgery';
 $page_about = 'Double Chin Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Double Chin Correction Surgery', null]];

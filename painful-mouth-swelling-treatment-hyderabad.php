@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '';
 $page_title = 'Painful Mouth Swelling Treatment in Hyderabad';
-$page_description = 'Painful mouth swelling treatment in Hyderabad. Dr. Suresh P.L. provides diagnosis and relief for painful oral swelling at CARE Hospitals.';
+$page_description = 'Painful swelling in the mouth? Tooth, gum and gland causes, how to ease it safely, and when it is urgent. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/painful-mouth-swelling-treatment-hyderabad';
 $page_about = 'Painful Mouth Swelling Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial swelling', '/facial-swelling-treatment'], ['Painful Mouth Swelling Treatment', null]];
@@ -18,7 +18,7 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Painful Mouth Swelling Treatment in Hyderabad</h1>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Painful Mouth Swelling Treatment in Hyderabad</h1>
 <p class="text-lg text-on-surface-variant mb-8">Painful mouth swelling requires prompt evaluation. Our maxillofacial surgeons in Gachibowli provide rapid diagnosis and effective treatment to relieve your pain and address the underlying cause.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'CPAP Alternative Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'CPAP alternative surgery in Hyderabad at CARE Hospitals. Surgical solutions for sleep apnea when CPAP fails by Dr. Suresh P.L. Freedom from CPAP machines.';
+$page_description = 'Struggling with a CPAP machine? See what to try first, and when jaw or soft-tissue surgery may be considered. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/OSA/cpap-alternative-surgery-hyderabad';
 $page_about = 'CPAP Alternative Surgery';
 $breadcrumbs = [['Home', '/'], ['Sleep apnea', '/obstructive-sleep-apnea'], ['CPAP Alternative Surgery', null]];
@@ -23,7 +23,7 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">CPAP Alternative Surgery in Hyderabad</h1>
-                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Freedom from CPAP machines. Our maxillofacial surgeons in Gachibowli offer surgical alternatives that can permanently eliminate the need for CPAP therapy.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Struggling with CPAP? Our maxillofacial surgeons in Gachibowli can explain the alternatives, including surgery for suitable patients.</p>
                 <a href="/book-appointment" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded hover:bg-tertiary transition-colors duration-300 text-center">Book Consultation</a>
             </div>
             <div class="md:col-span-6 hidden md:flex md:justify-end">
@@ -35,13 +35,13 @@ include $path_prefix . 'header.php';
         <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
             <div class="text-center mb-16">
                 <h2 class="font-headline-md text-headline-md text-primary mb-4">Why Consider CPAP Alternatives?</h2>
-                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">For patients who cannot tolerate CPAP, surgery offers a permanent path to freedom from nightly device use.</p>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">For patients who cannot tolerate CPAP, surgery may be an option after a full assessment.</p>
             </div>
             <div class="grid md:grid-cols-4 gap-8">
                 <div class="text-center"><div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary mx-auto mb-4"><span class="material-symbols-outlined text-3xl">school</span></div><h3 class="font-headline-sm text-lg text-primary mb-2">Surgical Expertise</h3><p class="text-on-surface-variant text-sm">20+ years experience in sleep apnea surgery.</p></div>
-                <div class="text-center"><div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary mx-auto mb-4"><span class="material-symbols-outlined text-3xl">verified</span></div><h3 class="font-headline-sm text-lg text-primary mb-2">High Success Rate</h3><p class="text-on-surface-variant text-sm">MMA surgery has 85-90% survival rate.</p></div>
+                <div class="text-center"><div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary mx-auto mb-4"><span class="material-symbols-outlined text-3xl">verified</span></div><h3 class="font-headline-sm text-lg text-primary mb-2">Treatment Matched to You</h3><p class="text-on-surface-variant text-sm">MMA is among the most effective operations for selected patients.</p></div>
                 <div class="text-center"><div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary mx-auto mb-4"><span class="material-symbols-outlined text-3xl">local_hospital</span></div><h3 class="font-headline-sm text-lg text-primary mb-2">CARE Hospitals</h3><p class="text-on-surface-variant text-sm">Full surgical facilities.</p></div>
-                <div class="text-center"><div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary mx-auto mb-4"><span class="material-symbols-outlined text-3xl">self_improvement</span></div><h3 class="font-headline-sm text-lg text-primary mb-2">Freedom</h3><p class="text-on-surface-variant text-sm">Permanent relief from CPAP device.</p></div>
+                <div class="text-center"><div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary mx-auto mb-4"><span class="material-symbols-outlined text-3xl">self_improvement</span></div><h3 class="font-headline-sm text-lg text-primary mb-2">CPAP Alternatives</h3><p class="text-on-surface-variant text-sm">Options to discuss if you cannot tolerate CPAP.</p></div>
             </div>
         </div>
     </section>
@@ -52,7 +52,7 @@ include $path_prefix . 'header.php';
                 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Surgical options for patients who cannot tolerate or want to stop using CPAP therapy.</p>
             </div>
             <div class="grid md:grid-cols-2 gap-8">
-                <div class="bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-sm border border-surface-variant"><div class="flex items-center gap-4 mb-6 pb-6 border-b border-surface-variant"><div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary"><span class="material-symbols-outlined">medical_services</span></div><h3 class="font-headline-sm text-primary">MMA Surgery (Best Option)</h3></div><ul class="space-y-6"><li><h4 class="font-semibold text-primary mb-2">Maxillomandibular Advancement</h4><p class="text-on-surface-variant text-sm">Jaw advancement surgery that permanently enlarges airway.</p></li><li><h4 class="font-semibold text-primary mb-2">85-90% Success Rate</h4><p class="text-on-surface-variant text-sm">Often eliminates CPAP need completely.</p></li><li><h4 class="font-semibold text-primary mb-2">Permanent Solution</h4><p class="text-on-surface-variant text-sm">One-time surgery with lasting results.</p></li></ul></div>
+                <div class="bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-sm border border-surface-variant"><div class="flex items-center gap-4 mb-6 pb-6 border-b border-surface-variant"><div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary"><span class="material-symbols-outlined">medical_services</span></div><h3 class="font-headline-sm text-primary">MMA Surgery</h3></div><ul class="space-y-6"><li><h4 class="font-semibold text-primary mb-2">Maxillomandibular Advancement</h4><p class="text-on-surface-variant text-sm">Jaw advancement surgery that enlarges airway.</p></li><li><h4 class="font-semibold text-primary mb-2">Effective in Selected Patients</h4><p class="text-on-surface-variant text-sm">Some patients no longer need CPAP; a repeat sleep study confirms this.</p></li><li><h4 class="font-semibold text-primary mb-2">Long-Term Aim</h4><p class="text-on-surface-variant text-sm">Aims for long-term improvement; follow-up is still needed.</p></li></ul></div>
                 <div class="bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-sm border border-surface-variant"><div class="flex items-center gap-4 mb-6 pb-6 border-b border-surface-variant"><div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary"><span class="material-symbols-outlined">health_and_safety</span></div><h3 class="font-headline-sm text-primary">Soft Tissue Surgery</h3></div><ul class="space-y-6"><li><h4 class="font-semibold text-primary mb-2">UPPP</h4><p class="text-on-surface-variant text-sm">Removal of excess throat tissue.</p></li><li><h4 class="font-semibold text-primary mb-2">Tonsillectomy</h4><p class="text-on-surface-variant text-sm">Removal of enlarged tonsils.</p></li><li><h4 class="font-semibold text-primary mb-2">Variable Success</h4><p class="text-on-surface-variant text-sm">Success depends on proper patient selection.</p></li></ul></div>
             </div>
         </div>

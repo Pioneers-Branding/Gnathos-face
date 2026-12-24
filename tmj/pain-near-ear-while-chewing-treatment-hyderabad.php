@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Ear Pain When Chewing: TMJ Treatment in Hyderabad';
-$page_description = 'Treatment for pain near ear while chewing in Hyderabad at CARE Hospitals. Dr. Suresh P.L. Book a consultation in Gachibowli: +91 90006 66476.';
+$page_description = 'Ears checked and clear, but still sore when you chew? How TMJ-related ear pain is diagnosed and treated. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/pain-near-ear-while-chewing-treatment-hyderabad';
 $page_about = 'Pain Near Ear While Chewing Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Pain Near Ear While Chewing Treatment', null]];
@@ -24,7 +24,7 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Expert Care in Hyderabad</span>
-<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Pain Near Ear While Chewing Treatment in Hyderabad</h1>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Ear Pain When Chewing: TMJ Treatment in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
                     Experiencing pain near your ear when eating? This could be TMJ-related. Specialist diagnosis and treatment in Gachibowli, Hyderabad by Dr. Suresh P.L.
                 </p>

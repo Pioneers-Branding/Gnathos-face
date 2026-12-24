@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Lower Face Reshaping Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Lower face reshaping surgery in Hyderabad. Dr. Suresh P.L. at CARE Hospitals offers comprehensive lower face contouring for improved jawline.';
+$page_description = 'Reshaping the jaw angle, chin and lower face: who is suitable, how nerves are protected, and what to expect after. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/lower-face-reshaping-surgery';
 $page_about = 'Lower Face Reshaping Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Lower Face Reshaping Surgery', null]];

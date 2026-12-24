@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Broken Nose Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Broken nose treatment in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer emergency care and surgical correction for nasal fractures.';
+$page_description = 'Think your nose is broken? Signs to look for, when it is an emergency, and the time window for straightening it. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/broken-nose-treatment-hyderabad';
 $page_about = 'Broken Nose Treatment';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Broken Nose Treatment', null]];
@@ -33,7 +33,7 @@ include $path_prefix . 'header.php';
                     Broken Nose Treatment in Hyderabad
                 </h1>
                 <p class="text-xl md:text-2xl text-white/80 mb-8 max-w-3xl mx-auto">
-                    Expert Emergency Care for Nasal Fractures. Fast Treatment for Best Results in Gachibowli, Hyderabad.
+                    Prompt care for nasal fractures in Gachibowli, Hyderabad.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
                     <a href="#treatment" class="bg-white text-care-blue px-8 py-4 rounded-full font-semibold hover:bg-warm-deep transition text-lg">

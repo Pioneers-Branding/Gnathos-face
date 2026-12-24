@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '';
 $page_title = 'Oral Biopsy Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Oral biopsy surgery in Hyderabad. Dr. Suresh P.L. provides oral tissue biopsy at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Advised to have an oral biopsy? What happens, whether it hurts, how to care for the site, and getting results. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/oral-biopsy-surgery-hyderabad';
 $page_about = 'Oral Biopsy Surgery';
 $breadcrumbs = [['Home', '/'], ['Cysts & tumours', '/cyst-and-tumors-treatment'], ['Oral Biopsy Surgery', null]];
@@ -18,7 +18,7 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-4 md:px-12 grid md:grid-cols-2 gap-8 items-center">
 <div>
 <span class="text-secondary font-semibold uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Expert Oral Biopsy Surgery in Hyderabad</h1>
+<h1 class="text-4xl md:text-5xl text-primary font-bold mb-6">Oral Biopsy Surgery in Hyderabad</h1>
 <p class="text-lg text-on-surface-variant mb-8">An oral biopsy provides definitive diagnosis for suspicious lesions. Our maxillofacial surgeons in Gachibowli perform precise oral biopsy surgery with accurate histopathological analysis.</p>
 <a href="/book-appointment" class="bg-primary text-on-primary px-8 py-4 rounded hover:bg-tertiary">Book Consultation</a>
 </div>

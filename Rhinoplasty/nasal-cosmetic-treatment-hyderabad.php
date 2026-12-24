@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nasal Cosmetic Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Nasal cosmetic treatment in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer non-surgical nose reshaping with dermal fillers for profile.';
+$page_description = 'Can fillers reshape a nose without surgery? What they can do, how long they last, and the safety risks to know. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nasal-cosmetic-treatment-hyderabad';
 $page_about = 'Nasal Cosmetic Treatment';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nasal Cosmetic Treatment', null]];

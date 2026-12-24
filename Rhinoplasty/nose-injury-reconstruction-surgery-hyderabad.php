@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Injury Reconstruction Surgery in Hyderabad';
-$page_description = 'Nose injury reconstruction surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer advanced trauma reconstruction for nose injuries.';
+$page_description = 'Nose changed shape after an old injury? When reconstruction is possible, how grafts are used, and recovery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nose-injury-reconstruction-surgery-hyderabad';
 $page_about = 'Nose Injury Reconstruction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nose Injury Reconstruction Surgery', null]];

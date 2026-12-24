@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Bone Fracture Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Facial bone fracture treatment in Hyderabad at CARE Hospitals. Treatment for all facial bone fractures by Dr. Suresh P.L. Call +91 90006 66476 to book.';
+$page_description = 'Which facial bone is broken, does it need plates, and how long will it heal? CT assessment and treatment explained. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/facial-bone-fracture-treatment-hyderabad';
 $page_about = 'Facial Bone Fracture Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Facial Bone Fracture Treatment', null]];

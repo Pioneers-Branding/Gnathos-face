@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Bone Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Jaw bone surgery in Hyderabad. Dr. Suresh P.L. provides orthognathic bone surgery at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'What jaw bone surgery involves, from planning cuts and plates to numbness, diet and returning to work. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/jaw-bone-surgery-hyderabad';
 $page_about = 'Jaw Bone Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Jaw Bone Surgery', null]];

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Inflammation Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Treatment for jaw inflammation in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers diagnosis and treatment for TMJ inflammation, jaw.';
+$page_description = 'Tender, warm or swollen jaw joint? How TMJ inflammation is diagnosed and settled, usually without surgery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/jaw-inflammation-treatment-hyderabad';
 $page_about = 'Jaw Inflammation Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Jaw Inflammation Treatment', null]];

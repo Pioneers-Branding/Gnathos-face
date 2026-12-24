@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Repositioning Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Jaw repositioning surgery in Hyderabad. Dr. Suresh P.L. provides surgical jaw repositioning at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Moving the upper jaw, lower jaw or both: how the new position is decided, held in place and checked as it heals. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/jaw-repositioning-surgery-hyderabad';
 $page_about = 'Jaw Repositioning Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Jaw Repositioning Surgery', null]];

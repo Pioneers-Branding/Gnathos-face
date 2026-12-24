@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Profile Correction Surgery in Hyderabad';
-$page_description = 'Nose profile correction surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer dorsal hump reduction for a smoother profile.';
+$page_description = 'How the bridge, tip and chin affect your side view, and what profile surgery on the nose can realistically do. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nose-profile-correction-surgery-hyderabad';
 $page_about = 'Nose Profile Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nose Profile Correction Surgery', null]];

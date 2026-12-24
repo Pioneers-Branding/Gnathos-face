@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Bridge Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Nose bridge correction surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer bridge augmentation and reduction for facial harmony.';
+$page_description = 'Bridge too high, low or uneven? How reduction and grafting work, and how to judge what suits your face. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nose-bridge-correction-surgery-hyderabad';
 $page_about = 'Nose Bridge Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nose Bridge Correction Surgery', null]];

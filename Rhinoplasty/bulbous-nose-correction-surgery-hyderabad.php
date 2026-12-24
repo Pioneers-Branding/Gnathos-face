@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Bulbous Nose Correction Surgery in Hyderabad';
-$page_description = 'Bulbous nose correction surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer refined tip rhinoplasty for a sculpted, elegant.';
+$page_description = 'Rounded or wide nose tip? How tip surgery refines the cartilage, why swelling takes months, and the risks. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/bulbous-nose-correction-surgery-hyderabad';
 $page_about = 'Bulbous Nose Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Bulbous Nose Correction Surgery', null]];

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Reshaping Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Facial reshaping surgery in Hyderabad. Dr. Suresh P.L. at CARE Hospitals offers comprehensive facial contouring for balanced, harmonious.';
+$page_description = 'What facial reshaping surgery can and cannot change, how it is planned in 3D, and how long the swelling lasts. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/facial-reshaping-surgery';
 $page_about = 'Facial Reshaping Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Facial Reshaping Surgery', null]];

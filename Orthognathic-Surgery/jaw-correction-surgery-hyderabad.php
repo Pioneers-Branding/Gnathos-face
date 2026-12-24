@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Jaw correction surgery in Hyderabad at CARE Hospitals. Correct jaw asymmetry, alignment issues, and facial balance with advanced orthognathic techniques.';
+$page_description = 'Corrective jaw surgery step by step: orthodontic preparation, 3D planning, the operation, risks and recovery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/jaw-correction-surgery-hyderabad';
 $page_about = 'Jaw Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Jaw Correction Surgery', null]];

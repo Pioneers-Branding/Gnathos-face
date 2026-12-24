@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Bite Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Bite correction surgery in Hyderabad at CARE Hospitals. Correct overbite, underbite, open bite, and crossbite with advanced orthognathic jaw surgery techniques.';
+$page_description = 'Overbite, underbite, open bite or crossbite? When braces are enough and when jaw surgery is needed to correct it. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/bite-correction-surgery-hyderabad';
 $page_about = 'Bite Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Bite Correction Surgery', null]];

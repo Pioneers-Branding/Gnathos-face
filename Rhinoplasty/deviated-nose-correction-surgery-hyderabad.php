@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Deviated Nose Correction Surgery in Hyderabad';
-$page_description = 'Deviated nose correction surgery in Hyderabad. Dr. Suresh P.L. performs septorhinoplasty at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Deviated nose or deviated septum? How they differ, how each is corrected, and what recovery involves. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/deviated-nose-correction-surgery-hyderabad';
 $page_about = 'Deviated Nose Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Deviated Nose Correction Surgery', null]];

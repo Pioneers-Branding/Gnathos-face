@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Speech Difficulty Jaw Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Jaw surgery for speech difficulties in Hyderabad. Dr. Suresh P.L. provides surgical treatment at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Lisp or unclear sounds linked to your bite? When jaw surgery may help speech, and where speech therapy fits in. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/speech-difficulty-jaw-surgery-hyderabad';
 $page_about = 'Jaw Surgery for Speech Difficulty';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Jaw Surgery for Speech Difficulty', null]];

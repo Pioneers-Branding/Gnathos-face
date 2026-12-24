@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Face Shape Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Face shape correction surgery in Hyderabad. Dr. Suresh P.L. provides advanced facial contouring to achieve balanced, harmonious facial proportions at CARE.';
+$page_description = 'Want a slimmer or more balanced face shape? Understand jaw, chin and cheek options, their limits and recovery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/face-shape-correction-surgery';
 $page_about = 'Face Shape Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Face Shape Correction Surgery', null]];

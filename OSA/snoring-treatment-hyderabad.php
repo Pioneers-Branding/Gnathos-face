@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Snoring Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Snoring treatment in Hyderabad at CARE Hospitals. Advanced surgical and non-surgical solutions for chronic snoring by specialist Dr. Suresh P.L.';
+$page_description = 'Snoring treatment starts with finding where the airway narrows. Lifestyle steps, oral appliances and surgery compared. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/OSA/snoring-treatment-hyderabad';
 $page_about = 'Snoring Treatment';
 $breadcrumbs = [['Home', '/'], ['Sleep apnea', '/obstructive-sleep-apnea'], ['Snoring Treatment', null]];
@@ -23,7 +23,7 @@ include $path_prefix . 'header.php';
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
                 <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">
-                    Advanced Snoring Treatment in Hyderabad
+                    Snoring Treatment in Hyderabad
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
                     Restore peaceful sleep for you and your partner with our comprehensive snoring treatment solutions. Our maxillofacial surgeons in Gachibowli offer personalized care to relieve chronic snoring.

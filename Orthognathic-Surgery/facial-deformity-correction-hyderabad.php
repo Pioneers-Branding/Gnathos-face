@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Deformity Correction in Hyderabad | Gnathos Facial';
-$page_description = 'Facial deformity correction in Hyderabad. Dr. Suresh P.L. provides surgical reconstruction at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Jaw-based facial deformities, their causes, and how orthodontics and surgery are combined to correct them. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/facial-deformity-correction-hyderabad';
 $page_about = 'Facial Deformity Correction';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Facial Deformity Correction', null]];

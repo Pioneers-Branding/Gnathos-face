@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'TMJ Specialist Near Me in Hyderabad | Gnathos Facial';
-$page_description = 'Looking for a TMJ specialist near me in Hyderabad? Dr. Suresh P.L. at CARE Hospitals is a TMJ specialist offering specialist diagnosis and treatment.';
+$page_description = 'Looking for a TMJ specialist near you? What the first visit covers, what to bring, and how to find our clinic. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/tmj-specialist-near-me-hyderabad';
 $page_about = 'TMJ Specialist Near Me';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['TMJ Specialist Near Me', null]];
@@ -24,7 +24,7 @@ include $path_prefix . 'header.php';
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-6 z-10">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Expert Care in Hyderabad</span>
-<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">TMJ Specialist Near Me in Hyderabad</h1>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">TMJ Specialist in Hyderabad</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
                     Looking for a TMJ specialist near you in Hyderabad? Dr. Suresh P.L. in Gachibowli, Hyderabad is a TMJ specialist with 20+ years of experience treating jaw joint disorders.
                 </p>

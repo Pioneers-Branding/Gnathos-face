@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Difficulty Breathing During Sleep Treatment in Hyderabad';
-$page_description = 'Difficulty breathing during sleep treatment in Hyderabad at CARE Hospitals. Solutions for nighttime breathing difficulties by specialist Dr. Suresh P.L.';
+$page_description = 'Trouble breathing at night has many causes. Learn when to suspect sleep apnea and which tests and treatments follow. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/OSA/difficulty-breathing-during-sleep-hyderabad';
 $page_about = 'Difficulty Breathing During Sleep Treatment';
 $breadcrumbs = [['Home', '/'], ['Sleep apnea', '/obstructive-sleep-apnea'], ['Difficulty Breathing During Sleep Treatment', null]];

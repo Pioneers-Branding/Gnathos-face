@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Uneven Jaw Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Uneven jaw treatment in Hyderabad at CARE Hospitals. Correct jaw asymmetry, facial imbalance, and misaligned bites with advanced orthognathic surgical.';
+$page_description = 'One side of the jaw longer or lower? How uneven growth, joint problems or old injuries are found and treated. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/uneven-jaw-treatment-hyderabad';
 $page_about = 'Uneven Jaw Treatment';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Uneven Jaw Treatment', null]];

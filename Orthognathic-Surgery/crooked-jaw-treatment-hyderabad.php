@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Crooked Jaw Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Crooked jaw treatment in Hyderabad. Dr. Suresh P.L. provides surgical correction of asymmetric and misaligned jaws at CARE Hospitals.';
+$page_description = 'Jaw shifted to one side? Possible causes, how growth and symmetry are checked, and braces or surgery compared. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/crooked-jaw-treatment-hyderabad';
 $page_about = 'Crooked Jaw Treatment';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Crooked Jaw Treatment', null]];

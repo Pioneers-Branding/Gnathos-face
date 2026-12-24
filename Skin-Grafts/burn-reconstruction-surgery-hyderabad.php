@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Burn Reconstruction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Burn reconstruction surgery in Hyderabad at CARE Hospitals. Advanced facial burn treatment, scar contracture release, and tissue reconstruction.';
+$page_description = 'Tight or distorted skin after a facial burn? How scar release, grafts and flaps are staged to restore movement. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/burn-reconstruction-surgery-hyderabad';
 $page_about = 'Burn Reconstruction Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Burn Reconstruction Surgery', null]];

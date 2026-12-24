@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Soft Tissue Repair in Hyderabad | Gnathos Facial';
-$page_description = 'Facial soft tissue repair in Hyderabad at CARE Hospitals. Our maxillofacial surgeons treat facial lacerations, wounds, and soft tissue injuries with meticulous.';
+$page_description = 'Repair of facial skin, muscle and nerve injuries: why early assessment matters, and what follow-up involves. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/facial-soft-tissue-repair-hyderabad';
 $page_about = 'Facial Soft Tissue Repair';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Facial Soft Tissue Repair', null]];

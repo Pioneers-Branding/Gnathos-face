@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Painful Facial Swelling Treatment in Hyderabad';
-$page_description = 'Painful facial swelling diagnosis and treatment in Hyderabad at CARE Hospitals. Our oral surgeons treat facial pain and swelling from infections, abscesses.';
+$page_description = 'Facial swelling that hurts often points to infection. What to check, when it is urgent, and how it is treated. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Facial-Swellings/painful-facial-swelling-treatment-hyderabad';
 $page_about = 'Painful Facial Swelling';
 $breadcrumbs = [['Home', '/'], ['Facial swelling', '/facial-swelling-treatment'], ['Painful Facial Swelling', null]];

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Wound Closure Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Wound closure surgery in Hyderabad at CARE Hospitals. Our maxillofacial surgeons provide meticulous facial wound repair with optimal aesthetic outcomes.';
+$page_description = 'Open or slow-healing facial wound? When it can be closed directly, when it needs a graft or flap, and aftercare. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/wound-closure-surgery-hyderabad';
 $page_about = 'Wound Closure Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Wound Closure Surgery', null]];

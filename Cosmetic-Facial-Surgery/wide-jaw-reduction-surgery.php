@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Wide Jaw Reduction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Wide jaw reduction surgery in Hyderabad. Dr. Suresh P.L. at CARE Hospitals offers advanced jaw reduction for a more balanced, defined facial.';
+$page_description = 'Is a wide jaw caused by bone or muscle? See when Botox is enough, when bone reduction is considered, and the risks. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/wide-jaw-reduction-surgery';
 $page_about = 'Wide Jaw Reduction Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Wide Jaw Reduction Surgery', null]];

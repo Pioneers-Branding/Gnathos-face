@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Mouth Opening Specialist in Hyderabad | Gnathos Facial';
-$page_description = 'Mouth opening specialist in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers treatment for limited mouth opening, trismus, and jaw movement.';
+$page_description = 'Limited mouth opening from TMJ, fibrosis or past treatment? How a specialist finds the cause and plans care. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/mouth-opening-specialist-hyderabad';
 $page_about = 'Mouth Opening Specialist';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Mouth Opening Specialist', null]];

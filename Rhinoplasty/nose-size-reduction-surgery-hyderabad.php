@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Size Reduction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Nose size reduction surgery in Hyderabad. Dr. Suresh P.L. performs precision nasal reduction at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'How a large nose is made smaller without harming breathing, and why facial proportion guides the plan. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nose-size-reduction-surgery-hyderabad';
 $page_about = 'Nose Size Reduction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nose Size Reduction Surgery', null]];

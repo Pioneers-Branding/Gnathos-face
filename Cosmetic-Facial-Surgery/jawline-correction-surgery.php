@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jawline Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Jawline correction surgery in Hyderabad. Dr. Suresh P.L. at CARE Hospitals offers advanced jaw correction for improved facial balance, symmetry.';
+$page_description = 'Uneven, wide or poorly defined jawline? Learn the causes, surgical and non-surgical choices, and healing time. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/jawline-correction-surgery';
 $page_about = 'Jawline Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Jawline Correction Surgery', null]];

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Wide Nose Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Wide nose correction surgery in Hyderabad. Dr. Suresh P.L. performs nasal narrowing procedures at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Wide bridge, tip or nostrils each need a different step. How narrowing is planned, scars and healing. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/wide-nose-correction-surgery-hyderabad';
 $page_about = 'Wide Nose Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Wide Nose Correction Surgery', null]];

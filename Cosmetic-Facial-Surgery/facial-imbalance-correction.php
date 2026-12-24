@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Imbalance Correction in Hyderabad | Gnathos Facial';
-$page_description = 'Facial imbalance correction in Hyderabad. Dr. Suresh P.L. at CARE Hospitals offers surgical correction for facial asymmetry and proportion.';
+$page_description = 'Cosmetic options for an unbalanced face, from fillers to chin and jaw contouring, and how the right one is chosen. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Cosmetic-Facial-Surgery/facial-imbalance-correction';
 $page_about = 'Facial Imbalance Correction';
 $breadcrumbs = [['Home', '/'], ['Cosmetic facial surgery', '/cosmetic-facial-surgery-treatment'], ['Facial Imbalance Correction', null]];
@@ -23,9 +23,7 @@ include $path_prefix . 'header.php';
         <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Harmony Restoration in Hyderabad</span>
-                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">
-                    Facial Imbalance Correction in Hyderabad
-                </h1>
+                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Cosmetic Correction of Facial Imbalance in Hyderabad</h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
                     Restore facial harmony and balance through precision correction surgery. Our maxillofacial surgeons in Gachibowli address facial imbalance to help you achieve natural symmetry and proportion.
                 </p>

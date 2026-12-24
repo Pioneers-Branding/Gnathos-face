@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Upper Jaw Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Upper jaw surgery in Hyderabad at CARE Hospitals. Le Fort I osteotomy for correcting crossbite, open bite, and midface deficiency with advanced surgical.';
+$page_description = 'Le Fort I surgery moves the upper jaw to correct open bite, crossbite or a flat midface. Process and risks. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/upper-jaw-surgery-hyderabad';
 $page_about = 'Upper Jaw Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Upper Jaw Surgery', null]];

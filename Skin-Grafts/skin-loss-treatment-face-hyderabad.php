@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Skin Loss Treatment on Face in Hyderabad | Gnathos Facial';
-$page_description = 'Skin loss treatment on face in Hyderabad at CARE Hospitals. Advanced skin transplant surgery, skin graft, and tissue reconstruction by Dr.';
+$page_description = 'Skin missing after injury, infection or surgery? How the wound is prepared and which repair method is chosen. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/skin-loss-treatment-face-hyderabad';
 $page_about = 'Skin Loss Treatment on Face';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Skin Loss Treatment on Face', null]];

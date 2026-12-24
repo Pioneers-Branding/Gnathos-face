@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Underbite Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Underbite correction surgery in Hyderabad. Dr. Suresh P.L. provides surgical treatment for underbite at CARE Hospitals. Book a consultation.';
+$page_description = 'Lower teeth in front of the upper? How an underbite is assessed, the right age for surgery, and recovery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/underbite-correction-surgery-hyderabad';
 $page_about = 'Underbite Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Underbite Correction Surgery', null]];

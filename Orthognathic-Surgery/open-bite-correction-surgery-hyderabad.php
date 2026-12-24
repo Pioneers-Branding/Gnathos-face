@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Open Bite Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Open bite correction surgery in Hyderabad. Dr. Suresh P.L. provides surgical treatment for open bite at CARE Hospitals. Book a consultation.';
+$page_description = 'Front teeth do not touch when you bite? Causes of open bite, when surgery is needed, and how relapse is limited. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/open-bite-correction-surgery-hyderabad';
 $page_about = 'Open Bite Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Open Bite Correction Surgery', null]];

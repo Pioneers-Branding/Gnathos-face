@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Reshaping Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Nose reshaping surgery in Hyderabad. Dr. Suresh P.L. offers advanced rhinoplasty at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Thinking about rhinoplasty? Open and closed techniques, who is suitable, recovery week by week, and the risks. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nose-reshaping-surgery-hyderabad';
 $page_about = 'Nose Reshaping Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nose Reshaping Surgery', null]];

@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Lip Reconstruction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Lip reconstruction surgery in Hyderabad at CARE Hospitals. Our maxillofacial surgeons restore lip form and function after tumor removal, trauma, and congenital.';
+$page_description = 'Rebuilding the lip after a tumour, injury or birth condition, with speech, eating and scars all considered. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/lip-reconstruction-surgery-hyderabad';
 $page_about = 'Lip Reconstruction Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Lip Reconstruction Surgery', null]];

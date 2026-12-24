@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Face Asymmetry Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Face asymmetry treatment in Hyderabad at CARE Hospitals. Correct facial imbalance, asymmetrical features, and不平 asymmetric face with advanced orthognathic.';
+$page_description = 'Face looks uneven in photos? How jaw, teeth and soft tissue are measured, and when surgery is worth considering. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/face-asymmetry-treatment-hyderabad';
 $page_about = 'Face Asymmetry Treatment';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Face Asymmetry Treatment', null]];

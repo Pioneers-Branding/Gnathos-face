@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Cuts and Wounds Treatment in Hyderabad';
-$page_description = 'Facial cuts and wounds treatment in Hyderabad at CARE Hospitals. Laceration repair, wound care, and scar management by Dr. Suresh P.L. Book a consultation.';
+$page_description = 'Deep cut on the face? When it needs stitches, how nerves are checked, and how to care for the scar as it heals. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/facial-cuts-wounds-treatment-hyderabad';
 $page_about = 'Facial Cuts and Wounds Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Facial Cuts and Wounds Treatment', null]];

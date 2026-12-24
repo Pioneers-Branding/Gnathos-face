@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Shape Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Nose shape correction surgery in Hyderabad. Dr. Suresh P.L. performs advanced rhinoplasty at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Which parts of the nose can be changed, how breathing is protected, and what to ask before shape surgery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nose-shape-correction-surgery-hyderabad';
 $page_about = 'Nose Shape Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nose Shape Correction Surgery', null]];

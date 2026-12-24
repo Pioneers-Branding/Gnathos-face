@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Breathing Problem Due to Nose Blockage Treatment Hyderabad';
-$page_description = 'Treatment for breathing problems due to nose blockage in Hyderabad. Dr. Suresh P.L. offers septoplasty and nasal valve repair at CARE Hospitals.';
+$page_description = 'Nose always blocked? A bent septum, swollen turbinates or weak valve may be the cause. Tests and treatment. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/breathing-problem-nose-blockage-hyderabad';
 $page_about = 'Breathing Problem Due to Nose Blockage Treatment';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Breathing Problem Due to Nose Blockage Treatment', null]];

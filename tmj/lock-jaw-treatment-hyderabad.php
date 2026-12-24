@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Lock Jaw Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Lock jaw treatment in Hyderabad at CARE Hospitals. Dr. Suresh P.L. offers advanced surgical and non-surgical treatment for jaw locking, trismus.';
+$page_description = 'Lock jaw explained: when it is an emergency, common causes such as TMJ and infection, and how it is released. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/lock-jaw-treatment-hyderabad';
 $page_about = 'Lock Jaw Treatment';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Lock Jaw Treatment', null]];

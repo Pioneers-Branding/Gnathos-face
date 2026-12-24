@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Joint Pain Specialist in Hyderabad | Gnathos Facial';
-$page_description = 'Consult the best jaw joint pain specialist in Hyderabad at CARE Hospitals. Dr. Suresh P.L. Book a consultation in Gachibowli: +91 90006 66476.';
+$page_description = 'Pain in front of the ear when you chew? What a jaw joint specialist checks, and how treatment is stepped up. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/tmj/jaw-joint-pain-specialist-hyderabad';
 $page_about = 'Jaw Joint Pain Specialist';
 $breadcrumbs = [['Home', '/'], ['TMJ treatment', '/tmj-treatment'], ['Jaw Joint Pain Specialist', null]];

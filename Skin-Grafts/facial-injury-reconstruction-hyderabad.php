@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Injury Reconstruction in Hyderabad | Gnathos Facial';
-$page_description = 'Facial injury reconstruction in Hyderabad at CARE Hospitals. Post trauma facial reconstruction, facial soft tissue repair, and comprehensive.';
+$page_description = 'Rebuilding bone and soft tissue after a serious facial injury: planning, staging, and life during recovery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/facial-injury-reconstruction-hyderabad';
 $page_about = 'Facial Injury Reconstruction';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Facial Injury Reconstruction', null]];

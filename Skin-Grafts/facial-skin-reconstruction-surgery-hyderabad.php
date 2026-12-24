@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Skin Reconstruction Surgery in Hyderabad';
-$page_description = 'Facial skin reconstruction surgery in Hyderabad at CARE Hospitals. Advanced skin graft, flap surgery, and tissue reconstruction by Dr.';
+$page_description = 'Skin grafts and flaps for the face compared: colour match, scars, healing time and possible complications. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/facial-skin-reconstruction-surgery-hyderabad';
 $page_about = 'Facial Skin Reconstruction Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Facial Skin Reconstruction Surgery', null]];

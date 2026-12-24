@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Facial Profile Enhancement Surgery in Hyderabad';
-$page_description = 'Facial profile enhancement surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer comprehensive profile balancing for facial.';
+$page_description = 'Nose and chin shape your profile together. See how they are assessed and when treating one or both makes sense. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/facial-profile-enhancement-surgery-hyderabad';
 $page_about = 'Facial Profile Enhancement Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Facial Profile Enhancement Surgery', null]];

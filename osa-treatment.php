@@ -24,9 +24,7 @@ include $path_prefix . 'header.php';
         <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">
-                    Advanced Obstructive Sleep Apnea Treatment in Hyderabad
-                </h1>
+                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Sleep Apnea Surgery in Hyderabad</h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
                     Reclaim restful sleep and improve your quality of life with precision diagnostics and specialized surgical expertise. Our maxillofacial surgeons in Gachibowli offers comprehensive OSA treatment tailored to your needs.
                 </p>
@@ -327,7 +325,7 @@ include $path_prefix . 'header.php';
                         </li>
                         <li>
                             <h4 class="font-semibold text-primary mb-2">Maxillomandibular Advancement (MMA)</h4>
-                            <p class="text-on-surface-variant text-sm">Bony advancement of the upper and lower jaw to enlarge the entire airway passage for permanent resolution.</p>
+                            <p class="text-on-surface-variant text-sm">Bony advancement of the upper and lower jaw to enlarge the entire airway passage in selected patients.</p>
                         </li>
                         <li>
                             <h4 class="font-semibold text-primary mb-2">Hypoglossal Nerve Stimulation</h4>

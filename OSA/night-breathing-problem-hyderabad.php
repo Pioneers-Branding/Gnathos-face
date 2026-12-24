@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Night Breathing Problem Treatment in Hyderabad';
-$page_description = 'Night breathing problem treatment in Hyderabad at CARE Hospitals. Solutions for nighttime breathing difficulties by Dr. Suresh P.L. Book a consultation.';
+$page_description = 'Noisy, laboured or interrupted breathing at night: possible causes, when to get tested, and how it is treated. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/OSA/night-breathing-problem-hyderabad';
 $page_about = 'Night Breathing Problem Treatment';
 $breadcrumbs = [['Home', '/'], ['Sleep apnea', '/obstructive-sleep-apnea'], ['Night Breathing Problem Treatment', null]];
@@ -10,7 +10,7 @@ $page_faqs = [
     ['q' => 'Are night breathing problems serious?', 'a' => 'Yes, they can indicate sleep apnea and lead to poor sleep quality, daytime fatigue, and increased cardiovascular risk.'],
     ['q' => 'How is this diagnosed?', 'a' => 'Sleep study (polysomnography) and physical examination help identify the cause and severity.'],
     ['q' => 'What treatments help with night breathing?', 'a' => 'CPAP, oral appliances, nasal treatments, and surgical options depending on the cause.'],
-    ['q' => 'Can breathing problems at night be cured?', 'a' => 'Many cases can be effectively treated or managed. Surgical options may provide permanent relief.'],
+    ['q' => 'Can breathing problems at night be cured?', 'a' => 'Many cases can be effectively treated or managed. Surgery may give long-term relief for selected patients.'],
 ];
 $cta_heading = 'Get a specialist opinion on night breathing problem treatment.';
 $cta_topic = 'Snoring / sleep apnea';
@@ -62,7 +62,7 @@ include $path_prefix . 'header.php';
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Are night breathing problems serious?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Yes, they can indicate sleep apnea and lead to poor sleep quality, daytime fatigue, and increased cardiovascular risk.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">How is this diagnosed?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Sleep study (polysomnography) and physical examination help identify the cause and severity.</div></details>
                 <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">What treatments help with night breathing?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">CPAP, oral appliances, nasal treatments, and surgical options depending on the cause.</div></details>
-                <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Can breathing problems at night be cured?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Many cases can be effectively treated or managed. Surgical options may provide permanent relief.</div></details>
+                <details class="group bg-surface-container-lowest border border-surface-variant rounded-lg [&_summary::-webkit-details-marker]:hidden"><summary class="flex items-center justify-between p-6 cursor-pointer font-semibold text-primary">Can breathing problems at night be cured?<span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">keyboard_arrow_down</span></summary><div class="px-6 pb-6 text-on-surface-variant text-sm">Many cases can be effectively treated or managed. Surgery may give long-term relief for selected patients.</div></details>
             </div>
         </div>
     </section>

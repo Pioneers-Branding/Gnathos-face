@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nose Bump Removal Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Nose bump removal surgery in Hyderabad. Dr. Suresh P.L. performs dorsal hump reduction at CARE Hospitals. Call +91 90006 66476 to book.';
+$page_description = 'Want a nasal hump reduced? How bone and cartilage are reshaped, what the splint is for, and when swelling settles. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nose-bump-removal-surgery-hyderabad';
 $page_about = 'Nose Bump Removal Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nose Bump Removal Surgery', null]];

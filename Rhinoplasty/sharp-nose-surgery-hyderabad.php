@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Sharp Nose Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Sharp nose surgery in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer refined nose tip and bridge surgery for elegant contours.';
+$page_description = 'Want a more defined nose tip and bridge? What surgery can achieve, how skin thickness matters, and the limits. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/sharp-nose-surgery-hyderabad';
 $page_about = 'Sharp Nose Surgery';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Sharp Nose Surgery', null]];

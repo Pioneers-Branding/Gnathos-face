@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Nasal Deformity Correction in Hyderabad | Gnathos Facial';
-$page_description = 'Nasal deformity correction in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer advanced reconstruction for congenital and acquired.';
+$page_description = 'Nasal deformity from birth, injury or past surgery: how structure and breathing are assessed and rebuilt. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/nasal-deformity-correction-hyderabad';
 $page_about = 'Nasal Deformity Correction';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Nasal Deformity Correction', null]];

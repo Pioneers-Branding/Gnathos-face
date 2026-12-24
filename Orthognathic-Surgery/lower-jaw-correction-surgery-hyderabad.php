@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Lower Jaw Correction Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Lower jaw correction surgery in Hyderabad at CARE Hospitals. BSSO for underbite, overbite correction and lower jaw repositioning with advanced surgical.';
+$page_description = 'Lower jaw too far back or forward? How BSSO surgery works, the chance of lip numbness, and recovery time. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/lower-jaw-correction-surgery-hyderabad';
 $page_about = 'Lower Jaw Correction Surgery';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Lower Jaw Correction Surgery', null]];

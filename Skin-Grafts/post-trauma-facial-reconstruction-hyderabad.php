@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Post Trauma Facial Reconstruction in Hyderabad';
-$page_description = 'Post trauma facial reconstruction in Hyderabad at CARE Hospitals. Our maxillofacial surgeons restore form and function after facial injuries with advanced.';
+$page_description = 'Face not the same after an old injury? How late reconstruction is assessed with CT and carried out in stages. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/post-trauma-facial-reconstruction-hyderabad';
 $page_about = 'Post Trauma Facial Reconstruction';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Post Trauma Facial Reconstruction', null]];

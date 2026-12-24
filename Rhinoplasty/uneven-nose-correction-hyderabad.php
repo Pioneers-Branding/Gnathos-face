@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Uneven Nose Correction in Hyderabad | Gnathos Facial';
-$page_description = 'Uneven nose correction in Hyderabad at CARE Hospitals. Dr. Suresh P.L. & Dr. Navatha Mortha offer advanced asymmetric nose surgery for facial harmony.';
+$page_description = 'Uneven nostrils or a nose that leans? How the cause is found, and what surgery can and cannot even out. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Rhinoplasty/uneven-nose-correction-hyderabad';
 $page_about = 'Uneven Nose Correction';
 $breadcrumbs = [['Home', '/'], ['Rhinoplasty', '/rhinoplasty-treatment'], ['Uneven Nose Correction', null]];

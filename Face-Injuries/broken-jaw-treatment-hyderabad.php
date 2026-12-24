@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Broken Jaw Treatment in Hyderabad | Gnathos Facial';
-$page_description = 'Broken jaw treatment in Hyderabad at CARE Hospitals. Surgical repair of mandibular fractures and jaw injuries by Dr. Suresh P.L. Call +91 90006 66476 to book.';
+$page_description = 'Teeth not meeting after a blow to the jaw? Signs of a broken jaw, plates or wiring, soft diet and healing time. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Face-Injuries/broken-jaw-treatment-hyderabad';
 $page_about = 'Broken Jaw Treatment';
 $breadcrumbs = [['Home', '/'], ['Facial injuries', '/facial-injuries'], ['Broken Jaw Treatment', null]];

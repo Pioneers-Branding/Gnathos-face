@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Skin Graft Surgery in Hyderabad | Gnathos Facial';
-$page_description = 'Skin graft surgery in Hyderabad at CARE Hospitals. Our maxillofacial surgeons perform skin grafting for wounds, burns, and surgical defects with excellent.';
+$page_description = 'Split and full-thickness skin grafts: where the skin comes from, how a graft takes, and caring for both sites. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Skin-Grafts/skin-graft-surgery-hyderabad';
 $page_about = 'Skin Graft Surgery';
 $breadcrumbs = [['Home', '/'], ['Skin grafts & flaps', '/skin-grafts-and-flaps'], ['Skin Graft Surgery', null]];

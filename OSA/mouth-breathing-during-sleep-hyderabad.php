@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Mouth Breathing During Sleep Treatment in Hyderabad';
-$page_description = 'Mouth breathing during sleep treatment in Hyderabad at CARE Hospitals. Solutions for mouth breathing and sleep quality by Dr. Suresh P.L.';
+$page_description = 'Dry mouth every morning? Why people breathe through the mouth at night, and how nose or jaw causes are treated. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/OSA/mouth-breathing-during-sleep-hyderabad';
 $page_about = 'Mouth Breathing During Sleep Treatment';
 $breadcrumbs = [['Home', '/'], ['Sleep apnea', '/obstructive-sleep-apnea'], ['Mouth Breathing During Sleep Treatment', null]];

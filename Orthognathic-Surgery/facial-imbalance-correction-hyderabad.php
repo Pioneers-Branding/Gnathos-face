@@ -1,7 +1,7 @@
 <?php
 $path_prefix = '../';
 $page_title = 'Jaw Surgery for Facial Imbalance in Hyderabad | Gnathos';
-$page_description = 'Facial imbalance correction in Hyderabad. Dr. Suresh P.L. provides surgical correction of facial asymmetry and disproportion at CARE Hospitals.';
+$page_description = 'When facial imbalance comes from the jaws, moving the bone may be needed. Diagnosis, 3D planning and recovery. Consultations in Gachibowli, Hyderabad.';
 $canonical_url = 'https://gnathosface.com/Orthognathic-Surgery/facial-imbalance-correction-hyderabad';
 $page_about = 'Facial Imbalance Correction';
 $breadcrumbs = [['Home', '/'], ['Jaw surgery', '/orthognathic-surgery'], ['Facial Imbalance Correction', null]];
@@ -23,9 +23,7 @@ include $path_prefix . 'header.php';
         <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter items-center">
             <div class="md:col-span-6 z-10">
                 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider mb-4 block">Specialized Care in Hyderabad</span>
-                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">
-                    Facial Imbalance Correction in Hyderabad
-                </h1>
+                <h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-6">Jaw Surgery for Facial Imbalance in Hyderabad</h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">
                     Achieve facial harmony and balance with specialist facial imbalance correction in Gachibowli, Hyderabad. Our maxillofacial surgeons specialize in correcting facial asymmetry using advanced orthognathic and reconstructive techniques.
                 </p>
